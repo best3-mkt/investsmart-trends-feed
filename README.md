@@ -55,7 +55,7 @@ O limite operacional é 3 dias. Quando ultrapassado, o workflow abre/atualiza um
 
 ### Atualizar termos financeiros por estado (Explore)
 
-Workflow `explore-trends.yml`, executado às 09:23 e 21:23 UTC e também manualmente. Não exige credenciais.
+Workflow `explore-trends.yml`, **em lotes**: roda de hora em hora (minuto 23) e cada execução coleta só um lote, em outro runner/IP, para não esbarrar no limite de taxa do Google. São 2 ciclos por dia (05h–13h e 17h–01h UTC), com 9 passos cada: 6 lotes de até 5 UFs (o primeiro inclui o Brasil) e 3 lotes da comparação entre estados. Cada UF é gravada em `docs/data/lotes/explore/uf/<UF>.json`. Depois de cada lote, `explore-batches.mjs merge` junta os pedaços com menos de 48h e só publica o feed quando há ao menos 20 UFs válidas. Uma issue com a label `feed-explore` é aberta se o feed publicado passar de 30h sem atualização. Para rodar manualmente: Actions → "Run workflow", informando o passo de 0 a 8. Não exige credenciais.
 
 Fonte: endpoints públicos **não oficiais** do Google Trends Explore (scraping leve), na **categoria Finanças (id 7)**, **sem palavra-chave de entrada**:
 

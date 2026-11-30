@@ -33,7 +33,10 @@ jobs:
           node --check collector/validate-explore.mjs
 
       - name: Testar coletor Explore por UF
-        run: node collector/test-explore-trends.mjs
+        run: |
+          node --check collector/explore-batches.mjs
+          node collector/test-explore-trends.mjs
+          node collector/test-explore-batches.mjs
 
       - name: Garantir ausência de termos pré-selecionados
         run: node collector/test-no-predefined.mjs

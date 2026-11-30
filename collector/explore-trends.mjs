@@ -119,14 +119,14 @@ export function selectComparisonTerms(estados, limit) {
     .map(([chave, s]) => ({ chave, termo: s.termo, ufsComPresenca: s.ufs.size }));
 }
 
-async function relatedFor(client, geo, time) {
+export async function relatedFor(client, geo, time) {
   const explore = await client.explore([{ geo, time }], FINANCE_CATEGORY.id);
   const widget = findWidget(explore, "RELATED_QUERIES");
   assertGeo(widget, geo);
   return parseRelatedQueries(await client.widget("relatedsearches", widget));
 }
 
-async function geoFor(client, keyword, time) {
+export async function geoFor(client, keyword, time) {
   const explore = await client.explore([{ keyword, geo: "BR", time }], 0);
   const widget = findWidget(explore, "GEO_MAP");
   assertGeo(widget, "BR");

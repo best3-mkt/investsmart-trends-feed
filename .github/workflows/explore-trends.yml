@@ -1,18 +1,21 @@
 name: Atualizar termos financeiros por estado (Explore)
 
 on:
-  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "collector/explore-trends.mjs"
-      - "collector/trends-client.mjs"
-      - "collector/validate-explore.mjs"
-      - "collector/test-explore-trends.mjs"
+      - "collector/explore-batches.mjs"
       - ".github/workflows/explore-trends.yml"
   schedule:
-    # Duas vezes ao dia; horários fora do minuto cheio reduzem disputa por IP.
-    - cron: "23 9,21 * * *"
+    # Um lote por hora. O script decide o passo pelo horário UTC:
+    # 05h–13h e 17h–01h (9 passos por ciclo: 6 de UFs e 3 de comparação).
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      passo:
+        description: "Passo 0–8 (vazio = pelo horário)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -25,35 +28,42 @@ concurrency:
 jobs:
   explore:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
 
-      - name: Testar parser, geo e backoff
-        run: node collector/test-explore-trends.mjs
+      - name: Testar coletor
+        run: |
+          node collector/test-explore-trends.mjs
+          node collector/test-explore-batches.mjs
 
-      - name: Coletar Explore (categoria Finanças) nas 27 UFs
+      - name: Coletar lote (poucas UFs por execução)
+        # Um lote que falha mantém os pedaços anteriores; a junção decide o que publicar.
+        continue-on-error: true
         env:
           EXPLORE_TIME: "now 7-d"
-          EXPLORE_COMPARE_TERMS: "15"
-        run: node collector/explore-trends.mjs
+        run: node collector/explore-batches.mjs run "${{ github.event.inputs.passo }}"
+
+      - name: Juntar pedaços válidos no feed
+        run: node collector/explore-batches.mjs merge
 
       - name: Validar feed
-        run: node collector/validate-explore.mjs
+        run: |
+          if [ -f docs/data/explore-trends.json ]; then node collector/validate-explore.mjs; fi
 
       - name: Publicar
         run: |
-          git add docs/data/explore-trends.json docs/data/explore-status.json docs/data/history/explore
+          git add docs/data/lotes/explore docs/data/explore-trends.json docs/data/explore-status.json docs/data/history/explore 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Sem alterações."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "data: termos financeiros por UF via Google Trends Explore $(date -u +%F)"
+          git commit -m "data: lote Explore por UF $(date -u +%FT%H:%MZ)"
           for attempt in 1 2 3; do
             git fetch origin main
             git rebase origin/main
@@ -69,10 +79,17 @@ jobs:
         if: always()
         uses: actions/github-script@v8
         env:
-          FAILED: ${{ job.status != 'success' }}
+          JOB_FAILED: ${{ job.status != 'success' }}
         with:
           script: |
-            const failed = process.env.FAILED === "true";
+            // Alerta só quando o feed publicado envelhece (mais de 30h), não a cada lote isolado.
+            const fs = require("fs");
+            let ageHours = Infinity;
+            try {
+              const s = JSON.parse(fs.readFileSync("docs/data/explore-status.json", "utf8"));
+              ageHours = (Date.now() - Date.parse(s.ultimaVerificacao)) / 3600000;
+            } catch {}
+            const failed = process.env.JOB_FAILED === "true" || !(ageHours <= 30);
             const title = "[Feed] Coleta Explore por UF falhou";
             const repo = { owner: context.repo.owner, repo: context.repo.repo };
             const run = `${context.serverUrl}/${repo.owner}/${repo.repo}/actions/runs/${context.runId}`;
