@@ -42,7 +42,10 @@ jobs:
 
       - name: Coletar lote (poucas UFs por execução)
         # Um lote que falha mantém os pedaços anteriores; a junção decide o que publicar.
+        # O limite do passo garante que a junção e a publicação rodem mesmo se o Google
+        # prender o lote em backoff (429); pedaços já gravados são aproveitados.
         continue-on-error: true
+        timeout-minutes: 13
         env:
           EXPLORE_TIME: "now 7-d"
         run: node collector/explore-batches.mjs run "${{ github.event.inputs.passo }}"
