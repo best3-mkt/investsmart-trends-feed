@@ -28,6 +28,12 @@ jobs:
           node --check collector/test-no-predefined.mjs
           node --check collector/validate.mjs
           node --check collector/check-freshness.mjs
+          node --check collector/trends-client.mjs
+          node --check collector/explore-trends.mjs
+          node --check collector/validate-explore.mjs
+
+      - name: Testar coletor Explore por UF
+        run: node collector/test-explore-trends.mjs
 
       - name: Garantir ausência de termos pré-selecionados
         run: node collector/test-no-predefined.mjs

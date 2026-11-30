@@ -22,7 +22,7 @@ Publicados também pelo GitHub Pages.
 
 A coleta:
 
-- não usa scraping do Google Trends;
+- do BigQuery (`collect.mjs`) não usa scraping; os coletores estaduais (`state-trends.mjs` e `explore-trends.mjs`) usam páginas e endpoints públicos não oficiais;
 - não gera registros fictícios;
 - preserva ausência de dado como ausência, não como índice zero;
 - trata o índice como escala relativa 0–100;
@@ -53,12 +53,36 @@ Executa diariamente às 17:00 UTC.
 
 O limite operacional é 3 dias. Quando ultrapassado, o workflow abre/atualiza uma issue com a label `feed-stale`. Quando a fonte volta ao normal, a issue é fechada automaticamente.
 
+### Atualizar termos financeiros por estado (Explore)
+
+Workflow `explore-trends.yml`, executado às 09:23 e 21:23 UTC e também manualmente. Não exige credenciais.
+
+Fonte: endpoints públicos **não oficiais** do Google Trends Explore (scraping leve), na **categoria Finanças (id 7)**, **sem palavra-chave de entrada**:
+
+1. **Descoberta por UF** (`geo=BR-XX`, últimos 7 dias): até 25 termos *Top* (índice 0–100 dentro da UF) e 25 *Em alta* (crescimento % ou "Aumento repentino") para cada uma das 27 UFs, além do Brasil.
+2. **Comparação entre estados**: os 15 termos presentes em mais UFs recebem o interesse por sub-região (0–100, onde 100 = UF com maior proporção de buscas do termo). É o índice que permite dizer qual estado busca mais um termo.
+
+Arquivos: `docs/data/explore-trends.json`, `docs/data/explore-status.json` e o histórico diário em `docs/data/history/explore/AAAA-MM-DD.json`.
+
+Proteções:
+- cookie de sessão, ritmo de 4 a 8 s entre requisições e backoff exponencial para HTTP 429/5xx;
+- falha fechada: menos de 20 UFs respondendo, listas idênticas entre UFs (geo ignorado) ou formato alterado bloqueiam a publicação, e o feed anterior é preservado;
+- UF sem dado permanece `null`, nunca zero;
+- `nucleoInvestimentos` marca os termos que as regras de domínio reconhecem como mercado financeiro/investimentos.
+
+Variáveis opcionais: `EXPLORE_TIME` (padrão `now 7-d`) e `EXPLORE_COMPARE_TERMS` (padrão `15`).
+
+Riscos: por ser fonte não oficial, o Google pode limitar os IPs do GitHub Actions ou mudar o formato. Nesse caso, a alternativa é um runner self-hosted.
+
 ## Validação local
 
 ```bash
 node --check collector/collect.mjs
 node collector/validate.mjs
 node collector/check-freshness.mjs --max-days=3
+node collector/test-explore-trends.mjs
+node collector/explore-trends.mjs   # coleta real, ~10–15 min
+node collector/validate-explore.mjs
 ```
 
 A execução real de `collector/collect.mjs` requer o comando `bq` autenticado e `GCP_PROJECT_ID` definido.

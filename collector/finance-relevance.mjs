@@ -11,12 +11,18 @@ const CONCEPTS = [
 ];
 
 const CONTEXT_EXCLUSIONS = [
-  /\b(classificacoes?|campeonato\w*|futebol|partida\w*|liga das nacoes|selecao|placar|jogo do|nba|basket|lakers|x real madrid)\b/,
+  /\b(classificac(?:ao|oes)|brasileirao|campeonato\w*|futebol|partida\w*|liga das nacoes|selecao|placar|jogo do|nba|basket|lakers|x real madrid)\b/,
   /\b(bolsa familia|bolsa de estudo\w*)\b/,
 ];
 
 export const normalizeTopic = (term) =>
   String(term ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+
+/** Contextos claramente não financeiros (esporte, programas sociais homônimos). */
+export function isExcludedContext(term) {
+  const value = normalizeTopic(term);
+  return !value || value.length > 150 || CONTEXT_EXCLUSIONS.some((re) => re.test(value));
+}
 
 export function isFinancialSearch(term) {
   const value = normalizeTopic(term);

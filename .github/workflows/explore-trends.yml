@@ -1,0 +1,107 @@
+name: Atualizar termos financeiros por estado (Explore)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "collector/explore-trends.mjs"
+      - "collector/trends-client.mjs"
+      - "collector/validate-explore.mjs"
+      - "collector/test-explore-trends.mjs"
+      - ".github/workflows/explore-trends.yml"
+  schedule:
+    # Duas vezes ao dia; horários fora do minuto cheio reduzem disputa por IP.
+    - cron: "23 9,21 * * *"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: investsmart-explore-trends
+  cancel-in-progress: false
+
+jobs:
+  explore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Testar parser, geo e backoff
+        run: node collector/test-explore-trends.mjs
+
+      - name: Coletar Explore (categoria Finanças) nas 27 UFs
+        env:
+          EXPLORE_TIME: "now 7-d"
+          EXPLORE_COMPARE_TERMS: "15"
+        run: node collector/explore-trends.mjs
+
+      - name: Validar feed
+        run: node collector/validate-explore.mjs
+
+      - name: Publicar
+        run: |
+          git add docs/data/explore-trends.json docs/data/explore-status.json docs/data/history/explore
+          if git diff --cached --quiet; then
+            echo "Sem alterações."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: termos financeiros por UF via Google Trends Explore $(date -u +%F)"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            echo "::warning::Publicação concorrente, tentativa $attempt de 3"
+          done
+          echo "::error::Falha de publicação após três tentativas."
+          exit 1
+
+      # Uma única issue aberta resume falhas consecutivas; ela é fechada
+      # automaticamente na próxima coleta bem-sucedida.
+      - name: Sincronizar alerta de falha
+        if: always()
+        uses: actions/github-script@v8
+        env:
+          FAILED: ${{ job.status != 'success' }}
+        with:
+          script: |
+            const failed = process.env.FAILED === "true";
+            const title = "[Feed] Coleta Explore por UF falhou";
+            const repo = { owner: context.repo.owner, repo: context.repo.repo };
+            const run = `${context.serverUrl}/${repo.owner}/${repo.repo}/actions/runs/${context.runId}`;
+            const { data: issues } = await github.rest.issues.listForRepo({
+              ...repo, state: "open", labels: "feed-explore", per_page: 50,
+            });
+            const existing = issues.find((i) => i.title === title);
+            if (!failed) {
+              if (existing) {
+                await github.rest.issues.createComment({ ...repo, issue_number: existing.number, body: `Coleta normalizada: ${run}` });
+                await github.rest.issues.update({ ...repo, issue_number: existing.number, state: "closed" });
+              }
+              return;
+            }
+            try {
+              await github.rest.issues.getLabel({ ...repo, name: "feed-explore" });
+            } catch (error) {
+              if (error.status !== 404) throw error;
+              await github.rest.issues.createLabel({ ...repo, name: "feed-explore", color: "D93F0B", description: "Falha na coleta Google Trends Explore" });
+            }
+            const body = [
+              "A coleta automática do Google Trends Explore falhou; o feed anterior foi preservado.",
+              "Causa mais comum: limite de taxa do Google (HTTP 429) para IPs do GitHub Actions.",
+              "Se falhar por vários dias seguidos, considere um runner self-hosted.",
+              "",
+              `Execução: ${run}`,
+            ].join("\n");
+            if (existing) {
+              await github.rest.issues.createComment({ ...repo, issue_number: existing.number, body: `Nova falha: ${run}` });
+            } else {
+              await github.rest.issues.create({ ...repo, title, body, labels: ["feed-explore"] });
+            }
