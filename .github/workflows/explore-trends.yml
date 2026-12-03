@@ -7,19 +7,26 @@ on:
       - "collector/explore-batches.mjs"
       - ".github/workflows/explore-trends.yml"
   schedule:
-    # Um lote por hora. O script decide o passo pelo horário UTC:
-    # 05h–13h e 17h–01h (9 passos por ciclo: 6 de UFs e 3 de comparação).
-    - cron: "23 * * * *"
+    # O GitHub descarta boa parte dos crons deste repositório; por isso o horário não
+    # define o lote. Cada disparo coleta o que estiver mais defasado (UFs com mais de
+    # 10h, depois as comparações) e encadeia a próxima execução até o ciclo terminar.
+    # Sem nada defasado, a execução termina em segundos sem commit.
+    - cron: "11,41 * * * *"
   workflow_dispatch:
     inputs:
       passo:
-        description: "Passo 0–8 (vazio = pelo horário)"
+        description: "Passo 0–8 para coleta manual (vazio = lote mais defasado)"
         required: false
         default: ""
+      cadeia:
+        description: "Uso interno: posição na cadeia de execuções"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: investsmart-explore-trends
@@ -41,6 +48,7 @@ jobs:
           node collector/test-explore-batches.mjs
 
       - name: Coletar lote (poucas UFs por execução)
+        id: coletar
         # Um lote que falha mantém os pedaços anteriores; a junção decide o que publicar.
         # O limite do passo garante que a junção e a publicação rodem mesmo se o Google
         # prender o lote em backoff (429); pedaços já gravados são aproveitados.
@@ -75,6 +83,26 @@ jobs:
           done
           echo "::error::Falha de publicação após três tentativas."
           exit 1
+
+      # Encadeamento: enquanto houver lote defasado e o anterior tiver progredido,
+      # dispara a próxima execução (workflow_dispatch é permitido com o GITHUB_TOKEN).
+      # Se o Google bloquear um lote inteiro, a cadeia para e o próximo cron retoma.
+      - name: Encadear próximo lote
+        if: >-
+          success() &&
+          steps.coletar.outputs.pendente == 'true' &&
+          steps.coletar.outputs.sucesso != '0' &&
+          github.event.inputs.passo == ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CADEIA: ${{ github.event.inputs.cadeia || '0' }}
+        run: |
+          if [ "$CADEIA" -ge 30 ]; then
+            echo "Limite de 30 execuções encadeadas atingido; o próximo cron continua."
+            exit 0
+          fi
+          gh workflow run explore-trends.yml --repo "$GITHUB_REPOSITORY" --ref main -f cadeia=$((CADEIA + 1))
+          echo "Próximo lote disparado (cadeia $((CADEIA + 1)))."
 
       # Uma única issue aberta resume falhas consecutivas; ela é fechada
       # automaticamente na próxima coleta bem-sucedida.

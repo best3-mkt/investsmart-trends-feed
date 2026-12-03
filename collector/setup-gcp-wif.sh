@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_ID="${1:-${PROJECT_ID:-}}"
-GITHUB_REPO="gestaobankrio-code/investsmart-trends-feed"
+GITHUB_REPO="best3-mkt/investsmart-trends-feed"
 GITHUB_REPO_ID="1447386653"
 POOL_ID="github-actions"
 PROVIDER_ID="github-investsmart-trends"

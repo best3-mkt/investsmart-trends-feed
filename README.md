@@ -55,7 +55,16 @@ O limite operacional é 3 dias. Quando ultrapassado, o workflow abre/atualiza um
 
 ### Atualizar termos financeiros por estado (Explore)
 
-Workflow `explore-trends.yml`, **em lotes**: roda de hora em hora (minuto 23) e cada execução coleta só um lote, em outro runner/IP, para não esbarrar no limite de taxa do Google. São 2 ciclos por dia (05h–13h e 17h–01h UTC), com 9 passos cada: 6 lotes de até 5 UFs (o primeiro inclui o Brasil) e 3 lotes da comparação entre estados. Cada UF é gravada em `docs/data/lotes/explore/uf/<UF>.json`. Depois de cada lote, `explore-batches.mjs merge` junta os pedaços com menos de 48h e só publica o feed quando há ao menos 20 UFs válidas. Uma issue com a label `feed-explore` é aberta se o feed publicado passar de 30h sem atualização. Para rodar manualmente: Actions → "Run workflow", informando o passo de 0 a 8. Não exige credenciais.
+Workflow `explore-trends.yml`, **em lotes com agendador por defasagem**. Cada execução coleta só um lote de até 5 itens, num runner/IP diferente, para não esbarrar no limite de taxa do Google:
+
+1. Brasil e UFs sem pedaço ou com pedaço de mais de **10h**;
+2. depois, os termos de comparação entre estados defasados.
+
+Dentro de cada grupo vai primeiro o que foi tentado há mais tempo (`docs/data/lotes/explore/tentativas.json`), para que um item bloqueado pelo Google não trave a fila. Enquanto houver lote defasado e o anterior tiver progredido, a execução **dispara a próxima** (até 30 em cadeia). Um ciclo completo leva cerca de 9 execuções.
+
+O cron (minutos 11 e 41) só dá o pontapé: o GitHub descarta parte dos crons deste repositório, então o horário não define o lote, e basta um disparo para atualizar tudo. Sem nada defasado, a execução termina em segundos e sem commit.
+
+Cada UF é gravada em `docs/data/lotes/explore/uf/<UF>.json`. Depois de cada lote, `explore-batches.mjs merge` junta os pedaços com menos de 48h e só publica o feed quando há ao menos 20 UFs válidas e algo mudou. Uma issue com a label `feed-explore` é aberta se o feed publicado passar de 30h sem atualização. Para ver o próximo lote: `node collector/explore-batches.mjs plan`. Para rodar manualmente: Actions → "Run workflow" (vazio = lote mais defasado; 0–8 = passo fixo). Não exige credenciais.
 
 Fonte: endpoints públicos **não oficiais** do Google Trends Explore (scraping leve), na **categoria Finanças (id 7)**, **sem palavra-chave de entrada**:
 
