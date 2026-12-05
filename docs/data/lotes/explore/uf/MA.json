@@ -1,29 +1,29 @@
 {
   "uf": "MA",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-05T02:16:53.439Z",
+  "consultadoEm": "2026-12-05T19:01:23.174Z",
   "status": "com_dados",
   "top": [
     {
       "posicao": 1,
+      "termo": "inss",
+      "chave": "inss",
+      "variantes": [
+        "inss"
+      ],
+      "indice": 100,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 2,
       "termo": "dolar",
       "chave": "dolar",
       "variantes": [
         "dolar",
         "dólar"
       ],
-      "indice": 100,
+      "indice": 94,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 2,
-      "termo": "inss",
-      "chave": "inss",
-      "variantes": [
-        "inss"
-      ],
-      "indice": 99,
-      "nucleoInvestimentos": false
     },
     {
       "posicao": 3,
@@ -32,7 +32,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 92,
+      "indice": 91,
       "nucleoInvestimentos": false
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 73,
+      "indice": 82,
       "nucleoInvestimentos": false
     },
     {
@@ -62,7 +62,7 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 49,
+      "indice": 51,
       "nucleoInvestimentos": false
     },
     {
@@ -72,7 +72,7 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 48,
+      "indice": 43,
       "nucleoInvestimentos": true
     },
     {
@@ -93,7 +93,7 @@
       "variantes": [
         "banco do brasil"
       ],
-      "indice": 34,
+      "indice": 33,
       "nucleoInvestimentos": true
     },
     {
@@ -113,7 +113,7 @@
       "variantes": [
         "fgts"
       ],
-      "indice": 29,
+      "indice": 28,
       "nucleoInvestimentos": false
     },
     {
@@ -143,7 +143,7 @@
       "variantes": [
         "nubank"
       ],
-      "indice": 20,
+      "indice": 21,
       "nucleoInvestimentos": true
     },
     {
@@ -158,16 +158,6 @@
     },
     {
       "posicao": 16,
-      "termo": "whatsapp",
-      "chave": "whatsapp",
-      "variantes": [
-        "whatsapp"
-      ],
-      "indice": 14,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 17,
       "termo": "itau",
       "chave": "itau",
       "variantes": [
@@ -175,6 +165,16 @@
       ],
       "indice": 14,
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 17,
+      "termo": "whatsapp",
+      "chave": "whatsapp",
+      "variantes": [
+        "whatsapp"
+      ],
+      "indice": 14,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 18,
@@ -198,16 +198,6 @@
     },
     {
       "posicao": 20,
-      "termo": "valor dolar",
-      "chave": "valor dolar",
-      "variantes": [
-        "valor dolar"
-      ],
-      "indice": 12,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 21,
       "termo": "sintegra",
       "chave": "sintegra",
       "variantes": [
@@ -217,24 +207,34 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 22,
-      "termo": "valor do dolar",
-      "chave": "valor do dolar",
+      "posicao": 21,
+      "termo": "gov",
+      "chave": "gov",
       "variantes": [
-        "valor do dolar"
+        "gov"
       ],
       "indice": 9,
-      "nucleoInvestimentos": true
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 22,
+      "termo": "unimed",
+      "chave": "unimed",
+      "variantes": [
+        "unimed"
+      ],
+      "indice": 9,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 23,
-      "termo": "dolar real",
-      "chave": "dolar real",
+      "termo": "google",
+      "chave": "google",
       "variantes": [
-        "dolar real"
+        "google"
       ],
-      "indice": 9,
-      "nucleoInvestimentos": true
+      "indice": 8,
+      "nucleoInvestimentos": false
     }
   ],
   "emAlta": [
@@ -257,9 +257,9 @@
       "variantes": [
         "caixa econômica federal instabilidade"
       ],
-      "crescimentoPct": null,
-      "aumentoRepentino": true,
-      "rotuloFonte": "Aumento repentino",
+      "crescimentoPct": 3250,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 3.250%",
       "nucleoInvestimentos": false
     },
     {
@@ -269,9 +269,9 @@
       "variantes": [
         "saev sistema de avaliação educar pra valer"
       ],
-      "crescimentoPct": 750,
+      "crescimentoPct": 600,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 750%",
+      "rotuloFonte": "Mais 600%",
       "nucleoInvestimentos": false
     },
     {
@@ -305,29 +305,41 @@
       "variantes": [
         "caixa econômica federal"
       ],
-      "crescimentoPct": 160,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 160%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "fxfx",
-      "chave": "fxfx",
-      "variantes": [
-        "fxfx"
-      ],
       "crescimentoPct": 140,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 140%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 8,
-      "termo": "bitcoin hoje real",
-      "chave": "bitcoin hoje real",
+      "posicao": 7,
+      "termo": "banco master",
+      "chave": "banco master",
       "variantes": [
-        "bitcoin hoje real"
+        "banco master"
+      ],
+      "crescimentoPct": 130,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 130%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
+      "termo": "fxfx",
+      "chave": "fxfx",
+      "variantes": [
+        "fxfx"
+      ],
+      "crescimentoPct": 130,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 130%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
+      "termo": "dividendo",
+      "chave": "dividendo",
+      "variantes": [
+        "dividendo"
       ],
       "crescimentoPct": 120,
       "aumentoRepentino": false,
@@ -335,55 +347,19 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 9,
-      "termo": "banco master",
-      "chave": "banco master",
-      "variantes": [
-        "banco master"
-      ],
-      "crescimentoPct": 110,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 110%",
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 10,
-      "termo": "dividendo",
-      "chave": "dividendo",
+      "termo": "bitcoin hoje real",
+      "chave": "bitcoin hoje real",
       "variantes": [
-        "dividendo"
+        "bitcoin hoje real"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 90,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 90%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 11,
-      "termo": "best seo tool",
-      "chave": "best seo tool",
-      "variantes": [
-        "best seo tool"
-      ],
-      "crescimentoPct": 80,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 12,
-      "termo": "santander financiamentos",
-      "chave": "santander financiamentos",
-      "variantes": [
-        "santander financiamentos"
-      ],
-      "crescimentoPct": 80,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 13,
       "termo": "nfse",
       "chave": "nfse",
       "variantes": [
@@ -395,43 +371,43 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 14,
+      "posicao": 12,
+      "termo": "bitcoin dólar",
+      "chave": "bitcoin dolar",
+      "variantes": [
+        "bitcoin dólar"
+      ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 13,
       "termo": "humana saude nordeste",
       "chave": "humana saude nordeste",
       "variantes": [
         "humana saude nordeste"
       ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 14,
+      "termo": "santander financiamentos",
+      "chave": "santander financiamentos",
+      "variantes": [
+        "santander financiamentos"
+      ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 15,
-      "termo": "nfse nacional",
-      "chave": "nfse nacional",
-      "variantes": [
-        "nfse nacional"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
-      "termo": "nota fiscal nacional",
-      "chave": "nota fiscal nacional",
-      "variantes": [
-        "nota fiscal nacional"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 17,
       "termo": "nota fiscal mei",
       "chave": "nota fiscal mei",
       "variantes": [
@@ -443,31 +419,31 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 16,
+      "termo": "humanas saude",
+      "chave": "humanas saude",
+      "variantes": [
+        "humanas saude"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 17,
+      "termo": "cef",
+      "chave": "cef",
+      "variantes": [
+        "cef"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": false
+    },
+    {
       "posicao": 18,
-      "termo": "crefisa",
-      "chave": "crefisa",
-      "variantes": [
-        "crefisa"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 19,
-      "termo": "ajuda instagram",
-      "chave": "ajuda instagram",
-      "variantes": [
-        "ajuda instagram"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 20,
       "termo": "meu imposto de renda",
       "chave": "meu imposto de renda",
       "variantes": [
@@ -479,11 +455,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 21,
-      "termo": "portal nacional nfse",
-      "chave": "portal nacional nfse",
+      "posicao": 19,
+      "termo": "nota fiscal nacional",
+      "chave": "nota fiscal nacional",
       "variantes": [
-        "portal nacional nfse"
+        "nota fiscal nacional"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -491,11 +467,35 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 22,
-      "termo": "banco volkswagen",
-      "chave": "banco volkswagen",
+      "posicao": 20,
+      "termo": "ajuda instagram",
+      "chave": "ajuda instagram",
       "variantes": [
-        "banco volkswagen"
+        "ajuda instagram"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 21,
+      "termo": "nfse nacional",
+      "chave": "nfse nacional",
+      "variantes": [
+        "nfse nacional"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 22,
+      "termo": "unimed maranhão do sul",
+      "chave": "unimed maranhao do sul",
+      "variantes": [
+        "unimed maranhão do sul"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
@@ -504,10 +504,10 @@
     },
     {
       "posicao": 23,
-      "termo": "internet banking caixa",
-      "chave": "internet banking caixa",
+      "termo": "fies",
+      "chave": "fies",
       "variantes": [
-        "internet banking caixa"
+        "fies"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
@@ -516,10 +516,10 @@
     },
     {
       "posicao": 24,
-      "termo": "cef",
-      "chave": "cef",
+      "termo": "banco volkswagen",
+      "chave": "banco volkswagen",
       "variantes": [
-        "cef"
+        "banco volkswagen"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
