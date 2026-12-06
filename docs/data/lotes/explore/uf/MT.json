@@ -1,7 +1,7 @@
 {
   "uf": "MT",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-05T19:02:20.500Z",
+  "consultadoEm": "2026-12-06T08:51:25.977Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 72,
+      "indice": 68,
       "nucleoInvestimentos": false
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "caixa"
       ],
-      "indice": 39,
+      "indice": 40,
       "nucleoInvestimentos": false
     },
     {
@@ -52,7 +52,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 33,
+      "indice": 32,
       "nucleoInvestimentos": false
     },
     {
@@ -62,7 +62,7 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 30,
+      "indice": 29,
       "nucleoInvestimentos": false
     },
     {
@@ -77,6 +77,16 @@
     },
     {
       "posicao": 8,
+      "termo": "bradesco",
+      "chave": "bradesco",
+      "variantes": [
+        "bradesco"
+      ],
+      "indice": 25,
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 9,
       "termo": "fgts",
       "chave": "fgts",
       "variantes": [
@@ -86,21 +96,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
+      "posicao": 10,
       "termo": "banco do brasil",
       "chave": "banco do brasil",
       "variantes": [
         "banco do brasil"
-      ],
-      "indice": 22,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 10,
-      "termo": "bradesco",
-      "chave": "bradesco",
-      "variantes": [
-        "bradesco"
       ],
       "indice": 22,
       "nucleoInvestimentos": true
@@ -122,26 +122,26 @@
       "variantes": [
         "nota fiscal"
       ],
-      "indice": 20,
+      "indice": 21,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 13,
-      "termo": "empréstimo",
-      "chave": "emprestimo",
+      "termo": "crédito",
+      "chave": "credito",
       "variantes": [
-        "empréstimo",
-        "emprestimo"
+        "crédito"
       ],
       "indice": 18,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 14,
-      "termo": "crédito",
-      "chave": "credito",
+      "termo": "empréstimo",
+      "chave": "emprestimo",
       "variantes": [
-        "crédito"
+        "empréstimo",
+        "emprestimo"
       ],
       "indice": 18,
       "nucleoInvestimentos": true
@@ -153,11 +153,21 @@
       "variantes": [
         "sicredi"
       ],
-      "indice": 16,
+      "indice": 17,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 16,
+      "termo": "bitcoin",
+      "chave": "bitcoin",
+      "variantes": [
+        "bitcoin"
+      ],
+      "indice": 14,
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 17,
       "termo": "itau",
       "chave": "itau",
       "variantes": [
@@ -167,7 +177,7 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 17,
+      "posicao": 18,
       "termo": "prefeitura cuiaba",
       "chave": "prefeitura cuiaba",
       "variantes": [
@@ -177,7 +187,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 18,
+      "posicao": 19,
       "termo": "imposto de renda",
       "chave": "imposto de renda",
       "variantes": [
@@ -187,7 +197,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 19,
+      "posicao": 20,
       "termo": "nfse",
       "chave": "nfse",
       "variantes": [
@@ -197,17 +207,17 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 20,
+      "posicao": 21,
       "termo": "sintegra",
       "chave": "sintegra",
       "variantes": [
         "sintegra"
       ],
-      "indice": 11,
+      "indice": 12,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 21,
+      "posicao": 22,
       "termo": "sicoob",
       "chave": "sicoob",
       "variantes": [
@@ -217,7 +227,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 22,
+      "posicao": 23,
       "termo": "euro",
       "chave": "euro",
       "variantes": [
@@ -225,16 +235,6 @@
       ],
       "indice": 11,
       "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 23,
-      "termo": "valor dolar",
-      "chave": "valor dolar",
-      "variantes": [
-        "valor dolar"
-      ],
-      "indice": 10,
-      "nucleoInvestimentos": true
     }
   ],
   "emAlta": [
@@ -245,9 +245,9 @@
       "variantes": [
         "caixa econômica federal instabilidade"
       ],
-      "crescimentoPct": 1350,
+      "crescimentoPct": 450,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.350%",
+      "rotuloFonte": "Mais 450%",
       "nucleoInvestimentos": false
     },
     {
@@ -264,58 +264,59 @@
     },
     {
       "posicao": 3,
+      "termo": "valor bitcoin dólar",
+      "chave": "valor bitcoin dolar",
+      "variantes": [
+        "valor bitcoin dólar",
+        "valor bitcoin dolar"
+      ],
+      "crescimentoPct": 200,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 200%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 4,
       "termo": "cotação bitcoin hoje",
       "chave": "cotacao bitcoin hoje",
       "variantes": [
         "cotação bitcoin hoje"
       ],
-      "crescimentoPct": 140,
+      "crescimentoPct": 150,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 140%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 4,
-      "termo": "dividendo",
-      "chave": "dividendo",
-      "variantes": [
-        "dividendo"
-      ],
-      "crescimentoPct": 120,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 120%",
+      "rotuloFonte": "Mais 150%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 5,
-      "termo": "banco master",
-      "chave": "banco master",
+      "termo": "bitcoin dolar",
+      "chave": "bitcoin dolar",
       "variantes": [
-        "banco master"
-      ],
-      "crescimentoPct": 120,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 120%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 6,
-      "termo": "caixa econômica federal",
-      "chave": "caixa economica federal",
-      "variantes": [
-        "caixa econômica federal"
+        "bitcoin dolar"
       ],
       "crescimentoPct": 110,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 110%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 6,
+      "termo": "bitcoin",
+      "chave": "bitcoin",
+      "variantes": [
+        "bitcoin"
+      ],
+      "crescimentoPct": 100,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 100%",
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 7,
-      "termo": "fies",
-      "chave": "fies",
+      "termo": "consulta dar",
+      "chave": "consulta dar",
       "variantes": [
-        "fies"
+        "consulta dar"
       ],
       "crescimentoPct": 100,
       "aumentoRepentino": false,
@@ -324,26 +325,26 @@
     },
     {
       "posicao": 8,
-      "termo": "carbank",
-      "chave": "carbank",
+      "termo": "fies",
+      "chave": "fies",
       "variantes": [
-        "carbank"
+        "fies"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 90,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 90%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 9,
-      "termo": "bitcoin dolar",
-      "chave": "bitcoin dolar",
+      "termo": "dividendo",
+      "chave": "dividendo",
       "variantes": [
-        "bitcoin dolar"
+        "dividendo"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 90,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 90%",
       "nucleoInvestimentos": true
     },
     {
@@ -353,13 +354,25 @@
       "variantes": [
         "bitcoin hoje dólar"
       ],
-      "crescimentoPct": 70,
+      "crescimentoPct": 80,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
+      "rotuloFonte": "Mais 80%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 11,
+      "termo": "bitcoin hoje",
+      "chave": "bitcoin hoje",
+      "variantes": [
+        "bitcoin hoje"
+      ],
+      "crescimentoPct": 80,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 80%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 12,
       "termo": "nota fiscal mei",
       "chave": "nota fiscal mei",
       "variantes": [
@@ -371,11 +384,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 12,
-      "termo": "consulta dar",
-      "chave": "consulta dar",
+      "posicao": 13,
+      "termo": "emitir nota fiscal",
+      "chave": "emitir nota fiscal",
       "variantes": [
-        "consulta dar"
+        "emitir nota fiscal"
       ],
       "crescimentoPct": 70,
       "aumentoRepentino": false,
@@ -383,7 +396,31 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 13,
+      "posicao": 14,
+      "termo": "caixa econômica federal",
+      "chave": "caixa economica federal",
+      "variantes": [
+        "caixa econômica federal"
+      ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 15,
+      "termo": "carbank",
+      "chave": "carbank",
+      "variantes": [
+        "carbank"
+      ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 16,
       "termo": "emitir nota fiscal mei",
       "chave": "emitir nota fiscal mei",
       "variantes": [
@@ -395,23 +432,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 14,
-      "termo": "bitcoin hoje",
-      "chave": "bitcoin hoje",
+      "posicao": 17,
+      "termo": "automóvel",
+      "chave": "automovel",
       "variantes": [
-        "bitcoin hoje"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 15,
-      "termo": "emitir nota fiscal",
-      "chave": "emitir nota fiscal",
-      "variantes": [
-        "emitir nota fiscal"
+        "automóvel"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -419,7 +444,19 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 16,
+      "posicao": 18,
+      "termo": "bitcoin usd",
+      "chave": "bitcoin usd",
+      "variantes": [
+        "bitcoin usd"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 19,
       "termo": "iptu cuiaba",
       "chave": "iptu cuiaba",
       "variantes": [
@@ -431,7 +468,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 17,
+      "posicao": 20,
       "termo": "portal nacional nfse",
       "chave": "portal nacional nfse",
       "variantes": [
@@ -443,11 +480,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 18,
-      "termo": "valor bitcoin dolar",
-      "chave": "valor bitcoin dolar",
+      "posicao": 21,
+      "termo": "bitcoin hoje usd",
+      "chave": "bitcoin hoje usd",
       "variantes": [
-        "valor bitcoin dolar"
+        "bitcoin hoje usd"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
@@ -455,31 +492,19 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 19,
-      "termo": "iptu cuiaba 2026",
-      "chave": "iptu cuiaba 2026",
+      "posicao": 22,
+      "termo": "c6 financiamento",
+      "chave": "c6 financiamento",
       "variantes": [
-        "iptu cuiaba 2026"
+        "c6 financiamento"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
-      "posicao": 20,
-      "termo": "portal nfse",
-      "chave": "portal nfse",
-      "variantes": [
-        "portal nfse"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 21,
+      "posicao": 23,
       "termo": "cartão de crédito",
       "chave": "cartao de credito",
       "variantes": [
@@ -491,19 +516,7 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 22,
-      "termo": "mutua",
-      "chave": "mutua",
-      "variantes": [
-        "mutua"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 23,
+      "posicao": 24,
       "termo": "nfse nacional",
       "chave": "nfse nacional",
       "variantes": [
@@ -512,30 +525,6 @@
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 24,
-      "termo": "poupança",
-      "chave": "poupanca",
-      "variantes": [
-        "poupança"
-      ],
-      "crescimentoPct": 40,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 25,
-      "termo": "nfse",
-      "chave": "nfse",
-      "variantes": [
-        "nfse"
-      ],
-      "crescimentoPct": 40,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
       "nucleoInvestimentos": false
     }
   ]
