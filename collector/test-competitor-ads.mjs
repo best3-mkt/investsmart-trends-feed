@@ -29,6 +29,7 @@ assert.equal(classify("SVN INVESTIMENTOS", "SVN Investimentos").tema, "instituci
 assert.equal(classify("Guia gratuito do dólar").oferta, "isca_digital");
 assert.equal(classify(">> Fale agora com um especialista").oferta, "contato_direto");
 assert.equal(classify("Abra a conta dos seus filhos").oferta, "produto_conta");
+assert.equal(classify("Offshore, holding ou trust?").oferta, "conteudo");
 
 // Fixtures.
 const config = {

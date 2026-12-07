@@ -92,7 +92,7 @@ Aba "Anúncios de concorrentes" do InvestSmart Intelligence.
 - Publicação: `node collector/competitor-ads.mjs build` gera `docs/data/competitor-ads.json` e `docs/data/competitor-ads-status.json` com a mesma `versaoDados`.
 - Métricas: anúncios ativos estimados por página (contagem da própria Biblioteca), variação contra a coleta anterior, anúncios novos em 7 dias, idade mediana, criativos (títulos) com número de variações e dias no ar, tema e tipo de oferta.
 - Limites: a Meta não divulga investimento nem impressões de anúncios comerciais no Brasil, e o feed não os estima. Com mais de 50 anúncios ativos, a amostra traz os mais recentes; nesse caso a contagem de novos pode ser um piso (`novos7dParcial`) e a idade máxima fica `null`.
-- Classificação: regras sobre o título (`TEMAS` e `OFERTAS` em `competitor-ads.mjs`, versão `regras_de_dominio_anuncios_v1`). Títulos vazios ou dinâmicos ficam `sem_texto`.
+- Classificação: regras sobre o título (`TEMAS` e `OFERTAS` em `competitor-ads.mjs`, versão `regras_de_dominio_anuncios_v1`). Títulos vazios ou dinâmicos ficam `sem_texto`; título sem isca, contato ou produto fica com oferta `conteudo`.
 - Falha fechada: coleta com campos inválidos é rejeitada; concorrente sem coleta fica `null`; com menos de 6 concorrentes coletados o feed não é publicado.
 
 ## Validação local

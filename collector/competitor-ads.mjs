@@ -79,7 +79,7 @@ export function classify(title, pageName = "") {
   const n = normalize(clean);
   if (pageName && n === normalize(pageName)) return { tema: "institucional", oferta: "institucional" };
   const tema = TEMAS.find(([, re]) => re.test(n))?.[0] ?? "outros";
-  const oferta = OFERTAS.find(([, re]) => re.test(n))?.[0] ?? "institucional";
+  const oferta = OFERTAS.find(([, re]) => re.test(n))?.[0] ?? "conteudo";
   return { tema, oferta };
 }
 
