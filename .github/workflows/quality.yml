@@ -46,3 +46,9 @@ jobs:
 
       - name: Validar feed versionado
         run: node collector/validate.mjs
+
+      - name: Testar e validar feed de anúncios de concorrentes
+        run: |
+          node --check collector/competitor-ads.mjs
+          node collector/test-competitor-ads.mjs
+          node collector/competitor-ads.mjs validate

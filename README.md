@@ -83,6 +83,18 @@ Variáveis opcionais: `EXPLORE_TIME` (padrão `now 7-d`) e `EXPLORE_COMPARE_TERM
 
 Riscos: por ser fonte não oficial, o Google pode limitar os IPs do GitHub Actions ou mudar o formato. Nesse caso, a alternativa é um runner self-hosted.
 
+### Anúncios de concorrentes (Biblioteca de Anúncios da Meta)
+
+Aba "Anúncios de concorrentes" do InvestSmart Intelligence.
+
+- Concorrentes e páginas: `collector/competitor-ads-config.json` (um ou mais `pageId` por concorrente).
+- Coleta: semanal, feita pelo Claude com o conector Meta Ads (`ads_library_search`), país BR, anúncios ativos, uma consulta por `pageId`, até 50 anúncios por página. A coleta bruta é gravada em `docs/data/history/competitor-ads/AAAA-MM-DD.json` (formato `coleta_bruta_v1`).
+- Publicação: `node collector/competitor-ads.mjs build` gera `docs/data/competitor-ads.json` e `docs/data/competitor-ads-status.json` com a mesma `versaoDados`.
+- Métricas: anúncios ativos estimados por página (contagem da própria Biblioteca), variação contra a coleta anterior, anúncios novos em 7 dias, idade mediana, criativos (títulos) com número de variações e dias no ar, tema e tipo de oferta.
+- Limites: a Meta não divulga investimento nem impressões de anúncios comerciais no Brasil, e o feed não os estima. Com mais de 50 anúncios ativos, a amostra traz os mais recentes; nesse caso a contagem de novos pode ser um piso (`novos7dParcial`) e a idade máxima fica `null`.
+- Classificação: regras sobre o título (`TEMAS` e `OFERTAS` em `competitor-ads.mjs`, versão `regras_de_dominio_anuncios_v1`). Títulos vazios ou dinâmicos ficam `sem_texto`.
+- Falha fechada: coleta com campos inválidos é rejeitada; concorrente sem coleta fica `null`; com menos de 6 concorrentes coletados o feed não é publicado.
+
 ## Validação local
 
 ```bash
