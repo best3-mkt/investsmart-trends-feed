@@ -1,7 +1,7 @@
 {
   "uf": "RJ",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-13T01:36:28.040Z",
+  "consultadoEm": "2026-12-13T15:10:12.080Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 55,
+      "indice": 58,
       "nucleoInvestimentos": false
     },
     {
@@ -32,7 +32,7 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 47,
+      "indice": 50,
       "nucleoInvestimentos": true
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "caixa"
       ],
-      "indice": 42,
+      "indice": 40,
       "nucleoInvestimentos": false
     },
     {
@@ -52,7 +52,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 37,
+      "indice": 38,
       "nucleoInvestimentos": false
     },
     {
@@ -67,24 +67,24 @@
     },
     {
       "posicao": 7,
+      "termo": "serasa",
+      "chave": "serasa",
+      "variantes": [
+        "serasa"
+      ],
+      "indice": 33,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
       "termo": "itau",
       "chave": "itau",
       "variantes": [
         "itau",
         "itaú"
       ],
-      "indice": 31,
+      "indice": 32,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 8,
-      "termo": "serasa",
-      "chave": "serasa",
-      "variantes": [
-        "serasa"
-      ],
-      "indice": 30,
-      "nucleoInvestimentos": false
     },
     {
       "posicao": 9,
@@ -94,7 +94,7 @@
         "empréstimo",
         "emprestimo"
       ],
-      "indice": 24,
+      "indice": 25,
       "nucleoInvestimentos": true
     },
     {
@@ -104,7 +104,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 20,
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
@@ -119,6 +119,16 @@
     },
     {
       "posicao": 12,
+      "termo": "nota fiscal",
+      "chave": "nota fiscal",
+      "variantes": [
+        "nota fiscal"
+      ],
+      "indice": 19,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
       "termo": "imposto",
       "chave": "imposto",
       "variantes": [
@@ -128,34 +138,24 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 13,
-      "termo": "nota fiscal",
-      "chave": "nota fiscal",
-      "variantes": [
-        "nota fiscal"
-      ],
-      "indice": 18,
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 14,
-      "termo": "bitcoin",
-      "chave": "bitcoin",
-      "variantes": [
-        "bitcoin"
-      ],
-      "indice": 18,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 15,
       "termo": "fgts",
       "chave": "fgts",
       "variantes": [
         "fgts"
       ],
-      "indice": 16,
+      "indice": 18,
       "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 15,
+      "termo": "bitcoin",
+      "chave": "bitcoin",
+      "variantes": [
+        "bitcoin"
+      ],
+      "indice": 17,
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 16,
@@ -164,7 +164,7 @@
       "variantes": [
         "instituto nacional do seguro social"
       ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": false
     },
     {
@@ -179,23 +179,23 @@
     },
     {
       "posicao": 18,
-      "termo": "nubank",
-      "chave": "nubank",
-      "variantes": [
-        "nubank"
-      ],
-      "indice": 12,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 19,
       "termo": "santander",
       "chave": "santander",
       "variantes": [
         "santander"
       ],
-      "indice": 12,
+      "indice": 13,
       "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 19,
+      "termo": "nubank",
+      "chave": "nubank",
+      "variantes": [
+        "nubank"
+      ],
+      "indice": 13,
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 20,
@@ -209,13 +209,13 @@
     },
     {
       "posicao": 21,
-      "termo": "imposto de renda",
-      "chave": "imposto de renda",
+      "termo": "dolar real",
+      "chave": "dolar real",
       "variantes": [
-        "imposto de renda"
+        "dolar real"
       ],
       "indice": 11,
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 22,
@@ -248,9 +248,9 @@
       "variantes": [
         "aluno online boletim"
       ],
-      "crescimentoPct": 1600,
+      "crescimentoPct": 1700,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.600%",
+      "rotuloFonte": "Mais 1.700%",
       "nucleoInvestimentos": false
     },
     {
@@ -291,26 +291,26 @@
     },
     {
       "posicao": 6,
-      "termo": "aluno online",
-      "chave": "aluno online",
-      "variantes": [
-        "aluno online"
-      ],
-      "crescimentoPct": 250,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
       "termo": "palmeiras",
       "chave": "palmeiras",
       "variantes": [
         "palmeiras"
       ],
-      "crescimentoPct": 250,
+      "crescimentoPct": 350,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
+      "rotuloFonte": "Mais 350%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 7,
+      "termo": "aluno online",
+      "chave": "aluno online",
+      "variantes": [
+        "aluno online"
+      ],
+      "crescimentoPct": 300,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 300%",
       "nucleoInvestimentos": false
     },
     {
@@ -332,9 +332,9 @@
       "variantes": [
         "tokio marine portal do corretor"
       ],
-      "crescimentoPct": 90,
+      "crescimentoPct": 100,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
+      "rotuloFonte": "Mais 100%",
       "nucleoInvestimentos": false
     },
     {
@@ -363,15 +363,27 @@
     },
     {
       "posicao": 12,
-      "termo": "bitcoin em dolar hoje",
-      "chave": "bitcoin em dolar hoje",
+      "termo": "automóvel",
+      "chave": "automovel",
       "variantes": [
-        "bitcoin em dolar hoje"
+        "automóvel"
       ],
-      "crescimentoPct": 60,
+      "crescimentoPct": 40,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": true
+      "rotuloFonte": "Mais 40%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
+      "termo": "clima para amanhã",
+      "chave": "clima para amanha",
+      "variantes": [
+        "clima para amanhã"
+      ],
+      "crescimentoPct": 40,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 40%",
+      "nucleoInvestimentos": false
     }
   ]
 }
