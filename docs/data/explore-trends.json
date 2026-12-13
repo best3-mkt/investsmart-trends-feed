@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "versaoDados": "758bbd91388e6297",
-  "geradoEm": "2026-12-13T01:38:10.046Z",
+  "versaoDados": "e0f2b7e087042072",
+  "geradoEm": "2026-12-13T15:02:00.707Z",
   "origemExtracao": "google_trends_explore_categoria",
   "fonteOficial": "Google Trends Explore — endpoints públicos não oficiais",
   "categoria": {
@@ -13,7 +13,7 @@
   "coleta": {
     "modo": "lotes",
     "coletaMaisAntiga": "2026-12-12T09:33:55.536Z",
-    "coletaMaisRecente": "2026-12-13T01:38:09.984Z",
+    "coletaMaisRecente": "2026-12-13T15:02:00.647Z",
     "validadeHoras": 48
   },
   "ufConsultadas": 27,
@@ -458,10 +458,20 @@
     {
       "uf": "AC",
       "status": "com_dados",
-      "consultadoEm": "2026-12-12T09:35:07.714Z",
+      "consultadoEm": "2026-12-13T15:00:46.268Z",
       "top": [
         {
           "posicao": 1,
+          "termo": "banco",
+          "chave": "banco",
+          "variantes": [
+            "banco"
+          ],
+          "indice": 100,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 2,
           "termo": "dolar",
           "chave": "dolar",
           "variantes": [
@@ -472,23 +482,13 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 2,
-          "termo": "banco",
-          "chave": "banco",
-          "variantes": [
-            "banco"
-          ],
-          "indice": 98,
-          "nucleoInvestimentos": false
-        },
-        {
           "posicao": 3,
           "termo": "caixa",
           "chave": "caixa",
           "variantes": [
             "caixa"
           ],
-          "indice": 58,
+          "indice": 59,
           "nucleoInvestimentos": false
         },
         {
@@ -509,7 +509,7 @@
             "empréstimo",
             "emprestimo"
           ],
-          "indice": 44,
+          "indice": 45,
           "nucleoInvestimentos": true
         },
         {
@@ -519,28 +519,28 @@
           "variantes": [
             "dolar hoje"
           ],
-          "indice": 43,
+          "indice": 41,
           "nucleoInvestimentos": true
         },
         {
           "posicao": 7,
-          "termo": "meu inss",
-          "chave": "meu inss",
-          "variantes": [
-            "meu inss"
-          ],
-          "indice": 30,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 8,
           "termo": "banco do brasil",
           "chave": "banco do brasil",
           "variantes": [
             "banco do brasil"
           ],
-          "indice": 29,
+          "indice": 32,
           "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 8,
+          "termo": "meu inss",
+          "chave": "meu inss",
+          "variantes": [
+            "meu inss"
+          ],
+          "indice": 31,
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 9,
@@ -549,21 +549,11 @@
           "variantes": [
             "fgts"
           ],
-          "indice": 25,
+          "indice": 24,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 10,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "indice": 24,
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 11,
           "termo": "unimed",
           "chave": "unimed",
           "variantes": [
@@ -573,17 +563,57 @@
           "nucleoInvestimentos": false
         },
         {
+          "posicao": 11,
+          "termo": "bitcoin",
+          "chave": "bitcoin",
+          "variantes": [
+            "bitcoin"
+          ],
+          "indice": 21,
+          "nucleoInvestimentos": true
+        },
+        {
           "posicao": 12,
+          "termo": "consignado",
+          "chave": "consignado",
+          "variantes": [
+            "consignado"
+          ],
+          "indice": 20,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 13,
+          "termo": "imposto",
+          "chave": "imposto",
+          "variantes": [
+            "imposto"
+          ],
+          "indice": 20,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 14,
+          "termo": "bradesco",
+          "chave": "bradesco",
+          "variantes": [
+            "bradesco"
+          ],
+          "indice": 18,
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 15,
           "termo": "cartão de crédito",
           "chave": "cartao de credito",
           "variantes": [
             "cartão de crédito"
           ],
-          "indice": 17,
+          "indice": 18,
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 13,
+          "posicao": 16,
           "termo": "nubank",
           "chave": "nubank",
           "variantes": [
@@ -593,53 +623,23 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 14,
-          "termo": "nota fiscal",
-          "chave": "nota fiscal",
-          "variantes": [
-            "nota fiscal"
-          ],
-          "indice": 16,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 15,
+          "posicao": 17,
           "termo": "instituto nacional do seguro social",
           "chave": "instituto nacional do seguro social",
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "indice": 16,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 16,
-          "termo": "bradesco",
-          "chave": "bradesco",
-          "variantes": [
-            "bradesco"
-          ],
-          "indice": 16,
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 17,
-          "termo": "euro",
-          "chave": "euro",
-          "variantes": [
-            "euro"
-          ],
-          "indice": 13,
+          "indice": 17,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 18,
-          "termo": "poupança",
-          "chave": "poupanca",
+          "termo": "nota fiscal",
+          "chave": "nota fiscal",
           "variantes": [
-            "poupança"
+            "nota fiscal"
           ],
-          "indice": 13,
+          "indice": 17,
           "nucleoInvestimentos": false
         },
         {
@@ -649,47 +649,47 @@
           "variantes": [
             "bts"
           ],
-          "indice": 13,
+          "indice": 15,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 20,
-          "termo": "imposto de renda",
-          "chave": "imposto de renda",
+          "termo": "euro",
+          "chave": "euro",
           "variantes": [
-            "imposto de renda"
+            "euro"
           ],
-          "indice": 12,
+          "indice": 13,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 21,
+          "termo": "sicoob",
+          "chave": "sicoob",
+          "variantes": [
+            "sicoob"
+          ],
+          "indice": 13,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 22,
           "termo": "itau",
           "chave": "itau",
           "variantes": [
             "itau"
           ],
-          "indice": 11,
+          "indice": 12,
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 22,
-          "termo": "pix",
-          "chave": "pix",
+          "posicao": 23,
+          "termo": "imposto de renda",
+          "chave": "imposto de renda",
           "variantes": [
-            "pix"
+            "imposto de renda"
           ],
           "indice": 11,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 23,
-          "termo": "unimed rio branco",
-          "chave": "unimed rio branco",
-          "variantes": [
-            "unimed rio branco"
-          ],
-          "indice": 10,
           "nucleoInvestimentos": false
         }
       ],
@@ -708,6 +708,18 @@
         },
         {
           "posicao": 2,
+          "termo": "crédito consignado",
+          "chave": "credito consignado",
+          "variantes": [
+            "crédito consignado"
+          ],
+          "crescimentoPct": null,
+          "aumentoRepentino": true,
+          "rotuloFonte": "Aumento repentino",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 3,
           "termo": "valores a receber banco central",
           "chave": "valores a receber banco central",
           "variantes": [
@@ -719,23 +731,11 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 3,
-          "termo": "contabilidade facilitada acesso",
-          "chave": "contabilidade facilitada acesso",
-          "variantes": [
-            "contabilidade facilitada acesso"
-          ],
-          "crescimentoPct": null,
-          "aumentoRepentino": true,
-          "rotuloFonte": "Aumento repentino",
-          "nucleoInvestimentos": false
-        },
-        {
           "posicao": 4,
-          "termo": "ifrs",
-          "chave": "ifrs",
+          "termo": "bv financeira",
+          "chave": "bv financeira",
           "variantes": [
-            "ifrs"
+            "bv financeira"
           ],
           "crescimentoPct": null,
           "aumentoRepentino": true,
@@ -744,10 +744,10 @@
         },
         {
           "posicao": 5,
-          "termo": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
-          "chave": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
+          "termo": "consultar cpf receita federal",
+          "chave": "consultar cpf receita federal",
           "variantes": [
-            "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026"
+            "consultar cpf receita federal"
           ],
           "crescimentoPct": null,
           "aumentoRepentino": true,
@@ -768,10 +768,34 @@
         },
         {
           "posicao": 7,
-          "termo": "simulador habitacional caixa",
-          "chave": "simulador habitacional caixa",
+          "termo": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
+          "chave": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
           "variantes": [
-            "simulador habitacional caixa"
+            "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026"
+          ],
+          "crescimentoPct": null,
+          "aumentoRepentino": true,
+          "rotuloFonte": "Aumento repentino",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 8,
+          "termo": "empréstimo pessoal online",
+          "chave": "emprestimo pessoal online",
+          "variantes": [
+            "empréstimo pessoal online"
+          ],
+          "crescimentoPct": null,
+          "aumentoRepentino": true,
+          "rotuloFonte": "Aumento repentino",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 9,
+          "termo": "cotação hgbs11",
+          "chave": "cotacao hgbs11",
+          "variantes": [
+            "cotação hgbs11"
           ],
           "crescimentoPct": 4900,
           "aumentoRepentino": false,
@@ -779,71 +803,35 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 8,
-          "termo": "serasa consumidor consulta cpf",
-          "chave": "serasa consumidor consulta cpf",
-          "variantes": [
-            "serasa consumidor consulta cpf"
-          ],
-          "crescimentoPct": 3550,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 3.550%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 9,
-          "termo": "crédito consignado",
-          "chave": "credito consignado",
-          "variantes": [
-            "crédito consignado"
-          ],
-          "crescimentoPct": 2250,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 2.250%",
-          "nucleoInvestimentos": true
-        },
-        {
           "posicao": 10,
-          "termo": "pagbank seguro residencial",
-          "chave": "pagbank seguro residencial",
+          "termo": "simulador habitacional caixa",
+          "chave": "simulador habitacional caixa",
           "variantes": [
-            "pagbank seguro residencial"
+            "simulador habitacional caixa"
           ],
-          "crescimentoPct": 2100,
+          "crescimentoPct": 3950,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 2.100%",
+          "rotuloFonte": "Mais 3.950%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 11,
-          "termo": "contraloria general del estado",
-          "chave": "contraloria general del estado",
-          "variantes": [
-            "contraloria general del estado"
-          ],
-          "crescimentoPct": 400,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 400%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 12,
           "termo": "bitcoin hoje dólar",
           "chave": "bitcoin hoje dolar",
           "variantes": [
             "bitcoin hoje dólar"
           ],
-          "crescimentoPct": 350,
+          "crescimentoPct": 300,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 350%",
+          "rotuloFonte": "Mais 300%",
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 13,
-          "termo": "bitcoin usd",
-          "chave": "bitcoin usd",
+          "posicao": 12,
+          "termo": "bitcoin hoje usd",
+          "chave": "bitcoin hoje usd",
           "variantes": [
-            "bitcoin usd"
+            "bitcoin hoje usd"
           ],
           "crescimentoPct": 250,
           "aumentoRepentino": false,
@@ -851,11 +839,23 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 14,
-          "termo": "cartão de todos",
-          "chave": "cartao de todos",
+          "posicao": 13,
+          "termo": "idib banca",
+          "chave": "idib banca",
           "variantes": [
-            "cartão de todos"
+            "idib banca"
+          ],
+          "crescimentoPct": 250,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 250%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 14,
+          "termo": "jcb",
+          "chave": "jcb",
+          "variantes": [
+            "jcb"
           ],
           "crescimentoPct": 200,
           "aumentoRepentino": false,
@@ -864,22 +864,22 @@
         },
         {
           "posicao": 15,
-          "termo": "bitcoin hoje usd",
-          "chave": "bitcoin hoje usd",
+          "termo": "instituto nacional do seguro social",
+          "chave": "instituto nacional do seguro social",
           "variantes": [
-            "bitcoin hoje usd"
+            "instituto nacional do seguro social"
           ],
           "crescimentoPct": 200,
           "aumentoRepentino": false,
           "rotuloFonte": "Mais 200%",
-          "nucleoInvestimentos": true
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 16,
-          "termo": "bv financeira",
-          "chave": "bv financeira",
+          "termo": "quero bolsa",
+          "chave": "quero bolsa",
           "variantes": [
-            "bv financeira"
+            "quero bolsa"
           ],
           "crescimentoPct": 190,
           "aumentoRepentino": false,
@@ -888,10 +888,22 @@
         },
         {
           "posicao": 17,
-          "termo": "instituto nacional do seguro social",
-          "chave": "instituto nacional do seguro social",
+          "termo": "dólar estadounidense",
+          "chave": "dolar estadounidense",
           "variantes": [
-            "instituto nacional do seguro social"
+            "dólar estadounidense"
+          ],
+          "crescimentoPct": 190,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 190%",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 18,
+          "termo": "contabilidade facilitada",
+          "chave": "contabilidade facilitada",
+          "variantes": [
+            "contabilidade facilitada"
           ],
           "crescimentoPct": 190,
           "aumentoRepentino": false,
@@ -899,11 +911,35 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 18,
-          "termo": "banco do brasil rio branco",
-          "chave": "banco do brasil rio branco",
+          "posicao": 19,
+          "termo": "uol",
+          "chave": "uol",
           "variantes": [
-            "banco do brasil rio branco"
+            "uol"
+          ],
+          "crescimentoPct": 160,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 160%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 20,
+          "termo": "bitcoin usd",
+          "chave": "bitcoin usd",
+          "variantes": [
+            "bitcoin usd"
+          ],
+          "crescimentoPct": 160,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 160%",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 21,
+          "termo": "paranapanema ações",
+          "chave": "paranapanema acoes",
+          "variantes": [
+            "paranapanema ações"
           ],
           "crescimentoPct": 140,
           "aumentoRepentino": false,
@@ -911,95 +947,59 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 19,
-          "termo": "contabilidade facilitada",
-          "chave": "contabilidade facilitada",
-          "variantes": [
-            "contabilidade facilitada"
-          ],
-          "crescimentoPct": 130,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 130%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 20,
-          "termo": "sicoob internet banking",
-          "chave": "sicoob internet banking",
-          "variantes": [
-            "sicoob internet banking"
-          ],
-          "crescimentoPct": 120,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 120%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 21,
-          "termo": "confirmar",
-          "chave": "confirmar",
-          "variantes": [
-            "confirmar"
-          ],
-          "crescimentoPct": 120,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 120%",
-          "nucleoInvestimentos": false
-        },
-        {
           "posicao": 22,
+          "termo": "bradesco financiamentos",
+          "chave": "bradesco financiamentos",
+          "variantes": [
+            "bradesco financiamentos"
+          ],
+          "crescimentoPct": 110,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 110%",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 23,
           "termo": "ajuda instagram",
           "chave": "ajuda instagram",
           "variantes": [
             "ajuda instagram"
           ],
-          "crescimentoPct": 110,
+          "crescimentoPct": 100,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 110%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 23,
-          "termo": "cnd itr",
-          "chave": "cnd itr",
-          "variantes": [
-            "cnd itr"
-          ],
-          "crescimentoPct": 110,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 110%",
+          "rotuloFonte": "Mais 100%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 24,
-          "termo": "bitcoin dólar",
-          "chave": "bitcoin dolar",
+          "termo": "contraloria general del estado",
+          "chave": "contraloria general del estado",
           "variantes": [
-            "bitcoin dólar"
+            "contraloria general del estado"
           ],
-          "crescimentoPct": 110,
+          "crescimentoPct": 90,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 110%",
-          "nucleoInvestimentos": true
+          "rotuloFonte": "Mais 90%",
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 25,
-          "termo": "facio empréstimo",
-          "chave": "facio emprestimo",
+          "termo": "contabilidade facilitada acesso",
+          "chave": "contabilidade facilitada acesso",
           "variantes": [
-            "facio empréstimo"
+            "contabilidade facilitada acesso"
           ],
-          "crescimentoPct": 100,
+          "crescimentoPct": 80,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 100%",
-          "nucleoInvestimentos": true
+          "rotuloFonte": "Mais 80%",
+          "nucleoInvestimentos": false
         }
       ]
     },
     {
       "uf": "AL",
       "status": "com_dados",
-      "consultadoEm": "2026-12-12T09:36:58.336Z",
+      "consultadoEm": "2026-12-13T15:01:39.756Z",
       "top": [
         {
           "posicao": 1,
@@ -1019,7 +1019,7 @@
           "variantes": [
             "banco"
           ],
-          "indice": 85,
+          "indice": 89,
           "nucleoInvestimentos": false
         },
         {
@@ -1029,7 +1029,7 @@
           "variantes": [
             "caixa"
           ],
-          "indice": 76,
+          "indice": 80,
           "nucleoInvestimentos": false
         },
         {
@@ -1039,7 +1039,7 @@
           "variantes": [
             "inss"
           ],
-          "indice": 73,
+          "indice": 68,
           "nucleoInvestimentos": false
         },
         {
@@ -1049,7 +1049,7 @@
           "variantes": [
             "serasa"
           ],
-          "indice": 52,
+          "indice": 53,
           "nucleoInvestimentos": false
         },
         {
@@ -1059,7 +1059,7 @@
           "variantes": [
             "meu inss"
           ],
-          "indice": 50,
+          "indice": 51,
           "nucleoInvestimentos": false
         },
         {
@@ -1095,16 +1095,6 @@
         },
         {
           "posicao": 10,
-          "termo": "bradesco",
-          "chave": "bradesco",
-          "variantes": [
-            "bradesco"
-          ],
-          "indice": 27,
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 11,
           "termo": "banco do brasil",
           "chave": "banco do brasil",
           "variantes": [
@@ -1114,7 +1104,7 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 12,
+          "posicao": 11,
           "termo": "fgts",
           "chave": "fgts",
           "variantes": [
@@ -1124,13 +1114,23 @@
           "nucleoInvestimentos": false
         },
         {
+          "posicao": 12,
+          "termo": "bradesco",
+          "chave": "bradesco",
+          "variantes": [
+            "bradesco"
+          ],
+          "indice": 25,
+          "nucleoInvestimentos": true
+        },
+        {
           "posicao": 13,
           "termo": "nota fiscal",
           "chave": "nota fiscal",
           "variantes": [
             "nota fiscal"
           ],
-          "indice": 23,
+          "indice": 24,
           "nucleoInvestimentos": false
         },
         {
@@ -1181,7 +1181,7 @@
           "variantes": [
             "itau"
           ],
-          "indice": 19,
+          "indice": 18,
           "nucleoInvestimentos": true
         },
         {
@@ -1196,26 +1196,16 @@
         },
         {
           "posicao": 20,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "indice": 15,
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 21,
           "termo": "instituto nacional do seguro social",
           "chave": "instituto nacional do seguro social",
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "indice": 15,
+          "indice": 16,
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 22,
+          "posicao": 21,
           "termo": "bts",
           "chave": "bts",
           "variantes": [
@@ -1223,6 +1213,16 @@
           ],
           "indice": 12,
           "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 22,
+          "termo": "bitcoin",
+          "chave": "bitcoin",
+          "variantes": [
+            "bitcoin"
+          ],
+          "indice": 12,
+          "nucleoInvestimentos": true
         }
       ],
       "emAlta": [
@@ -1240,27 +1240,27 @@
         },
         {
           "posicao": 2,
-          "termo": "cebraspe sesau",
-          "chave": "cebraspe sesau",
-          "variantes": [
-            "cebraspe sesau"
-          ],
-          "crescimentoPct": 1950,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 1.950%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 3,
           "termo": "crédito consignado",
           "chave": "credito consignado",
           "variantes": [
             "crédito consignado"
           ],
-          "crescimentoPct": 1850,
+          "crescimentoPct": 1600,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 1.850%",
+          "rotuloFonte": "Mais 1.600%",
           "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 3,
+          "termo": "sesau cebraspe",
+          "chave": "sesau cebraspe",
+          "variantes": [
+            "sesau cebraspe"
+          ],
+          "crescimentoPct": 1300,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 1.300%",
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 4,
@@ -1269,25 +1269,13 @@
           "variantes": [
             "calendário pis 2027"
           ],
-          "crescimentoPct": 850,
+          "crescimentoPct": 800,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 850%",
+          "rotuloFonte": "Mais 800%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 5,
-          "termo": "cebraspe",
-          "chave": "cebraspe",
-          "variantes": [
-            "cebraspe"
-          ],
-          "crescimentoPct": 550,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 550%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 6,
           "termo": "sesau",
           "chave": "sesau",
           "variantes": [
@@ -1299,95 +1287,107 @@
           "nucleoInvestimentos": false
         },
         {
+          "posicao": 6,
+          "termo": "palmeiras",
+          "chave": "palmeiras",
+          "variantes": [
+            "palmeiras"
+          ],
+          "crescimentoPct": 400,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 400%",
+          "nucleoInvestimentos": false
+        },
+        {
           "posicao": 7,
+          "termo": "cebraspe",
+          "chave": "cebraspe",
+          "variantes": [
+            "cebraspe"
+          ],
+          "crescimentoPct": 400,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 400%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 8,
+          "termo": "stock market today",
+          "chave": "stock market today",
+          "variantes": [
+            "stock market today"
+          ],
+          "crescimentoPct": 150,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 150%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 9,
+          "termo": "cambio euro real",
+          "chave": "cambio euro real",
+          "variantes": [
+            "cambio euro real"
+          ],
+          "crescimentoPct": 140,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 140%",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 10,
           "termo": "instituto nacional do seguro social",
           "chave": "instituto nacional do seguro social",
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "crescimentoPct": 120,
+          "crescimentoPct": 140,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 120%",
+          "rotuloFonte": "Mais 140%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 8,
-          "termo": "bitcoin usd",
-          "chave": "bitcoin usd",
-          "variantes": [
-            "bitcoin usd"
-          ],
-          "crescimentoPct": 100,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 100%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 9,
+          "posicao": 11,
           "termo": "orçamento",
           "chave": "orcamento",
           "variantes": [
             "orçamento"
           ],
-          "crescimentoPct": 90,
+          "crescimentoPct": 110,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 90%",
+          "rotuloFonte": "Mais 110%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 10,
+          "posicao": 12,
           "termo": "tce",
           "chave": "tce",
           "variantes": [
             "tce"
           ],
-          "crescimentoPct": 70,
+          "crescimentoPct": 60,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 70%",
+          "rotuloFonte": "Mais 60%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 11,
-          "termo": "btc dolar",
-          "chave": "btc dolar",
+          "posicao": 13,
+          "termo": "crefisa",
+          "chave": "crefisa",
           "variantes": [
-            "btc dolar"
+            "crefisa"
           ],
-          "crescimentoPct": 70,
+          "crescimentoPct": 60,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 70%",
-          "nucleoInvestimentos": true
+          "rotuloFonte": "Mais 60%",
+          "nucleoInvestimentos": false
         },
         {
-          "posicao": 12,
+          "posicao": 14,
           "termo": "dolar hoje real",
           "chave": "dolar hoje real",
           "variantes": [
             "dolar hoje real"
-          ],
-          "crescimentoPct": 70,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 70%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 13,
-          "termo": "bitcoin hoje",
-          "chave": "bitcoin hoje",
-          "variantes": [
-            "bitcoin hoje"
-          ],
-          "crescimentoPct": 50,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 50%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 14,
-          "termo": "cambio euro real",
-          "chave": "cambio euro real",
-          "variantes": [
-            "cambio euro real"
           ],
           "crescimentoPct": 50,
           "aumentoRepentino": false,
@@ -1396,42 +1396,30 @@
         },
         {
           "posicao": 15,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
+          "termo": "quero bolsa",
+          "chave": "quero bolsa",
           "variantes": [
-            "bitcoin"
+            "quero bolsa"
           ],
-          "crescimentoPct": 40,
+          "crescimentoPct": 50,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 40%",
-          "nucleoInvestimentos": true
+          "rotuloFonte": "Mais 50%",
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 16,
-          "termo": "clima",
-          "chave": "clima",
+          "termo": "automóvel",
+          "chave": "automovel",
           "variantes": [
-            "clima"
+            "automóvel"
           ],
-          "crescimentoPct": 40,
+          "crescimentoPct": 50,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 40%",
+          "rotuloFonte": "Mais 50%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 17,
-          "termo": "crefisa",
-          "chave": "crefisa",
-          "variantes": [
-            "crefisa"
-          ],
-          "crescimentoPct": 40,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 40%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 18,
           "termo": "bitcoin hoje real",
           "chave": "bitcoin hoje real",
           "variantes": [
@@ -1443,11 +1431,23 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 19,
-          "termo": "usd brl",
-          "chave": "usd brl",
+          "posicao": 18,
+          "termo": "ufal editais",
+          "chave": "ufal editais",
           "variantes": [
-            "usd brl"
+            "ufal editais"
+          ],
+          "crescimentoPct": 40,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 40%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 19,
+          "termo": "spc serasa consulta cpf",
+          "chave": "spc serasa consulta cpf",
+          "variantes": [
+            "spc serasa consulta cpf"
           ],
           "crescimentoPct": 40,
           "aumentoRepentino": false,
@@ -1459,7 +1459,7 @@
     {
       "uf": "AP",
       "status": "com_dados",
-      "consultadoEm": "2026-12-12T09:37:12.606Z",
+      "consultadoEm": "2026-12-13T15:02:00.647Z",
       "top": [
         {
           "posicao": 1,
@@ -1476,10 +1476,9 @@
           "termo": "dolar",
           "chave": "dolar",
           "variantes": [
-            "dolar",
-            "dólar"
+            "dolar"
           ],
-          "indice": 75,
+          "indice": 70,
           "nucleoInvestimentos": true
         },
         {
@@ -1499,7 +1498,7 @@
           "variantes": [
             "caixa"
           ],
-          "indice": 59,
+          "indice": 60,
           "nucleoInvestimentos": false
         },
         {
@@ -1509,7 +1508,7 @@
           "variantes": [
             "serasa"
           ],
-          "indice": 56,
+          "indice": 54,
           "nucleoInvestimentos": false
         },
         {
@@ -1530,7 +1529,7 @@
             "empréstimo",
             "emprestimo"
           ],
-          "indice": 46,
+          "indice": 47,
           "nucleoInvestimentos": true
         },
         {
@@ -1550,7 +1549,7 @@
           "variantes": [
             "dolar hoje"
           ],
-          "indice": 39,
+          "indice": 37,
           "nucleoInvestimentos": true
         },
         {
@@ -1560,61 +1559,51 @@
           "variantes": [
             "banco do brasil"
           ],
-          "indice": 33,
+          "indice": 34,
           "nucleoInvestimentos": true
         },
         {
           "posicao": 11,
-          "termo": "euro",
-          "chave": "euro",
-          "variantes": [
-            "euro"
-          ],
-          "indice": 31,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 12,
           "termo": "meu inss",
           "chave": "meu inss",
           "variantes": [
             "meu inss"
+          ],
+          "indice": 32,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 12,
+          "termo": "euro",
+          "chave": "euro",
+          "variantes": [
+            "euro"
           ],
           "indice": 30,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 13,
-          "termo": "prodoc ap",
-          "chave": "prodoc ap",
-          "variantes": [
-            "prodoc ap"
-          ],
-          "indice": 29,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 14,
           "termo": "fgts",
           "chave": "fgts",
           "variantes": [
             "fgts"
+          ],
+          "indice": 28,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 14,
+          "termo": "prodoc ap",
+          "chave": "prodoc ap",
+          "variantes": [
+            "prodoc ap"
           ],
           "indice": 27,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 15,
-          "termo": "proesc ap",
-          "chave": "proesc ap",
-          "variantes": [
-            "proesc ap"
-          ],
-          "indice": 22,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 16,
           "termo": "imposto",
           "chave": "imposto",
           "variantes": [
@@ -1624,47 +1613,67 @@
           "nucleoInvestimentos": false
         },
         {
+          "posicao": 16,
+          "termo": "proesc ap",
+          "chave": "proesc ap",
+          "variantes": [
+            "proesc ap"
+          ],
+          "indice": 21,
+          "nucleoInvestimentos": false
+        },
+        {
           "posicao": 17,
-          "termo": "bts",
-          "chave": "bts",
-          "variantes": [
-            "bts"
-          ],
-          "indice": 20,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 18,
-          "termo": "nota fiscal",
-          "chave": "nota fiscal",
-          "variantes": [
-            "nota fiscal"
-          ],
-          "indice": 19,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 19,
           "termo": "proesc entrar",
           "chave": "proesc entrar",
           "variantes": [
             "proesc entrar"
+          ],
+          "indice": 21,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 18,
+          "termo": "nubank",
+          "chave": "nubank",
+          "variantes": [
+            "nubank"
+          ],
+          "indice": 21,
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 19,
+          "termo": "bts",
+          "chave": "bts",
+          "variantes": [
+            "bts"
           ],
           "indice": 19,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 20,
-          "termo": "nubank",
-          "chave": "nubank",
+          "termo": "nota fiscal",
+          "chave": "nota fiscal",
           "variantes": [
-            "nubank"
+            "nota fiscal"
           ],
-          "indice": 19,
-          "nucleoInvestimentos": true
+          "indice": 18,
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 21,
+          "termo": "euro hoje",
+          "chave": "euro hoje",
+          "variantes": [
+            "euro hoje"
+          ],
+          "indice": 18,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 22,
           "termo": "bradesco",
           "chave": "bradesco",
           "variantes": [
@@ -1672,16 +1681,6 @@
           ],
           "indice": 17,
           "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 22,
-          "termo": "euro hoje",
-          "chave": "euro hoje",
-          "variantes": [
-            "euro hoje"
-          ],
-          "indice": 17,
-          "nucleoInvestimentos": false
         },
         {
           "posicao": 23,
@@ -1692,15 +1691,25 @@
           ],
           "indice": 16,
           "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 24,
+          "termo": "itau",
+          "chave": "itau",
+          "variantes": [
+            "itau"
+          ],
+          "indice": 15,
+          "nucleoInvestimentos": true
         }
       ],
       "emAlta": [
         {
           "posicao": 1,
-          "termo": "calendário pis 2027",
-          "chave": "calendario pis 2027",
+          "termo": "valores a receber banco central",
+          "chave": "valores a receber banco central",
           "variantes": [
-            "calendário pis 2027"
+            "valores a receber banco central"
           ],
           "crescimentoPct": null,
           "aumentoRepentino": true,
@@ -1709,10 +1718,10 @@
         },
         {
           "posicao": 2,
-          "termo": "nota fiscal portal nacional",
-          "chave": "nota fiscal portal nacional",
+          "termo": "tradutor",
+          "chave": "tradutor",
           "variantes": [
-            "nota fiscal portal nacional"
+            "tradutor"
           ],
           "crescimentoPct": null,
           "aumentoRepentino": true,
@@ -1721,15 +1730,15 @@
         },
         {
           "posicao": 3,
-          "termo": "bitcoin cotação",
-          "chave": "bitcoin cotacao",
+          "termo": "cosmos",
+          "chave": "cosmos",
           "variantes": [
-            "bitcoin cotação"
+            "cosmos"
           ],
           "crescimentoPct": null,
           "aumentoRepentino": true,
           "rotuloFonte": "Aumento repentino",
-          "nucleoInvestimentos": true
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 4,
@@ -1738,9 +1747,9 @@
           "variantes": [
             "100 euros em reais"
           ],
-          "crescimentoPct": null,
-          "aumentoRepentino": true,
-          "rotuloFonte": "Aumento repentino",
+          "crescimentoPct": 4750,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 4.750%",
           "nucleoInvestimentos": false
         },
         {
@@ -1750,69 +1759,69 @@
           "variantes": [
             "dollar hoje"
           ],
-          "crescimentoPct": 450,
+          "crescimentoPct": 4600,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 450%",
+          "rotuloFonte": "Mais 4.600%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 6,
+          "termo": "saude integrada",
+          "chave": "saude integrada",
+          "variantes": [
+            "saude integrada"
+          ],
+          "crescimentoPct": 4450,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 4.450%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 7,
+          "termo": "calendário pis 2027",
+          "chave": "calendario pis 2027",
+          "variantes": [
+            "calendário pis 2027"
+          ],
+          "crescimentoPct": 1750,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 1.750%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 8,
           "termo": "crédito consignado",
           "chave": "credito consignado",
           "variantes": [
             "crédito consignado"
           ],
-          "crescimentoPct": 450,
+          "crescimentoPct": 600,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 450%",
+          "rotuloFonte": "Mais 600%",
           "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 7,
-          "termo": "1 usd to brazilian real",
-          "chave": "1 usd to brazilian real",
-          "variantes": [
-            "1 usd to brazilian real"
-          ],
-          "crescimentoPct": 350,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 350%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 8,
-          "termo": "valores a receber banco central",
-          "chave": "valores a receber banco central",
-          "variantes": [
-            "valores a receber banco central"
-          ],
-          "crescimentoPct": 300,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 300%",
-          "nucleoInvestimentos": false
         },
         {
           "posicao": 9,
-          "termo": "bitcoin hoje dólar",
-          "chave": "bitcoin hoje dolar",
+          "termo": "expresso saude",
+          "chave": "expresso saude",
           "variantes": [
-            "bitcoin hoje dólar"
+            "expresso saude"
+          ],
+          "crescimentoPct": 400,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 400%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 10,
+          "termo": "banco pan financiamento",
+          "chave": "banco pan financiamento",
+          "variantes": [
+            "banco pan financiamento"
           ],
           "crescimentoPct": 300,
           "aumentoRepentino": false,
           "rotuloFonte": "Mais 300%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 10,
-          "termo": "btc dolar hoje",
-          "chave": "btc dolar hoje",
-          "variantes": [
-            "btc dolar hoje"
-          ],
-          "crescimentoPct": 200,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 200%",
           "nucleoInvestimentos": true
         },
         {
@@ -1829,106 +1838,46 @@
         },
         {
           "posicao": 12,
-          "termo": "cvv",
-          "chave": "cvv",
+          "termo": "concurso da saude amapa",
+          "chave": "concurso da saude amapa",
           "variantes": [
-            "cvv"
+            "concurso da saude amapa"
           ],
-          "crescimentoPct": 170,
+          "crescimentoPct": 200,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 170%",
+          "rotuloFonte": "Mais 200%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 13,
-          "termo": "cambio euro real",
-          "chave": "cambio euro real",
+          "termo": "bitcoin cotação",
+          "chave": "bitcoin cotacao",
           "variantes": [
-            "cambio euro real"
+            "bitcoin cotação"
           ],
-          "crescimentoPct": 160,
+          "crescimentoPct": 200,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 160%",
+          "rotuloFonte": "Mais 200%",
           "nucleoInvestimentos": true
         },
         {
           "posicao": 14,
-          "termo": "cotação do euro hoje",
-          "chave": "cotacao do euro hoje",
-          "variantes": [
-            "cotação do euro hoje"
-          ],
-          "crescimentoPct": 150,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 150%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 15,
           "termo": "instituto nacional do seguro social",
           "chave": "instituto nacional do seguro social",
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "crescimentoPct": 150,
+          "crescimentoPct": 180,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 150%",
+          "rotuloFonte": "Mais 180%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 16,
-          "termo": "dolar hoje real",
-          "chave": "dolar hoje real",
+          "posicao": 15,
+          "termo": "cotação do euro hoje",
+          "chave": "cotacao do euro hoje",
           "variantes": [
-            "dolar hoje real"
-          ],
-          "crescimentoPct": 140,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 140%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 17,
-          "termo": "lep",
-          "chave": "lep",
-          "variantes": [
-            "lep"
-          ],
-          "crescimentoPct": 120,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 120%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 18,
-          "termo": "banco pan financiamento",
-          "chave": "banco pan financiamento",
-          "variantes": [
-            "banco pan financiamento"
-          ],
-          "crescimentoPct": 120,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 120%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 19,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "crescimentoPct": 120,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 120%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 20,
-          "termo": "tradutor",
-          "chave": "tradutor",
-          "variantes": [
-            "tradutor"
+            "cotação do euro hoje"
           ],
           "crescimentoPct": 110,
           "aumentoRepentino": false,
@@ -1936,11 +1885,47 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 21,
-          "termo": "bitcoin dolar",
-          "chave": "bitcoin dolar",
+          "posicao": 16,
+          "termo": "cambio euro real",
+          "chave": "cambio euro real",
           "variantes": [
-            "bitcoin dolar"
+            "cambio euro real"
+          ],
+          "crescimentoPct": 100,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 100%",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 17,
+          "termo": "bitcoin hoje dólar",
+          "chave": "bitcoin hoje dolar",
+          "variantes": [
+            "bitcoin hoje dólar"
+          ],
+          "crescimentoPct": 100,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 100%",
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 18,
+          "termo": "ifrs",
+          "chave": "ifrs",
+          "variantes": [
+            "ifrs"
+          ],
+          "crescimentoPct": 100,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 100%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 19,
+          "termo": "empréstimo pessoal",
+          "chave": "emprestimo pessoal",
+          "variantes": [
+            "empréstimo pessoal"
           ],
           "crescimentoPct": 90,
           "aumentoRepentino": false,
@@ -1948,11 +1933,35 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 22,
-          "termo": "ministerio publico amapa",
-          "chave": "ministerio publico amapa",
+          "posicao": 20,
+          "termo": "banco pan",
+          "chave": "banco pan",
           "variantes": [
-            "ministerio publico amapa"
+            "banco pan"
+          ],
+          "crescimentoPct": 90,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 90%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 21,
+          "termo": "automóvel",
+          "chave": "automovel",
+          "variantes": [
+            "automóvel"
+          ],
+          "crescimentoPct": 90,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 90%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 22,
+          "termo": "caf mon compte",
+          "chave": "caf mon compte",
+          "variantes": [
+            "caf mon compte"
           ],
           "crescimentoPct": 80,
           "aumentoRepentino": false,
@@ -1961,22 +1970,22 @@
         },
         {
           "posicao": 23,
-          "termo": "orçamento",
-          "chave": "orcamento",
+          "termo": "ibovespa",
+          "chave": "ibovespa",
           "variantes": [
-            "orçamento"
+            "ibovespa"
           ],
-          "crescimentoPct": 80,
+          "crescimentoPct": 70,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 80%",
-          "nucleoInvestimentos": false
+          "rotuloFonte": "Mais 70%",
+          "nucleoInvestimentos": true
         },
         {
           "posicao": 24,
-          "termo": "brasilcard",
-          "chave": "brasilcard",
+          "termo": "nota fiscal macapa",
+          "chave": "nota fiscal macapa",
           "variantes": [
-            "brasilcard"
+            "nota fiscal macapa"
           ],
           "crescimentoPct": 70,
           "aumentoRepentino": false,
@@ -1985,10 +1994,10 @@
         },
         {
           "posicao": 25,
-          "termo": "money",
-          "chave": "money",
+          "termo": "nota fiscal portal nacional",
+          "chave": "nota fiscal portal nacional",
           "variantes": [
-            "money"
+            "nota fiscal portal nacional"
           ],
           "crescimentoPct": 70,
           "aumentoRepentino": false,
@@ -5969,7 +5978,7 @@
     {
       "uf": "PA",
       "status": "com_dados",
-      "consultadoEm": "2026-12-12T09:36:00.696Z",
+      "consultadoEm": "2026-12-13T15:01:19.238Z",
       "top": [
         {
           "posicao": 1,
@@ -5989,7 +5998,7 @@
           "variantes": [
             "banco"
           ],
-          "indice": 97,
+          "indice": 98,
           "nucleoInvestimentos": false
         },
         {
@@ -5999,7 +6008,7 @@
           "variantes": [
             "caixa"
           ],
-          "indice": 72,
+          "indice": 74,
           "nucleoInvestimentos": false
         },
         {
@@ -6009,7 +6018,7 @@
           "variantes": [
             "inss"
           ],
-          "indice": 70,
+          "indice": 71,
           "nucleoInvestimentos": false
         },
         {
@@ -6019,7 +6028,7 @@
           "variantes": [
             "serasa"
           ],
-          "indice": 56,
+          "indice": 57,
           "nucleoInvestimentos": false
         },
         {
@@ -6030,7 +6039,7 @@
             "empréstimo",
             "emprestimo"
           ],
-          "indice": 52,
+          "indice": 56,
           "nucleoInvestimentos": true
         },
         {
@@ -6040,7 +6049,7 @@
           "variantes": [
             "meu inss"
           ],
-          "indice": 51,
+          "indice": 48,
           "nucleoInvestimentos": false
         },
         {
@@ -6050,11 +6059,21 @@
           "variantes": [
             "dolar hoje"
           ],
-          "indice": 44,
+          "indice": 45,
           "nucleoInvestimentos": true
         },
         {
           "posicao": 9,
+          "termo": "bolsa",
+          "chave": "bolsa",
+          "variantes": [
+            "bolsa"
+          ],
+          "indice": 35,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 10,
           "termo": "unimed",
           "chave": "unimed",
           "variantes": [
@@ -6064,44 +6083,34 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 10,
-          "termo": "bolsa",
-          "chave": "bolsa",
-          "variantes": [
-            "bolsa"
-          ],
-          "indice": 33,
-          "nucleoInvestimentos": false
-        },
-        {
           "posicao": 11,
-          "termo": "fgts",
-          "chave": "fgts",
-          "variantes": [
-            "fgts"
-          ],
-          "indice": 29,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 12,
-          "termo": "nota",
-          "chave": "nota",
-          "variantes": [
-            "nota"
-          ],
-          "indice": 29,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 13,
           "termo": "bradesco",
           "chave": "bradesco",
           "variantes": [
             "bradesco"
           ],
-          "indice": 29,
+          "indice": 33,
           "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 12,
+          "termo": "fgts",
+          "chave": "fgts",
+          "variantes": [
+            "fgts"
+          ],
+          "indice": 33,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 13,
+          "termo": "nota",
+          "chave": "nota",
+          "variantes": [
+            "nota"
+          ],
+          "indice": 30,
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 14,
@@ -6110,7 +6119,7 @@
           "variantes": [
             "banco do brasil"
           ],
-          "indice": 24,
+          "indice": 26,
           "nucleoInvestimentos": true
         },
         {
@@ -6120,7 +6129,7 @@
           "variantes": [
             "nubank"
           ],
-          "indice": 23,
+          "indice": 26,
           "nucleoInvestimentos": true
         },
         {
@@ -6130,27 +6139,27 @@
           "variantes": [
             "nota fiscal"
           ],
-          "indice": 22,
+          "indice": 24,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 17,
-          "termo": "imposto",
-          "chave": "imposto",
-          "variantes": [
-            "imposto"
-          ],
-          "indice": 22,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 18,
           "termo": "instituto nacional do seguro social",
           "chave": "instituto nacional do seguro social",
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "indice": 22,
+          "indice": 24,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 18,
+          "termo": "imposto",
+          "chave": "imposto",
+          "variantes": [
+            "imposto"
+          ],
+          "indice": 24,
           "nucleoInvestimentos": false
         },
         {
@@ -6160,35 +6169,35 @@
           "variantes": [
             "itau"
           ],
-          "indice": 20,
+          "indice": 21,
           "nucleoInvestimentos": true
         },
         {
           "posicao": 20,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "indice": 19,
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 21,
           "termo": "bts",
           "chave": "bts",
           "variantes": [
             "bts"
           ],
-          "indice": 17,
+          "indice": 19,
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 22,
+          "posicao": 21,
           "termo": "cartão de crédito",
           "chave": "cartao de credito",
           "variantes": [
             "cartão de crédito"
+          ],
+          "indice": 18,
+          "nucleoInvestimentos": true
+        },
+        {
+          "posicao": 22,
+          "termo": "bitcoin",
+          "chave": "bitcoin",
+          "variantes": [
+            "bitcoin"
           ],
           "indice": 17,
           "nucleoInvestimentos": true
@@ -6200,7 +6209,7 @@
           "variantes": [
             "imposto de renda"
           ],
-          "indice": 14,
+          "indice": 15,
           "nucleoInvestimentos": false
         }
       ],
@@ -6212,9 +6221,9 @@
           "variantes": [
             "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026"
           ],
-          "crescimentoPct": null,
-          "aumentoRepentino": true,
-          "rotuloFonte": "Aumento repentino",
+          "crescimentoPct": 4750,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 4.750%",
           "nucleoInvestimentos": false
         },
         {
@@ -6224,9 +6233,9 @@
           "variantes": [
             "imposto sobre operações financeiras"
           ],
-          "crescimentoPct": 3600,
+          "crescimentoPct": 3900,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 3.600%",
+          "rotuloFonte": "Mais 3.900%",
           "nucleoInvestimentos": false
         },
         {
@@ -6236,9 +6245,9 @@
           "variantes": [
             "calendário pis 2027"
           ],
-          "crescimentoPct": 2400,
+          "crescimentoPct": 2650,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 2.400%",
+          "rotuloFonte": "Mais 2.650%",
           "nucleoInvestimentos": false
         },
         {
@@ -6248,22 +6257,22 @@
           "variantes": [
             "crédito consignado"
           ],
-          "crescimentoPct": 2000,
+          "crescimentoPct": 1550,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 2.000%",
+          "rotuloFonte": "Mais 1.550%",
           "nucleoInvestimentos": true
         },
         {
           "posicao": 5,
-          "termo": "preço bitcoin dolar",
-          "chave": "preco bitcoin dolar",
+          "termo": "palmeiras",
+          "chave": "palmeiras",
           "variantes": [
-            "preço bitcoin dolar"
+            "palmeiras"
           ],
-          "crescimentoPct": 250,
+          "crescimentoPct": 300,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 250%",
-          "nucleoInvestimentos": true
+          "rotuloFonte": "Mais 300%",
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 6,
@@ -6272,13 +6281,25 @@
           "variantes": [
             "instituto nacional do seguro social"
           ],
+          "crescimentoPct": 190,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 190%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 7,
+          "termo": "bolsa verde consulta",
+          "chave": "bolsa verde consulta",
+          "variantes": [
+            "bolsa verde consulta"
+          ],
           "crescimentoPct": 160,
           "aumentoRepentino": false,
           "rotuloFonte": "Mais 160%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 7,
+          "posicao": 8,
           "termo": "clima para amanhã",
           "chave": "clima para amanha",
           "variantes": [
@@ -6290,11 +6311,11 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 8,
-          "termo": "bitcoin hoje dólar",
-          "chave": "bitcoin hoje dolar",
+          "posicao": 9,
+          "termo": "quanto tá o dólar hoje",
+          "chave": "quanto ta o dolar hoje",
           "variantes": [
-            "bitcoin hoje dólar"
+            "quanto tá o dólar hoje"
           ],
           "crescimentoPct": 70,
           "aumentoRepentino": false,
@@ -6302,125 +6323,52 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 9,
-          "termo": "bitcoin dólar",
-          "chave": "bitcoin dolar",
-          "variantes": [
-            "bitcoin dólar",
-            "bitcoin dolar"
-          ],
-          "crescimentoPct": 60,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
-          "nucleoInvestimentos": true
-        },
-        {
           "posicao": 10,
-          "termo": "bitcoin dolar hoje",
-          "chave": "bitcoin dolar hoje",
+          "termo": "automóvel",
+          "chave": "automovel",
           "variantes": [
-            "bitcoin dolar hoje"
+            "automóvel"
           ],
-          "crescimentoPct": 60,
+          "crescimentoPct": 50,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
-          "nucleoInvestimentos": true
+          "rotuloFonte": "Mais 50%",
+          "nucleoInvestimentos": false
         },
         {
           "posicao": 11,
-          "termo": "fxfx",
-          "chave": "fxfx",
+          "termo": "tkk",
+          "chave": "tkk",
           "variantes": [
-            "fxfx"
+            "tkk"
           ],
-          "crescimentoPct": 60,
+          "crescimentoPct": 40,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
+          "rotuloFonte": "Mais 40%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 12,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "crescimentoPct": 60,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 13,
           "termo": "orçamento",
           "chave": "orcamento",
           "variantes": [
             "orçamento"
           ],
-          "crescimentoPct": 50,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 50%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 14,
-          "termo": "palmeiras",
-          "chave": "palmeiras",
-          "variantes": [
-            "palmeiras"
-          ],
-          "crescimentoPct": 50,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 50%",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 15,
-          "termo": "bitcoin hoje",
-          "chave": "bitcoin hoje",
-          "variantes": [
-            "bitcoin hoje"
-          ],
-          "crescimentoPct": 50,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 50%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 16,
-          "termo": "agência bancária",
-          "chave": "agencia bancaria",
-          "variantes": [
-            "agência bancária"
-          ],
           "crescimentoPct": 40,
           "aumentoRepentino": false,
           "rotuloFonte": "Mais 40%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 17,
-          "termo": "quero bolsa",
-          "chave": "quero bolsa",
+          "posicao": 13,
+          "termo": "leilao caixa",
+          "chave": "leilao caixa",
           "variantes": [
-            "quero bolsa"
+            "leilao caixa"
           ],
           "crescimentoPct": 40,
           "aumentoRepentino": false,
           "rotuloFonte": "Mais 40%",
           "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 18,
-          "termo": "quanto tá o dólar hoje",
-          "chave": "quanto ta o dolar hoje",
-          "variantes": [
-            "quanto tá o dólar hoje"
-          ],
-          "crescimentoPct": 40,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 40%",
-          "nucleoInvestimentos": true
         }
       ]
     },
@@ -7203,7 +7151,7 @@
     {
       "uf": "PE",
       "status": "com_dados",
-      "consultadoEm": "2026-12-12T09:35:43.194Z",
+      "consultadoEm": "2026-12-13T15:01:00.647Z",
       "top": [
         {
           "posicao": 1,
@@ -7233,7 +7181,7 @@
           "variantes": [
             "caixa"
           ],
-          "indice": 56,
+          "indice": 57,
           "nucleoInvestimentos": false
         },
         {
@@ -7243,21 +7191,31 @@
           "variantes": [
             "inss"
           ],
-          "indice": 53,
+          "indice": 54,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 5,
+          "termo": "resultado da caminho da sorte",
+          "chave": "resultado da caminho da sorte",
+          "variantes": [
+            "resultado da caminho da sorte"
+          ],
+          "indice": 49,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 6,
           "termo": "caminho da sorte resultado",
           "chave": "caminho da sorte resultado",
           "variantes": [
             "caminho da sorte resultado"
           ],
-          "indice": 46,
+          "indice": 48,
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 6,
+          "posicao": 7,
           "termo": "dolar hoje",
           "chave": "dolar hoje",
           "variantes": [
@@ -7267,23 +7225,13 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 7,
-          "termo": "resultado da caminho da sorte",
-          "chave": "resultado da caminho da sorte",
-          "variantes": [
-            "resultado da caminho da sorte"
-          ],
-          "indice": 44,
-          "nucleoInvestimentos": false
-        },
-        {
           "posicao": 8,
           "termo": "serasa",
           "chave": "serasa",
           "variantes": [
             "serasa"
           ],
-          "indice": 42,
+          "indice": 43,
           "nucleoInvestimentos": false
         },
         {
@@ -7293,7 +7241,7 @@
           "variantes": [
             "meu inss"
           ],
-          "indice": 35,
+          "indice": 36,
           "nucleoInvestimentos": false
         },
         {
@@ -7304,7 +7252,7 @@
             "empréstimo",
             "emprestimo"
           ],
-          "indice": 33,
+          "indice": 34,
           "nucleoInvestimentos": true
         },
         {
@@ -7314,51 +7262,61 @@
           "variantes": [
             "bradesco"
           ],
-          "indice": 29,
+          "indice": 31,
           "nucleoInvestimentos": true
         },
         {
           "posicao": 12,
-          "termo": "unimed",
-          "chave": "unimed",
-          "variantes": [
-            "unimed"
-          ],
-          "indice": 22,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 13,
           "termo": "fgts",
           "chave": "fgts",
           "variantes": [
             "fgts"
           ],
-          "indice": 21,
+          "indice": 23,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 13,
+          "termo": "unimed",
+          "chave": "unimed",
+          "variantes": [
+            "unimed"
+          ],
+          "indice": 23,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 14,
-          "termo": "hapvida",
-          "chave": "hapvida",
-          "variantes": [
-            "hapvida"
-          ],
-          "indice": 21,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 15,
           "termo": "itau",
           "chave": "itau",
           "variantes": [
             "itau"
           ],
-          "indice": 19,
+          "indice": 21,
           "nucleoInvestimentos": true
         },
         {
+          "posicao": 15,
+          "termo": "hapvida",
+          "chave": "hapvida",
+          "variantes": [
+            "hapvida"
+          ],
+          "indice": 20,
+          "nucleoInvestimentos": false
+        },
+        {
           "posicao": 16,
+          "termo": "nota fiscal",
+          "chave": "nota fiscal",
+          "variantes": [
+            "nota fiscal"
+          ],
+          "indice": 19,
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 17,
           "termo": "banco do brasil",
           "chave": "banco do brasil",
           "variantes": [
@@ -7368,37 +7326,17 @@
           "nucleoInvestimentos": true
         },
         {
-          "posicao": 17,
+          "posicao": 18,
           "termo": "euro",
           "chave": "euro",
           "variantes": [
             "euro"
           ],
-          "indice": 18,
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 18,
-          "termo": "nota fiscal",
-          "chave": "nota fiscal",
-          "variantes": [
-            "nota fiscal"
-          ],
-          "indice": 17,
+          "indice": 19,
           "nucleoInvestimentos": false
         },
         {
           "posicao": 19,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "indice": 17,
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 20,
           "termo": "imposto",
           "chave": "imposto",
           "variantes": [
@@ -7408,7 +7346,7 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 21,
+          "posicao": 20,
           "termo": "nubank",
           "chave": "nubank",
           "variantes": [
@@ -7418,13 +7356,23 @@
           "nucleoInvestimentos": true
         },
         {
+          "posicao": 21,
+          "termo": "bitcoin",
+          "chave": "bitcoin",
+          "variantes": [
+            "bitcoin"
+          ],
+          "indice": 15,
+          "nucleoInvestimentos": true
+        },
+        {
           "posicao": 22,
           "termo": "cartão de crédito",
           "chave": "cartao de credito",
           "variantes": [
             "cartão de crédito"
           ],
-          "indice": 14,
+          "indice": 15,
           "nucleoInvestimentos": true
         },
         {
@@ -7434,33 +7382,33 @@
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "indice": 13,
+          "indice": 14,
           "nucleoInvestimentos": false
         }
       ],
       "emAlta": [
         {
           "posicao": 1,
-          "termo": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
-          "chave": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
-          "variantes": [
-            "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026"
-          ],
-          "crescimentoPct": null,
-          "aumentoRepentino": true,
-          "rotuloFonte": "Aumento repentino",
-          "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 2,
           "termo": "imposto sobre operações financeiras",
           "chave": "imposto sobre operacoes financeiras",
           "variantes": [
             "imposto sobre operações financeiras"
           ],
-          "crescimentoPct": 4750,
+          "crescimentoPct": 4350,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 4.750%",
+          "rotuloFonte": "Mais 4.350%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 2,
+          "termo": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
+          "chave": "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026",
+          "variantes": [
+            "https//campanha.riachuelo.com.br/cadastre-retire-em-loja-gloss-2026"
+          ],
+          "crescimentoPct": 2450,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 2.450%",
           "nucleoInvestimentos": false
         },
         {
@@ -7470,9 +7418,9 @@
           "variantes": [
             "crédito consignado"
           ],
-          "crescimentoPct": 1350,
+          "crescimentoPct": 1400,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 1.350%",
+          "rotuloFonte": "Mais 1.400%",
           "nucleoInvestimentos": true
         },
         {
@@ -7482,25 +7430,49 @@
           "variantes": [
             "calendário pis 2027"
           ],
-          "crescimentoPct": 900,
+          "crescimentoPct": 800,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 900%",
+          "rotuloFonte": "Mais 800%",
           "nucleoInvestimentos": false
         },
         {
           "posicao": 5,
+          "termo": "palmeiras",
+          "chave": "palmeiras",
+          "variantes": [
+            "palmeiras"
+          ],
+          "crescimentoPct": 250,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 250%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 6,
           "termo": "instituto nacional do seguro social",
           "chave": "instituto nacional do seguro social",
           "variantes": [
             "instituto nacional do seguro social"
           ],
-          "crescimentoPct": 170,
+          "crescimentoPct": 190,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 170%",
+          "rotuloFonte": "Mais 190%",
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 6,
+          "posicao": 7,
+          "termo": "tokio marine",
+          "chave": "tokio marine",
+          "variantes": [
+            "tokio marine"
+          ],
+          "crescimentoPct": 110,
+          "aumentoRepentino": false,
+          "rotuloFonte": "Mais 110%",
+          "nucleoInvestimentos": false
+        },
+        {
+          "posicao": 8,
           "termo": "portal do aluno asces",
           "chave": "portal do aluno asces",
           "variantes": [
@@ -7512,112 +7484,16 @@
           "nucleoInvestimentos": false
         },
         {
-          "posicao": 7,
-          "termo": "bitcoin hoje usd",
-          "chave": "bitcoin hoje usd",
-          "variantes": [
-            "bitcoin hoje usd"
-          ],
-          "crescimentoPct": 90,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 90%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 8,
-          "termo": "tokio marine",
-          "chave": "tokio marine",
-          "variantes": [
-            "tokio marine"
-          ],
-          "crescimentoPct": 80,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 80%",
-          "nucleoInvestimentos": false
-        },
-        {
           "posicao": 9,
           "termo": "clima para amanhã",
           "chave": "clima para amanha",
           "variantes": [
             "clima para amanhã"
           ],
-          "crescimentoPct": 80,
+          "crescimentoPct": 60,
           "aumentoRepentino": false,
-          "rotuloFonte": "Mais 80%",
+          "rotuloFonte": "Mais 60%",
           "nucleoInvestimentos": false
-        },
-        {
-          "posicao": 10,
-          "termo": "bitcoin hoje dólar",
-          "chave": "bitcoin hoje dolar",
-          "variantes": [
-            "bitcoin hoje dólar"
-          ],
-          "crescimentoPct": 70,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 70%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 11,
-          "termo": "bitcoin hoje",
-          "chave": "bitcoin hoje",
-          "variantes": [
-            "bitcoin hoje"
-          ],
-          "crescimentoPct": 70,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 70%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 12,
-          "termo": "bitcoin hoje real",
-          "chave": "bitcoin hoje real",
-          "variantes": [
-            "bitcoin hoje real"
-          ],
-          "crescimentoPct": 60,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 13,
-          "termo": "bitcoin dolar",
-          "chave": "bitcoin dolar",
-          "variantes": [
-            "bitcoin dolar"
-          ],
-          "crescimentoPct": 60,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 14,
-          "termo": "bitcoin usd",
-          "chave": "bitcoin usd",
-          "variantes": [
-            "bitcoin usd"
-          ],
-          "crescimentoPct": 60,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 60%",
-          "nucleoInvestimentos": true
-        },
-        {
-          "posicao": 15,
-          "termo": "bitcoin",
-          "chave": "bitcoin",
-          "variantes": [
-            "bitcoin"
-          ],
-          "crescimentoPct": 50,
-          "aumentoRepentino": false,
-          "rotuloFonte": "Mais 50%",
-          "nucleoInvestimentos": true
         }
       ]
     },
