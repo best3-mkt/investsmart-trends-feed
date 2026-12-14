@@ -1,7 +1,7 @@
 {
   "uf": "AP",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-13T15:02:00.647Z",
+  "consultadoEm": "2026-12-14T05:40:48.696Z",
   "status": "com_dados",
   "top": [
     {
@@ -19,9 +19,10 @@
       "termo": "dolar",
       "chave": "dolar",
       "variantes": [
-        "dolar"
+        "dolar",
+        "dólar"
       ],
-      "indice": 70,
+      "indice": 71,
       "nucleoInvestimentos": true
     },
     {
@@ -31,7 +32,7 @@
       "variantes": [
         "prodoc"
       ],
-      "indice": 62,
+      "indice": 63,
       "nucleoInvestimentos": false
     },
     {
@@ -41,7 +42,7 @@
       "variantes": [
         "caixa"
       ],
-      "indice": 60,
+      "indice": 61,
       "nucleoInvestimentos": false
     },
     {
@@ -51,7 +52,7 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 54,
+      "indice": 55,
       "nucleoInvestimentos": false
     },
     {
@@ -61,7 +62,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 48,
+      "indice": 47,
       "nucleoInvestimentos": false
     },
     {
@@ -72,7 +73,7 @@
         "empréstimo",
         "emprestimo"
       ],
-      "indice": 47,
+      "indice": 46,
       "nucleoInvestimentos": true
     },
     {
@@ -82,7 +83,7 @@
       "variantes": [
         "proesc"
       ],
-      "indice": 43,
+      "indice": 45,
       "nucleoInvestimentos": false
     },
     {
@@ -92,7 +93,7 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 37,
+      "indice": 35,
       "nucleoInvestimentos": true
     },
     {
@@ -102,7 +103,7 @@
       "variantes": [
         "banco do brasil"
       ],
-      "indice": 34,
+      "indice": 33,
       "nucleoInvestimentos": true
     },
     {
@@ -112,7 +113,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 32,
+      "indice": 31,
       "nucleoInvestimentos": false
     },
     {
@@ -132,7 +133,7 @@
       "variantes": [
         "fgts"
       ],
-      "indice": 28,
+      "indice": 29,
       "nucleoInvestimentos": false
     },
     {
@@ -142,27 +143,27 @@
       "variantes": [
         "prodoc ap"
       ],
-      "indice": 27,
+      "indice": 28,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 15,
-      "termo": "imposto",
-      "chave": "imposto",
-      "variantes": [
-        "imposto"
-      ],
-      "indice": 21,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
       "termo": "proesc ap",
       "chave": "proesc ap",
       "variantes": [
         "proesc ap"
       ],
-      "indice": 21,
+      "indice": 23,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 16,
+      "termo": "imposto",
+      "chave": "imposto",
+      "variantes": [
+        "imposto"
+      ],
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
@@ -207,16 +208,6 @@
     },
     {
       "posicao": 21,
-      "termo": "euro hoje",
-      "chave": "euro hoje",
-      "variantes": [
-        "euro hoje"
-      ],
-      "indice": 18,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 22,
       "termo": "bradesco",
       "chave": "bradesco",
       "variantes": [
@@ -224,6 +215,16 @@
       ],
       "indice": 17,
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 22,
+      "termo": "euro hoje",
+      "chave": "euro hoje",
+      "variantes": [
+        "euro hoje"
+      ],
+      "indice": 17,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 23,
@@ -234,121 +235,99 @@
       ],
       "indice": 16,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 24,
-      "termo": "itau",
-      "chave": "itau",
-      "variantes": [
-        "itau"
-      ],
-      "indice": 15,
-      "nucleoInvestimentos": true
     }
   ],
   "emAlta": [
     {
       "posicao": 1,
-      "termo": "valores a receber banco central",
-      "chave": "valores a receber banco central",
+      "termo": "bitcoin hoje dólar",
+      "chave": "bitcoin hoje dolar",
       "variantes": [
-        "valores a receber banco central"
+        "bitcoin hoje dólar"
       ],
       "crescimentoPct": null,
       "aumentoRepentino": true,
       "rotuloFonte": "Aumento repentino",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 2,
-      "termo": "tradutor",
-      "chave": "tradutor",
+      "termo": "calculo exato",
+      "chave": "calculo exato",
       "variantes": [
-        "tradutor"
+        "calculo exato"
       ],
-      "crescimentoPct": null,
-      "aumentoRepentino": true,
-      "rotuloFonte": "Aumento repentino",
+      "crescimentoPct": 4550,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 4.550%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 3,
-      "termo": "cosmos",
-      "chave": "cosmos",
-      "variantes": [
-        "cosmos"
-      ],
-      "crescimentoPct": null,
-      "aumentoRepentino": true,
-      "rotuloFonte": "Aumento repentino",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 4,
-      "termo": "100 euros em reais",
-      "chave": "100 euros em reais",
-      "variantes": [
-        "100 euros em reais"
-      ],
-      "crescimentoPct": 4750,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 4.750%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 5,
-      "termo": "dollar hoje",
-      "chave": "dollar hoje",
-      "variantes": [
-        "dollar hoje"
-      ],
-      "crescimentoPct": 4600,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 4.600%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 6,
-      "termo": "saude integrada",
-      "chave": "saude integrada",
-      "variantes": [
-        "saude integrada"
-      ],
-      "crescimentoPct": 4450,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 4.450%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "calendário pis 2027",
-      "chave": "calendario pis 2027",
-      "variantes": [
-        "calendário pis 2027"
-      ],
-      "crescimentoPct": 1750,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.750%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
       "termo": "crédito consignado",
       "chave": "credito consignado",
       "variantes": [
         "crédito consignado"
       ],
-      "crescimentoPct": 600,
+      "crescimentoPct": 1250,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 600%",
+      "rotuloFonte": "Mais 1.250%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 9,
-      "termo": "expresso saude",
-      "chave": "expresso saude",
+      "posicao": 4,
+      "termo": "calendário pis 2027",
+      "chave": "calendario pis 2027",
       "variantes": [
-        "expresso saude"
+        "calendário pis 2027"
+      ],
+      "crescimentoPct": 800,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 800%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 5,
+      "termo": "tradutor",
+      "chave": "tradutor",
+      "variantes": [
+        "tradutor"
+      ],
+      "crescimentoPct": 550,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 550%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 6,
+      "termo": "valor do dolar hoje",
+      "chave": "valor do dolar hoje",
+      "variantes": [
+        "valor do dolar hoje"
+      ],
+      "crescimentoPct": 500,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 500%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 7,
+      "termo": "dollar hoje",
+      "chave": "dollar hoje",
+      "variantes": [
+        "dollar hoje"
+      ],
+      "crescimentoPct": 450,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 450%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
+      "termo": "valores a receber banco central",
+      "chave": "valores a receber banco central",
+      "variantes": [
+        "valores a receber banco central"
       ],
       "crescimentoPct": 400,
       "aumentoRepentino": false,
@@ -356,191 +335,203 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 10,
+      "posicao": 9,
       "termo": "banco pan financiamento",
       "chave": "banco pan financiamento",
       "variantes": [
         "banco pan financiamento"
       ],
-      "crescimentoPct": 300,
+      "crescimentoPct": 250,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 300%",
+      "rotuloFonte": "Mais 250%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 11,
-      "termo": "dólar para real hoje",
-      "chave": "dolar para real hoje",
-      "variantes": [
-        "dólar para real hoje"
-      ],
-      "crescimentoPct": 200,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 12,
-      "termo": "concurso da saude amapa",
-      "chave": "concurso da saude amapa",
-      "variantes": [
-        "concurso da saude amapa"
-      ],
-      "crescimentoPct": 200,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 13,
+      "posicao": 10,
       "termo": "bitcoin cotação",
       "chave": "bitcoin cotacao",
       "variantes": [
         "bitcoin cotação"
       ],
-      "crescimentoPct": 200,
+      "crescimentoPct": 250,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
+      "rotuloFonte": "Mais 250%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 14,
-      "termo": "instituto nacional do seguro social",
-      "chave": "instituto nacional do seguro social",
+      "posicao": 11,
+      "termo": "saude integrada",
+      "chave": "saude integrada",
       "variantes": [
-        "instituto nacional do seguro social"
+        "saude integrada"
+      ],
+      "crescimentoPct": 250,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 250%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 12,
+      "termo": "nota fiscal portal nacional",
+      "chave": "nota fiscal portal nacional",
+      "variantes": [
+        "nota fiscal portal nacional"
+      ],
+      "crescimentoPct": 190,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 190%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
+      "termo": "dólar para real hoje",
+      "chave": "dolar para real hoje",
+      "variantes": [
+        "dólar para real hoje"
       ],
       "crescimentoPct": 180,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 180%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 15,
-      "termo": "cotação do euro hoje",
-      "chave": "cotacao do euro hoje",
-      "variantes": [
-        "cotação do euro hoje"
-      ],
-      "crescimentoPct": 110,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 110%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
-      "termo": "cambio euro real",
-      "chave": "cambio euro real",
-      "variantes": [
-        "cambio euro real"
-      ],
-      "crescimentoPct": 100,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 17,
-      "termo": "bitcoin hoje dólar",
-      "chave": "bitcoin hoje dolar",
-      "variantes": [
-        "bitcoin hoje dólar"
-      ],
-      "crescimentoPct": 100,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 18,
-      "termo": "ifrs",
-      "chave": "ifrs",
-      "variantes": [
-        "ifrs"
-      ],
-      "crescimentoPct": 100,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 19,
-      "termo": "empréstimo pessoal",
-      "chave": "emprestimo pessoal",
-      "variantes": [
-        "empréstimo pessoal"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 20,
-      "termo": "banco pan",
-      "chave": "banco pan",
-      "variantes": [
-        "banco pan"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 21,
+      "posicao": 14,
       "termo": "automóvel",
       "chave": "automovel",
       "variantes": [
         "automóvel"
       ],
-      "crescimentoPct": 90,
+      "crescimentoPct": 170,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
+      "rotuloFonte": "Mais 170%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 15,
+      "termo": "instituto nacional do seguro social",
+      "chave": "instituto nacional do seguro social",
+      "variantes": [
+        "instituto nacional do seguro social"
+      ],
+      "crescimentoPct": 160,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 160%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 16,
+      "termo": "concurso da saude amapa",
+      "chave": "concurso da saude amapa",
+      "variantes": [
+        "concurso da saude amapa"
+      ],
+      "crescimentoPct": 150,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 150%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 17,
+      "termo": "expresso saude",
+      "chave": "expresso saude",
+      "variantes": [
+        "expresso saude"
+      ],
+      "crescimentoPct": 140,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 140%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 18,
+      "termo": "google planilhas",
+      "chave": "google planilhas",
+      "variantes": [
+        "google planilhas"
+      ],
+      "crescimentoPct": 140,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 140%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 19,
+      "termo": "banco pan",
+      "chave": "banco pan",
+      "variantes": [
+        "banco pan"
+      ],
+      "crescimentoPct": 130,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 130%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 20,
+      "termo": "cotação do euro hoje",
+      "chave": "cotacao do euro hoje",
+      "variantes": [
+        "cotação do euro hoje"
+      ],
+      "crescimentoPct": 120,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 120%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 21,
+      "termo": "1 usd to brazilian real",
+      "chave": "1 usd to brazilian real",
+      "variantes": [
+        "1 usd to brazilian real"
+      ],
+      "crescimentoPct": 120,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 120%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 22,
-      "termo": "caf mon compte",
-      "chave": "caf mon compte",
+      "termo": "detran ap",
+      "chave": "detran ap",
       "variantes": [
-        "caf mon compte"
+        "detran ap"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 120,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 120%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 23,
-      "termo": "ibovespa",
-      "chave": "ibovespa",
+      "termo": "empréstimo pessoal",
+      "chave": "emprestimo pessoal",
       "variantes": [
-        "ibovespa"
+        "empréstimo pessoal"
       ],
-      "crescimentoPct": 70,
+      "crescimentoPct": 110,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
+      "rotuloFonte": "Mais 110%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 24,
-      "termo": "nota fiscal macapa",
-      "chave": "nota fiscal macapa",
+      "termo": "prodoc consulta",
+      "chave": "prodoc consulta",
       "variantes": [
-        "nota fiscal macapa"
+        "prodoc consulta"
       ],
-      "crescimentoPct": 70,
+      "crescimentoPct": 100,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
+      "rotuloFonte": "Mais 100%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 25,
-      "termo": "nota fiscal portal nacional",
-      "chave": "nota fiscal portal nacional",
+      "termo": "ministerio publico amapa",
+      "chave": "ministerio publico amapa",
       "variantes": [
-        "nota fiscal portal nacional"
+        "ministerio publico amapa"
       ],
       "crescimentoPct": 70,
       "aumentoRepentino": false,
