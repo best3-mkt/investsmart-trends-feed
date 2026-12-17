@@ -1,7 +1,7 @@
 {
   "uf": "PB",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-16T18:58:32.292Z",
+  "consultadoEm": "2026-12-17T07:15:36.889Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 83,
+      "indice": 87,
       "nucleoInvestimentos": false
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 70,
+      "indice": 74,
       "nucleoInvestimentos": false
     },
     {
@@ -52,7 +52,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 50,
+      "indice": 51,
       "nucleoInvestimentos": false
     },
     {
@@ -62,7 +62,7 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 47,
+      "indice": 48,
       "nucleoInvestimentos": false
     },
     {
@@ -72,11 +72,21 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 42,
+      "indice": 44,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 8,
+      "termo": "credor",
+      "chave": "credor",
+      "variantes": [
+        "credor"
+      ],
+      "indice": 42,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
       "termo": "empréstimo",
       "chave": "emprestimo",
       "variantes": [
@@ -87,23 +97,13 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 9,
-      "termo": "credor",
-      "chave": "credor",
-      "variantes": [
-        "credor"
-      ],
-      "indice": 38,
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 10,
       "termo": "crédito",
       "chave": "credito",
       "variantes": [
         "crédito"
       ],
-      "indice": 37,
+      "indice": 39,
       "nucleoInvestimentos": true
     },
     {
@@ -113,7 +113,7 @@
       "variantes": [
         "bradesco"
       ],
-      "indice": 34,
+      "indice": 35,
       "nucleoInvestimentos": true
     },
     {
@@ -133,7 +133,7 @@
       "variantes": [
         "nota fiscal"
       ],
-      "indice": 25,
+      "indice": 24,
       "nucleoInvestimentos": false
     },
     {
@@ -143,7 +143,7 @@
       "variantes": [
         "nubank"
       ],
-      "indice": 23,
+      "indice": 24,
       "nucleoInvestimentos": true
     },
     {
@@ -163,7 +163,7 @@
       "variantes": [
         "fgts"
       ],
-      "indice": 22,
+      "indice": 23,
       "nucleoInvestimentos": false
     },
     {
@@ -173,7 +173,7 @@
       "variantes": [
         "imposto"
       ],
-      "indice": 21,
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
@@ -183,7 +183,7 @@
       "variantes": [
         "euro"
       ],
-      "indice": 20,
+      "indice": 21,
       "nucleoInvestimentos": false
     },
     {
@@ -193,7 +193,7 @@
       "variantes": [
         "itau"
       ],
-      "indice": 17,
+      "indice": 18,
       "nucleoInvestimentos": true
     },
     {
@@ -228,10 +228,10 @@
     },
     {
       "posicao": 23,
-      "termo": "instituto nacional do seguro social",
-      "chave": "instituto nacional do seguro social",
+      "termo": "imposto de renda",
+      "chave": "imposto de renda",
       "variantes": [
-        "instituto nacional do seguro social"
+        "imposto de renda"
       ],
       "indice": 12,
       "nucleoInvestimentos": false
@@ -269,9 +269,9 @@
       "variantes": [
         "crédito consignado"
       ],
-      "crescimentoPct": 1500,
+      "crescimentoPct": 1200,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.500%",
+      "rotuloFonte": "Mais 1.200%",
       "nucleoInvestimentos": true
     },
     {
@@ -281,46 +281,47 @@
       "variantes": [
         "calendário pis 2027"
       ],
-      "crescimentoPct": 700,
+      "crescimentoPct": 450,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 700%",
+      "rotuloFonte": "Mais 450%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 5,
+      "termo": "inscrição pcpe",
+      "chave": "inscricao pcpe",
+      "variantes": [
+        "inscrição pcpe",
+        "inscricao pcpe"
+      ],
+      "crescimentoPct": 350,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 350%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 6,
       "termo": "automóvel",
       "chave": "automovel",
       "variantes": [
         "automóvel"
       ],
-      "crescimentoPct": 130,
+      "crescimentoPct": 120,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 130%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 6,
-      "termo": "clima para amanhã",
-      "chave": "clima para amanha",
-      "variantes": [
-        "clima para amanhã"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
+      "rotuloFonte": "Mais 120%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 7,
-      "termo": "itbi",
-      "chave": "itbi",
+      "termo": "emprestimo para negativado",
+      "chave": "emprestimo para negativado",
       "variantes": [
-        "itbi"
+        "emprestimo para negativado"
       ],
-      "crescimentoPct": 60,
+      "crescimentoPct": 110,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
+      "rotuloFonte": "Mais 110%",
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 8,
@@ -329,22 +330,70 @@
       "variantes": [
         "bacen registrato"
       ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 9,
-      "termo": "emprestimo para negativado",
-      "chave": "emprestimo para negativado",
-      "variantes": [
-        "emprestimo para negativado"
-      ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 9,
+      "termo": "portal pessoal",
+      "chave": "portal pessoal",
+      "variantes": [
+        "portal pessoal"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 10,
+      "termo": "aec portal pessoal",
+      "chave": "aec portal pessoal",
+      "variantes": [
+        "aec portal pessoal"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 11,
+      "termo": "chat gpt",
+      "chave": "chat gpt",
+      "variantes": [
+        "chat gpt"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 12,
+      "termo": "bbdc4",
+      "chave": "bbdc4",
+      "variantes": [
+        "bbdc4"
+      ],
+      "crescimentoPct": 40,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 40%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
+      "termo": "itbi",
+      "chave": "itbi",
+      "variantes": [
+        "itbi"
+      ],
+      "crescimentoPct": 40,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 40%",
+      "nucleoInvestimentos": false
     }
   ]
 }
