@@ -1,7 +1,7 @@
 {
   "uf": "SC",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-17T07:18:53.483Z",
+  "consultadoEm": "2026-12-17T23:06:00.965Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 50,
+      "indice": 48,
       "nucleoInvestimentos": false
     },
     {
@@ -32,27 +32,27 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 47,
+      "indice": 46,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 4,
-      "termo": "caixa",
-      "chave": "caixa",
+      "termo": "inss",
+      "chave": "inss",
       "variantes": [
-        "caixa"
+        "inss"
       ],
       "indice": 30,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 5,
-      "termo": "inss",
-      "chave": "inss",
+      "termo": "caixa",
+      "chave": "caixa",
       "variantes": [
-        "inss"
+        "caixa"
       ],
-      "indice": 28,
+      "indice": 29,
       "nucleoInvestimentos": false
     },
     {
@@ -62,45 +62,45 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 22,
+      "indice": 23,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 7,
-      "termo": "unimed",
-      "chave": "unimed",
-      "variantes": [
-        "unimed"
-      ],
-      "indice": 21,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
       "termo": "credor",
       "chave": "credor",
       "variantes": [
         "credor"
       ],
-      "indice": 21,
+      "indice": 22,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
+      "termo": "unimed",
+      "chave": "unimed",
+      "variantes": [
+        "unimed"
+      ],
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 9,
-      "termo": "euro",
-      "chave": "euro",
-      "variantes": [
-        "euro"
-      ],
-      "indice": 17,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 10,
       "termo": "meu inss",
       "chave": "meu inss",
       "variantes": [
         "meu inss"
+      ],
+      "indice": 19,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 10,
+      "termo": "euro",
+      "chave": "euro",
+      "variantes": [
+        "euro"
       ],
       "indice": 17,
       "nucleoInvestimentos": false
@@ -117,16 +117,6 @@
     },
     {
       "posicao": 12,
-      "termo": "sicoob",
-      "chave": "sicoob",
-      "variantes": [
-        "sicoob"
-      ],
-      "indice": 16,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 13,
       "termo": "bradesco",
       "chave": "bradesco",
       "variantes": [
@@ -136,25 +126,35 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 14,
-      "termo": "nota fiscal",
-      "chave": "nota fiscal",
+      "posicao": 13,
+      "termo": "empréstimo",
+      "chave": "emprestimo",
       "variantes": [
-        "nota fiscal"
+        "empréstimo",
+        "emprestimo"
+      ],
+      "indice": 16,
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 14,
+      "termo": "sicoob",
+      "chave": "sicoob",
+      "variantes": [
+        "sicoob"
       ],
       "indice": 16,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 15,
-      "termo": "emprestimo",
-      "chave": "emprestimo",
+      "termo": "nota fiscal",
+      "chave": "nota fiscal",
       "variantes": [
-        "emprestimo",
-        "empréstimo"
+        "nota fiscal"
       ],
-      "indice": 16,
-      "nucleoInvestimentos": true
+      "indice": 15,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 16,
@@ -163,7 +163,7 @@
       "variantes": [
         "imposto"
       ],
-      "indice": 15,
+      "indice": 14,
       "nucleoInvestimentos": false
     },
     {
@@ -193,45 +193,45 @@
       "variantes": [
         "itau"
       ],
-      "indice": 12,
+      "indice": 13,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 20,
-      "termo": "nubank",
-      "chave": "nubank",
-      "variantes": [
-        "nubank"
-      ],
-      "indice": 10,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 21,
       "termo": "ifsc",
       "chave": "ifsc",
       "variantes": [
         "ifsc"
+      ],
+      "indice": 12,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 21,
+      "termo": "imposto de renda",
+      "chave": "imposto de renda",
+      "variantes": [
+        "imposto de renda"
       ],
       "indice": 9,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 22,
+      "termo": "nubank",
+      "chave": "nubank",
+      "variantes": [
+        "nubank"
+      ],
+      "indice": 8,
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 23,
       "termo": "euro hoje",
       "chave": "euro hoje",
       "variantes": [
         "euro hoje"
-      ],
-      "indice": 9,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 23,
-      "termo": "usd",
-      "chave": "usd",
-      "variantes": [
-        "usd"
       ],
       "indice": 8,
       "nucleoInvestimentos": false
@@ -257,21 +257,21 @@
       "variantes": [
         "crédito consignado"
       ],
-      "crescimentoPct": 1900,
+      "crescimentoPct": 900,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.900%",
+      "rotuloFonte": "Mais 900%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 3,
-      "termo": "calendário pis 2027",
-      "chave": "calendario pis 2027",
+      "termo": "ifsc resultados",
+      "chave": "ifsc resultados",
       "variantes": [
-        "calendário pis 2027"
+        "ifsc resultados"
       ],
-      "crescimentoPct": 550,
+      "crescimentoPct": 400,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 550%",
+      "rotuloFonte": "Mais 400%",
       "nucleoInvestimentos": false
     },
     {
@@ -288,10 +288,22 @@
     },
     {
       "posicao": 5,
-      "termo": "gente brf",
-      "chave": "gente brf",
+      "termo": "emprestimo para negativado",
+      "chave": "emprestimo para negativado",
       "variantes": [
-        "gente brf"
+        "emprestimo para negativado"
+      ],
+      "crescimentoPct": 80,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 80%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 6,
+      "termo": "calendário pis 2027",
+      "chave": "calendario pis 2027",
+      "variantes": [
+        "calendário pis 2027"
       ],
       "crescimentoPct": 70,
       "aumentoRepentino": false,
@@ -299,23 +311,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 6,
-      "termo": "emprestimo para negativado",
-      "chave": "emprestimo para negativado",
-      "variantes": [
-        "emprestimo para negativado"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": true
-    },
-    {
       "posicao": 7,
-      "termo": "portal brf",
-      "chave": "portal brf",
+      "termo": "gente brf",
+      "chave": "gente brf",
       "variantes": [
-        "portal brf"
+        "gente brf"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -324,14 +324,26 @@
     },
     {
       "posicao": 8,
+      "termo": "portal brf",
+      "chave": "portal brf",
+      "variantes": [
+        "portal brf"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
       "termo": "clima para amanhã",
       "chave": "clima para amanha",
       "variantes": [
         "clima para amanhã"
       ],
-      "crescimentoPct": 60,
+      "crescimentoPct": 50,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
+      "rotuloFonte": "Mais 50%",
       "nucleoInvestimentos": false
     }
   ]
