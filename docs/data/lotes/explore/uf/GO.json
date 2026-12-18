@@ -1,7 +1,7 @@
 {
   "uf": "GO",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-17T23:08:06.776Z",
+  "consultadoEm": "2026-12-18T15:48:15.579Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 82,
+      "indice": 81,
       "nucleoInvestimentos": false
     },
     {
@@ -32,7 +32,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 59,
+      "indice": 55,
       "nucleoInvestimentos": false
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 51,
+      "indice": 50,
       "nucleoInvestimentos": true
     },
     {
@@ -52,7 +52,7 @@
       "variantes": [
         "credor"
       ],
-      "indice": 44,
+      "indice": 45,
       "nucleoInvestimentos": false
     },
     {
@@ -67,24 +67,24 @@
     },
     {
       "posicao": 7,
+      "termo": "meu inss",
+      "chave": "meu inss",
+      "variantes": [
+        "meu inss"
+      ],
+      "indice": 34,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
       "termo": "empréstimo",
       "chave": "emprestimo",
       "variantes": [
         "empréstimo",
         "emprestimo"
       ],
-      "indice": 33,
+      "indice": 34,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 8,
-      "termo": "meu inss",
-      "chave": "meu inss",
-      "variantes": [
-        "meu inss"
-      ],
-      "indice": 33,
-      "nucleoInvestimentos": false
     },
     {
       "posicao": 9,
@@ -93,18 +93,18 @@
       "variantes": [
         "crédito"
       ],
-      "indice": 31,
+      "indice": 29,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 10,
-      "termo": "fgts",
-      "chave": "fgts",
+      "termo": "bradesco",
+      "chave": "bradesco",
       "variantes": [
-        "fgts"
+        "bradesco"
       ],
-      "indice": 31,
-      "nucleoInvestimentos": false
+      "indice": 29,
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 11,
@@ -113,28 +113,28 @@
       "variantes": [
         "itau"
       ],
-      "indice": 29,
+      "indice": 28,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 12,
+      "termo": "fgts",
+      "chave": "fgts",
+      "variantes": [
+        "fgts"
+      ],
+      "indice": 28,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
       "termo": "unimed",
       "chave": "unimed",
       "variantes": [
         "unimed"
       ],
-      "indice": 27,
+      "indice": 26,
       "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 13,
-      "termo": "bradesco",
-      "chave": "bradesco",
-      "variantes": [
-        "bradesco"
-      ],
-      "indice": 27,
-      "nucleoInvestimentos": true
     },
     {
       "posicao": 14,
@@ -143,7 +143,7 @@
       "variantes": [
         "nota fiscal"
       ],
-      "indice": 24,
+      "indice": 25,
       "nucleoInvestimentos": false
     },
     {
@@ -173,7 +173,7 @@
       "variantes": [
         "sicoob"
       ],
-      "indice": 17,
+      "indice": 18,
       "nucleoInvestimentos": false
     },
     {
@@ -208,6 +208,16 @@
     },
     {
       "posicao": 21,
+      "termo": "santander",
+      "chave": "santander",
+      "variantes": [
+        "santander"
+      ],
+      "indice": 13,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 22,
       "termo": "sintegra",
       "chave": "sintegra",
       "variantes": [
@@ -217,7 +227,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 22,
+      "posicao": 23,
       "termo": "cartão de crédito",
       "chave": "cartao de credito",
       "variantes": [
@@ -225,16 +235,6 @@
       ],
       "indice": 12,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 23,
-      "termo": "agendamento vapt vupt",
-      "chave": "agendamento vapt vupt",
-      "variantes": [
-        "agendamento vapt vupt"
-      ],
-      "indice": 12,
-      "nucleoInvestimentos": false
     }
   ],
   "emAlta": [
@@ -252,18 +252,6 @@
     },
     {
       "posicao": 2,
-      "termo": "crédito consignado",
-      "chave": "credito consignado",
-      "variantes": [
-        "crédito consignado"
-      ],
-      "crescimentoPct": 750,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 750%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 3,
       "termo": "automóvel",
       "chave": "automovel",
       "variantes": [
@@ -275,7 +263,31 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 3,
+      "termo": "crédito consignado",
+      "chave": "credito consignado",
+      "variantes": [
+        "crédito consignado"
+      ],
+      "crescimentoPct": 100,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 100%",
+      "nucleoInvestimentos": true
+    },
+    {
       "posicao": 4,
+      "termo": "caed",
+      "chave": "caed",
+      "variantes": [
+        "caed"
+      ],
+      "crescimentoPct": 80,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 80%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 5,
       "termo": "meu patrocínio",
       "chave": "meu patrocinio",
       "variantes": [
@@ -287,43 +299,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 5,
-      "termo": "calendário pis 2027",
-      "chave": "calendario pis 2027",
-      "variantes": [
-        "calendário pis 2027"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 6,
-      "termo": "caed",
-      "chave": "caed",
-      "variantes": [
-        "caed"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "portal brf",
-      "chave": "portal brf",
-      "variantes": [
-        "portal brf"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
       "termo": "emprestimo para negativado",
       "chave": "emprestimo para negativado",
       "variantes": [
@@ -335,15 +311,27 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 9,
-      "termo": "sicoob internet banking",
-      "chave": "sicoob internet banking",
+      "posicao": 7,
+      "termo": "portal brf",
+      "chave": "portal brf",
       "variantes": [
-        "sicoob internet banking"
+        "portal brf"
       ],
-      "crescimentoPct": 60,
+      "crescimentoPct": 40,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
+      "rotuloFonte": "Mais 40%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
+      "termo": "gente brf",
+      "chave": "gente brf",
+      "variantes": [
+        "gente brf"
+      ],
+      "crescimentoPct": 40,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 40%",
       "nucleoInvestimentos": false
     }
   ]
