@@ -1,7 +1,7 @@
 {
   "uf": "MS",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-17T23:09:31.971Z",
+  "consultadoEm": "2026-12-18T15:49:36.822Z",
   "status": "com_dados",
   "top": [
     {
@@ -33,25 +33,25 @@
         "dolar hoje",
         "dólar hoje"
       ],
-      "indice": 47,
+      "indice": 50,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 4,
-      "termo": "caixa",
-      "chave": "caixa",
+      "termo": "inss",
+      "chave": "inss",
       "variantes": [
-        "caixa"
+        "inss"
       ],
       "indice": 42,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 5,
-      "termo": "inss",
-      "chave": "inss",
+      "termo": "caixa",
+      "chave": "caixa",
       "variantes": [
-        "inss"
+        "caixa"
       ],
       "indice": 41,
       "nucleoInvestimentos": false
@@ -63,7 +63,7 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 38,
+      "indice": 39,
       "nucleoInvestimentos": false
     },
     {
@@ -84,7 +84,7 @@
         "empréstimo",
         "emprestimo"
       ],
-      "indice": 32,
+      "indice": 31,
       "nucleoInvestimentos": true
     },
     {
@@ -99,16 +99,6 @@
     },
     {
       "posicao": 10,
-      "termo": "crédito",
-      "chave": "credito",
-      "variantes": [
-        "crédito"
-      ],
-      "indice": 28,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 11,
       "termo": "meu inss",
       "chave": "meu inss",
       "variantes": [
@@ -118,13 +108,23 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 11,
+      "termo": "crédito",
+      "chave": "credito",
+      "variantes": [
+        "crédito"
+      ],
+      "indice": 25,
+      "nucleoInvestimentos": true
+    },
+    {
       "posicao": 12,
       "termo": "fgts",
       "chave": "fgts",
       "variantes": [
         "fgts"
       ],
-      "indice": 24,
+      "indice": 25,
       "nucleoInvestimentos": false
     },
     {
@@ -149,22 +149,22 @@
     },
     {
       "posicao": 15,
-      "termo": "unimed",
-      "chave": "unimed",
-      "variantes": [
-        "unimed"
-      ],
-      "indice": 20,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
       "termo": "imposto",
       "chave": "imposto",
       "variantes": [
         "imposto"
       ],
       "indice": 20,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 16,
+      "termo": "unimed",
+      "chave": "unimed",
+      "variantes": [
+        "unimed"
+      ],
+      "indice": 19,
       "nucleoInvestimentos": false
     },
     {
@@ -243,78 +243,54 @@
     },
     {
       "posicao": 2,
-      "termo": "crédito consignado",
-      "chave": "credito consignado",
-      "variantes": [
-        "crédito consignado"
-      ],
-      "crescimentoPct": 750,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 750%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 3,
-      "termo": "meu patrocínio",
-      "chave": "meu patrocinio",
-      "variantes": [
-        "meu patrocínio"
-      ],
-      "crescimentoPct": 250,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 4,
-      "termo": "automóvel",
-      "chave": "automovel",
-      "variantes": [
-        "automóvel"
-      ],
-      "crescimentoPct": 200,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 5,
       "termo": "viúva",
       "chave": "viuva",
       "variantes": [
         "viúva"
       ],
-      "crescimentoPct": 200,
+      "crescimentoPct": 400,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
+      "rotuloFonte": "Mais 400%",
       "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 3,
+      "termo": "automóvel",
+      "chave": "automovel",
+      "variantes": [
+        "automóvel"
+      ],
+      "crescimentoPct": 190,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 190%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 4,
+      "termo": "meu patrocínio",
+      "chave": "meu patrocinio",
+      "variantes": [
+        "meu patrocínio"
+      ],
+      "crescimentoPct": 140,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 140%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 5,
+      "termo": "dividendo",
+      "chave": "dividendo",
+      "variantes": [
+        "dividendo"
+      ],
+      "crescimentoPct": 100,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 100%",
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 6,
-      "termo": "lep",
-      "chave": "lep",
-      "variantes": [
-        "lep"
-      ],
-      "crescimentoPct": 130,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 130%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "clima para amanhã",
-      "chave": "clima para amanha",
-      "variantes": [
-        "clima para amanhã"
-      ],
-      "crescimentoPct": 80,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
       "termo": "emprestimo para negativado",
       "chave": "emprestimo para negativado",
       "variantes": [
@@ -326,23 +302,35 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 9,
+      "posicao": 7,
+      "termo": "crédito consignado",
+      "chave": "credito consignado",
+      "variantes": [
+        "crédito consignado"
+      ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 8,
       "termo": "consulta ie",
       "chave": "consulta ie",
       "variantes": [
         "consulta ie"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 70,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 70%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 10,
-      "termo": "cple3 cotação",
-      "chave": "cple3 cotacao",
+      "posicao": 9,
+      "termo": "gemini",
+      "chave": "gemini",
       "variantes": [
-        "cple3 cotação"
+        "gemini"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -350,63 +338,27 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 10,
+      "termo": "clima para amanhã",
+      "chave": "clima para amanha",
+      "variantes": [
+        "clima para amanhã"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
       "posicao": 11,
-      "termo": "vale3",
-      "chave": "vale3",
+      "termo": "inss gov",
+      "chave": "inss gov",
       "variantes": [
-        "vale3"
+        "inss gov"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 12,
-      "termo": "chat gpt",
-      "chave": "chat gpt",
-      "variantes": [
-        "chat gpt"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 13,
-      "termo": "clima",
-      "chave": "clima",
-      "variantes": [
-        "clima"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
-      "termo": "calendário pis 2027",
-      "chave": "calendario pis 2027",
-      "variantes": [
-        "calendário pis 2027"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 15,
-      "termo": "previsão do tempo",
-      "chave": "previsao do tempo",
-      "variantes": [
-        "previsão do tempo"
-      ],
-      "crescimentoPct": 40,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
       "nucleoInvestimentos": false
     }
   ]
