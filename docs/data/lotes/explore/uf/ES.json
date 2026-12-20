@@ -1,7 +1,7 @@
 {
   "uf": "ES",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-20T08:02:42.594Z",
+  "consultadoEm": "2026-12-20T18:52:44.936Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 80,
+      "indice": 76,
       "nucleoInvestimentos": false
     },
     {
@@ -32,7 +32,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 54,
+      "indice": 53,
       "nucleoInvestimentos": false
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "unimed"
       ],
-      "indice": 52,
+      "indice": 51,
       "nucleoInvestimentos": false
     },
     {
@@ -52,11 +52,21 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 50,
+      "indice": 45,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 6,
+      "termo": "caixa",
+      "chave": "caixa",
+      "variantes": [
+        "caixa"
+      ],
+      "indice": 40,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 7,
       "termo": "serasa",
       "chave": "serasa",
       "variantes": [
@@ -66,37 +76,37 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 7,
+      "posicao": 8,
       "termo": "credor",
       "chave": "credor",
       "variantes": [
         "credor"
       ],
-      "indice": 36,
+      "indice": 35,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 8,
+      "posicao": 9,
       "termo": "sicoob",
       "chave": "sicoob",
       "variantes": [
         "sicoob"
       ],
-      "indice": 36,
+      "indice": 34,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
+      "posicao": 10,
       "termo": "meu inss",
       "chave": "meu inss",
       "variantes": [
         "meu inss"
       ],
-      "indice": 31,
+      "indice": 34,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 10,
+      "posicao": 11,
       "termo": "empréstimo",
       "chave": "emprestimo",
       "variantes": [
@@ -107,7 +117,7 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 11,
+      "posicao": 12,
       "termo": "nota fiscal",
       "chave": "nota fiscal",
       "variantes": [
@@ -117,7 +127,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 12,
+      "posicao": 13,
       "termo": "fgts",
       "chave": "fgts",
       "variantes": [
@@ -127,24 +137,14 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 13,
+      "posicao": 14,
       "termo": "banestes",
       "chave": "banestes",
       "variantes": [
         "banestes"
       ],
-      "indice": 25,
+      "indice": 24,
       "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
-      "termo": "crédito",
-      "chave": "credito",
-      "variantes": [
-        "crédito"
-      ],
-      "indice": 23,
-      "nucleoInvestimentos": true
     },
     {
       "posicao": 15,
@@ -158,13 +158,13 @@
     },
     {
       "posicao": 16,
-      "termo": "euro",
-      "chave": "euro",
+      "termo": "crédito",
+      "chave": "credito",
       "variantes": [
-        "euro"
+        "crédito"
       ],
-      "indice": 22,
-      "nucleoInvestimentos": false
+      "indice": 23,
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 17,
@@ -178,16 +178,26 @@
     },
     {
       "posicao": 18,
+      "termo": "euro",
+      "chave": "euro",
+      "variantes": [
+        "euro"
+      ],
+      "indice": 22,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 19,
       "termo": "banco do brasil",
       "chave": "banco do brasil",
       "variantes": [
         "banco do brasil"
       ],
-      "indice": 19,
+      "indice": 18,
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 19,
+      "posicao": 20,
       "termo": "bitcoin",
       "chave": "bitcoin",
       "variantes": [
@@ -197,7 +207,7 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 20,
+      "posicao": 21,
       "termo": "itau",
       "chave": "itau",
       "variantes": [
@@ -207,7 +217,7 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 21,
+      "posicao": 22,
       "termo": "nubank",
       "chave": "nubank",
       "variantes": [
@@ -217,23 +227,13 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 22,
+      "posicao": 23,
       "termo": "instituto nacional do seguro social",
       "chave": "instituto nacional do seguro social",
       "variantes": [
         "instituto nacional do seguro social"
       ],
-      "indice": 14,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 23,
-      "termo": "imposto de renda",
-      "chave": "imposto de renda",
-      "variantes": [
-        "imposto de renda"
-      ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": false
     }
   ],
@@ -269,9 +269,9 @@
       "variantes": [
         "ministério da previdência social"
       ],
-      "crescimentoPct": null,
-      "aumentoRepentino": true,
-      "rotuloFonte": "Aumento repentino",
+      "crescimentoPct": 4900,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 4.900%",
       "nucleoInvestimentos": false
     },
     {
@@ -293,41 +293,29 @@
       "variantes": [
         "cine unimed"
       ],
-      "crescimentoPct": 300,
+      "crescimentoPct": 400,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 300%",
+      "rotuloFonte": "Mais 400%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 6,
-      "termo": "automóvel",
-      "chave": "automovel",
+      "termo": "dividendo",
+      "chave": "dividendo",
       "variantes": [
-        "automóvel"
+        "dividendo"
       ],
-      "crescimentoPct": 150,
+      "crescimentoPct": 60,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 150%",
-      "nucleoInvestimentos": false
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 7,
-      "termo": "maternidade unimed vitoria",
-      "chave": "maternidade unimed vitoria",
+      "termo": "vale3",
+      "chave": "vale3",
       "variantes": [
-        "maternidade unimed vitoria"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
-      "termo": "clima",
-      "chave": "clima",
-      "variantes": [
-        "clima"
+        "vale3"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -335,23 +323,35 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
-      "termo": "dividendo",
-      "chave": "dividendo",
+      "posicao": 8,
+      "termo": "comprocard",
+      "chave": "comprocard",
       "variantes": [
-        "dividendo"
+        "comprocard"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": true
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
+      "termo": "clima",
+      "chave": "clima",
+      "variantes": [
+        "clima"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 10,
-      "termo": "vale3",
-      "chave": "vale3",
+      "termo": "marcar consulta online",
+      "chave": "marcar consulta online",
       "variantes": [
-        "vale3"
+        "marcar consulta online"
       ],
       "crescimentoPct": 40,
       "aumentoRepentino": false,
