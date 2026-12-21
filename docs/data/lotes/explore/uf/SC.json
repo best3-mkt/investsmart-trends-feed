@@ -1,7 +1,7 @@
 {
   "uf": "SC",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-21T07:54:12.683Z",
+  "consultadoEm": "2026-12-21T18:00:24.848Z",
   "status": "com_dados",
   "top": [
     {
@@ -32,7 +32,7 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 51,
+      "indice": 50,
       "nucleoInvestimentos": true
     },
     {
@@ -62,7 +62,7 @@
       "variantes": [
         "credor"
       ],
-      "indice": 23,
+      "indice": 25,
       "nucleoInvestimentos": false
     },
     {
@@ -77,6 +77,26 @@
     },
     {
       "posicao": 8,
+      "termo": "euro",
+      "chave": "euro",
+      "variantes": [
+        "euro"
+      ],
+      "indice": 20,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
+      "termo": "fgts",
+      "chave": "fgts",
+      "variantes": [
+        "fgts"
+      ],
+      "indice": 19,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 10,
       "termo": "meu inss",
       "chave": "meu inss",
       "variantes": [
@@ -86,57 +106,17 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
-      "termo": "euro",
-      "chave": "euro",
-      "variantes": [
-        "euro"
-      ],
-      "indice": 19,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 10,
-      "termo": "fgts",
-      "chave": "fgts",
-      "variantes": [
-        "fgts"
-      ],
-      "indice": 18,
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 11,
-      "termo": "sicoob",
-      "chave": "sicoob",
-      "variantes": [
-        "sicoob"
-      ],
-      "indice": 18,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 12,
       "termo": "bradesco",
       "chave": "bradesco",
       "variantes": [
         "bradesco"
       ],
-      "indice": 17,
+      "indice": 18,
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 13,
-      "termo": "imposto",
-      "chave": "imposto",
-      "variantes": [
-        "imposto"
-      ],
-      "indice": 17,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
+      "posicao": 12,
       "termo": "emprestimo",
       "chave": "emprestimo",
       "variantes": [
@@ -145,6 +125,26 @@
       ],
       "indice": 17,
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 13,
+      "termo": "sicoob",
+      "chave": "sicoob",
+      "variantes": [
+        "sicoob"
+      ],
+      "indice": 17,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 14,
+      "termo": "imposto",
+      "chave": "imposto",
+      "variantes": [
+        "imposto"
+      ],
+      "indice": 17,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 15,
@@ -163,28 +163,28 @@
       "variantes": [
         "bitcoin"
       ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 17,
-      "termo": "banco do brasil",
-      "chave": "banco do brasil",
-      "variantes": [
-        "banco do brasil"
-      ],
-      "indice": 14,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 18,
       "termo": "ifsc",
       "chave": "ifsc",
       "variantes": [
         "ifsc"
       ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 18,
+      "termo": "banco do brasil",
+      "chave": "banco do brasil",
+      "variantes": [
+        "banco do brasil"
+      ],
+      "indice": 15,
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 19,
@@ -213,7 +213,7 @@
       "variantes": [
         "nubank"
       ],
-      "indice": 9,
+      "indice": 10,
       "nucleoInvestimentos": true
     },
     {
@@ -252,6 +252,18 @@
     },
     {
       "posicao": 2,
+      "termo": "ciclomotor",
+      "chave": "ciclomotor",
+      "variantes": [
+        "ciclomotor"
+      ],
+      "crescimentoPct": 1000,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 1.000%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 3,
       "termo": "ifsc resultados",
       "chave": "ifsc resultados",
       "variantes": [
@@ -263,7 +275,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 3,
+      "posicao": 4,
       "termo": "mastercard",
       "chave": "mastercard",
       "variantes": [
@@ -275,7 +287,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 4,
+      "posicao": 5,
       "termo": "dividendo",
       "chave": "dividendo",
       "variantes": [
@@ -287,31 +299,7 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 5,
-      "termo": "agência bancária",
-      "chave": "agencia bancaria",
-      "variantes": [
-        "agência bancária"
-      ],
-      "crescimentoPct": 80,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 6,
-      "termo": "letra de crédito imobiliário",
-      "chave": "letra de credito imobiliario",
-      "variantes": [
-        "letra de crédito imobiliário"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 7,
       "termo": "emprestimo para negativado",
       "chave": "emprestimo para negativado",
       "variantes": [
@@ -320,6 +308,30 @@
       "crescimentoPct": 60,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 7,
+      "termo": "ifsc",
+      "chave": "ifsc",
+      "variantes": [
+        "ifsc"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
+      "termo": "letra de crédito imobiliário",
+      "chave": "letra de credito imobiliario",
+      "variantes": [
+        "letra de crédito imobiliário"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
       "nucleoInvestimentos": true
     }
   ]
