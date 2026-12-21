@@ -1,7 +1,7 @@
 {
   "uf": "AM",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-21T01:34:45.606Z",
+  "consultadoEm": "2026-12-21T17:54:10.255Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 92,
+      "indice": 88,
       "nucleoInvestimentos": false
     },
     {
@@ -32,21 +32,11 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 66,
+      "indice": 67,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 4,
-      "termo": "credor",
-      "chave": "credor",
-      "variantes": [
-        "credor"
-      ],
-      "indice": 65,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 5,
       "termo": "inss",
       "chave": "inss",
       "variantes": [
@@ -56,7 +46,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 6,
+      "posicao": 5,
       "termo": "empréstimo",
       "chave": "emprestimo",
       "variantes": [
@@ -65,6 +55,16 @@
       ],
       "indice": 63,
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 6,
+      "termo": "credor",
+      "chave": "credor",
+      "variantes": [
+        "credor"
+      ],
+      "indice": 63,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 7,
@@ -93,7 +93,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 43,
+      "indice": 41,
       "nucleoInvestimentos": false
     },
     {
@@ -103,7 +103,7 @@
       "variantes": [
         "fgts"
       ],
-      "indice": 34,
+      "indice": 35,
       "nucleoInvestimentos": false
     },
     {
@@ -113,7 +113,7 @@
       "variantes": [
         "crédito"
       ],
-      "indice": 33,
+      "indice": 34,
       "nucleoInvestimentos": true
     },
     {
@@ -133,31 +133,21 @@
       "variantes": [
         "avancard"
       ],
-      "indice": 26,
+      "indice": 28,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 14,
-      "termo": "itau",
-      "chave": "itau",
+      "termo": "nota fiscal",
+      "chave": "nota fiscal",
       "variantes": [
-        "itau"
+        "nota fiscal"
       ],
       "indice": 26,
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 15,
-      "termo": "bts",
-      "chave": "bts",
-      "variantes": [
-        "bts"
-      ],
-      "indice": 25,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 16,
+      "posicao": 15,
       "termo": "mastercard",
       "chave": "mastercard",
       "variantes": [
@@ -167,14 +157,24 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 17,
-      "termo": "nota fiscal",
-      "chave": "nota fiscal",
+      "posicao": 16,
+      "termo": "bts",
+      "chave": "bts",
       "variantes": [
-        "nota fiscal"
+        "bts"
       ],
       "indice": 25,
       "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 17,
+      "termo": "itau",
+      "chave": "itau",
+      "variantes": [
+        "itau"
+      ],
+      "indice": 25,
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 18,
@@ -203,7 +203,7 @@
       "variantes": [
         "instituto nacional do seguro social"
       ],
-      "indice": 22,
+      "indice": 21,
       "nucleoInvestimentos": false
     },
     {
@@ -228,10 +228,10 @@
     },
     {
       "posicao": 23,
-      "termo": "sisreg consulta",
-      "chave": "sisreg consulta",
+      "termo": "consulta sisreg",
+      "chave": "consulta sisreg",
       "variantes": [
-        "sisreg consulta"
+        "consulta sisreg"
       ],
       "indice": 15,
       "nucleoInvestimentos": false
@@ -269,137 +269,113 @@
       "variantes": [
         "mastercard"
       ],
-      "crescimentoPct": 900,
+      "crescimentoPct": 1000,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 900%",
+      "rotuloFonte": "Mais 1.000%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 4,
+      "termo": "letra de crédito imobiliário",
+      "chave": "letra de credito imobiliario",
+      "variantes": [
+        "letra de crédito imobiliário"
+      ],
+      "crescimentoPct": 350,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 350%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 5,
       "termo": "meu patrocínio",
       "chave": "meu patrocinio",
       "variantes": [
         "meu patrocínio"
       ],
-      "crescimentoPct": 250,
+      "crescimentoPct": 200,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 5,
-      "termo": "avancard",
-      "chave": "avancard",
-      "variantes": [
-        "avancard"
-      ],
-      "crescimentoPct": 170,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 170%",
+      "rotuloFonte": "Mais 200%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 6,
-      "termo": "avancard login",
-      "chave": "avancard login",
-      "variantes": [
-        "avancard login"
-      ],
-      "crescimentoPct": 160,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 160%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "quanto está custando o dólar hoje",
-      "chave": "quanto esta custando o dolar hoje",
-      "variantes": [
-        "quanto está custando o dólar hoje"
-      ],
-      "crescimentoPct": 100,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 8,
-      "termo": "power bank",
-      "chave": "power bank",
-      "variantes": [
-        "power bank"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 9,
-      "termo": "emprestimo para negativado",
-      "chave": "emprestimo para negativado",
-      "variantes": [
-        "emprestimo para negativado"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 10,
       "termo": "petr4 cotação hoje",
       "chave": "petr4 cotacao hoje",
       "variantes": [
         "petr4 cotação hoje"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 180,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 180%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 11,
-      "termo": "google finance",
-      "chave": "google finance",
+      "posicao": 7,
+      "termo": "avancard",
+      "chave": "avancard",
       "variantes": [
-        "google finance"
+        "avancard"
       ],
-      "crescimentoPct": 80,
+      "crescimentoPct": 180,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
+      "rotuloFonte": "Mais 180%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 12,
+      "posicao": 8,
       "termo": "moeda bitcoin",
       "chave": "moeda bitcoin",
       "variantes": [
         "moeda bitcoin"
       ],
+      "crescimentoPct": 140,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 140%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 9,
+      "termo": "ajuda instagram",
+      "chave": "ajuda instagram",
+      "variantes": [
+        "ajuda instagram"
+      ],
+      "crescimentoPct": 110,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 110%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 10,
+      "termo": "avancard login",
+      "chave": "avancard login",
+      "variantes": [
+        "avancard login"
+      ],
+      "crescimentoPct": 90,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 90%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 11,
+      "termo": "emprestimo para negativado",
+      "chave": "emprestimo para negativado",
+      "variantes": [
+        "emprestimo para negativado"
+      ],
       "crescimentoPct": 80,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 80%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 13,
-      "termo": "crc am",
-      "chave": "crc am",
+      "posicao": 12,
+      "termo": "dividendo",
+      "chave": "dividendo",
       "variantes": [
-        "crc am"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
-      "termo": "facio empréstimo",
-      "chave": "facio emprestimo",
-      "variantes": [
-        "facio empréstimo"
+        "dividendo"
       ],
       "crescimentoPct": 70,
       "aumentoRepentino": false,
@@ -407,23 +383,47 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 15,
-      "termo": "esocial",
-      "chave": "esocial",
+      "posicao": 13,
+      "termo": "fomo",
+      "chave": "fomo",
       "variantes": [
-        "esocial"
+        "fomo"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 14,
+      "termo": "power bank",
+      "chave": "power bank",
+      "variantes": [
+        "power bank"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 15,
+      "termo": "santander financiamentos",
+      "chave": "santander financiamentos",
+      "variantes": [
+        "santander financiamentos"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 16,
-      "termo": "isa vilas",
-      "chave": "isa vilas",
+      "termo": "cinam.ssp.am.gov.br consulta",
+      "chave": "cinam.ssp.am.gov.br consulta",
       "variantes": [
-        "isa vilas"
+        "cinam.ssp.am.gov.br consulta"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
@@ -432,27 +432,39 @@
     },
     {
       "posicao": 17,
-      "termo": "dividendo",
-      "chave": "dividendo",
+      "termo": "petr4",
+      "chave": "petr4",
       "variantes": [
-        "dividendo"
+        "petr4"
       ],
-      "crescimentoPct": 40,
+      "crescimentoPct": 50,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
-      "nucleoInvestimentos": true
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 18,
-      "termo": "danfe online",
-      "chave": "danfe online",
+      "termo": "google finance",
+      "chave": "google finance",
       "variantes": [
-        "danfe online"
+        "google finance"
       ],
       "crescimentoPct": 40,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 40%",
       "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 19,
+      "termo": "empréstimo pessoal",
+      "chave": "emprestimo pessoal",
+      "variantes": [
+        "empréstimo pessoal"
+      ],
+      "crescimentoPct": 40,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 40%",
+      "nucleoInvestimentos": true
     }
   ]
 }
