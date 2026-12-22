@@ -1,7 +1,7 @@
 {
   "uf": "DF",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-21T17:55:25.378Z",
+  "consultadoEm": "2026-12-22T07:03:58.323Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 78,
+      "indice": 79,
       "nucleoInvestimentos": false
     },
     {
@@ -32,7 +32,7 @@
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 47,
+      "indice": 48,
       "nucleoInvestimentos": true
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "caixa"
       ],
-      "indice": 43,
+      "indice": 48,
       "nucleoInvestimentos": false
     },
     {
@@ -52,7 +52,7 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 31,
+      "indice": 35,
       "nucleoInvestimentos": false
     },
     {
@@ -62,7 +62,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 30,
+      "indice": 32,
       "nucleoInvestimentos": false
     },
     {
@@ -72,7 +72,7 @@
       "variantes": [
         "itau"
       ],
-      "indice": 24,
+      "indice": 26,
       "nucleoInvestimentos": true
     },
     {
@@ -82,7 +82,7 @@
       "variantes": [
         "banco do brasil"
       ],
-      "indice": 23,
+      "indice": 25,
       "nucleoInvestimentos": true
     },
     {
@@ -92,19 +92,18 @@
       "variantes": [
         "bradesco"
       ],
-      "indice": 22,
+      "indice": 24,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 10,
-      "termo": "emprestimo",
-      "chave": "emprestimo",
+      "termo": "fgts",
+      "chave": "fgts",
       "variantes": [
-        "emprestimo",
-        "empréstimo"
+        "fgts"
       ],
-      "indice": 21,
-      "nucleoInvestimentos": true
+      "indice": 23,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 11,
@@ -113,27 +112,28 @@
       "variantes": [
         "imposto"
       ],
-      "indice": 21,
+      "indice": 23,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 12,
+      "termo": "emprestimo",
+      "chave": "emprestimo",
+      "variantes": [
+        "emprestimo",
+        "empréstimo"
+      ],
+      "indice": 22,
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 13,
       "termo": "credor",
       "chave": "credor",
       "variantes": [
         "credor"
       ],
-      "indice": 21,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 13,
-      "termo": "fgts",
-      "chave": "fgts",
-      "variantes": [
-        "fgts"
-      ],
-      "indice": 20,
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
@@ -143,7 +143,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 18,
+      "indice": 19,
       "nucleoInvestimentos": false
     },
     {
@@ -153,7 +153,7 @@
       "variantes": [
         "euro"
       ],
-      "indice": 17,
+      "indice": 18,
       "nucleoInvestimentos": false
     },
     {
@@ -163,7 +163,7 @@
       "variantes": [
         "bitcoin"
       ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": true
     },
     {
@@ -173,7 +173,7 @@
       "variantes": [
         "brb"
       ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": false
     },
     {
@@ -183,7 +183,7 @@
       "variantes": [
         "imposto de renda"
       ],
-      "indice": 14,
+      "indice": 15,
       "nucleoInvestimentos": false
     },
     {
@@ -193,7 +193,7 @@
       "variantes": [
         "nota fiscal"
       ],
-      "indice": 13,
+      "indice": 14,
       "nucleoInvestimentos": false
     },
     {
@@ -203,7 +203,7 @@
       "variantes": [
         "nubank"
       ],
-      "indice": 13,
+      "indice": 14,
       "nucleoInvestimentos": true
     },
     {
@@ -213,7 +213,7 @@
       "variantes": [
         "plano de saude"
       ],
-      "indice": 11,
+      "indice": 12,
       "nucleoInvestimentos": false
     },
     {
@@ -223,7 +223,7 @@
       "variantes": [
         "bacen"
       ],
-      "indice": 10,
+      "indice": 11,
       "nucleoInvestimentos": true
     },
     {
@@ -233,7 +233,7 @@
       "variantes": [
         "mastercard"
       ],
-      "indice": 9,
+      "indice": 10,
       "nucleoInvestimentos": false
     }
   ],
@@ -257,21 +257,21 @@
       "variantes": [
         "credor"
       ],
-      "crescimentoPct": null,
-      "aumentoRepentino": true,
-      "rotuloFonte": "Aumento repentino",
+      "crescimentoPct": 3600,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 3.600%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 3,
-      "termo": "viúva",
-      "chave": "viuva",
+      "termo": "ciclomotor",
+      "chave": "ciclomotor",
       "variantes": [
-        "viúva"
+        "ciclomotor"
       ],
-      "crescimentoPct": 200,
+      "crescimentoPct": 300,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
+      "rotuloFonte": "Mais 300%",
       "nucleoInvestimentos": false
     },
     {
@@ -281,57 +281,57 @@
       "variantes": [
         "mastercard"
       ],
-      "crescimentoPct": 180,
+      "crescimentoPct": 200,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 180%",
+      "rotuloFonte": "Mais 200%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 5,
-      "termo": "banco master",
-      "chave": "banco master",
-      "variantes": [
-        "banco master"
-      ],
-      "crescimentoPct": 150,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 150%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 6,
       "termo": "sesdf",
       "chave": "sesdf",
       "variantes": [
         "sesdf"
       ],
-      "crescimentoPct": 150,
+      "crescimentoPct": 160,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 150%",
+      "rotuloFonte": "Mais 160%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 6,
+      "termo": "viúva",
+      "chave": "viuva",
+      "variantes": [
+        "viúva"
+      ],
+      "crescimentoPct": 160,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 160%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 7,
-      "termo": "plenum saude",
-      "chave": "plenum saude",
+      "termo": "orçamento",
+      "chave": "orcamento",
       "variantes": [
-        "plenum saude"
+        "orçamento"
       ],
-      "crescimentoPct": 150,
+      "crescimentoPct": 130,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 150%",
+      "rotuloFonte": "Mais 130%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 8,
-      "termo": "ciclomotor",
-      "chave": "ciclomotor",
+      "termo": "banco master",
+      "chave": "banco master",
       "variantes": [
-        "ciclomotor"
+        "banco master"
       ],
-      "crescimentoPct": 120,
+      "crescimentoPct": 110,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 120%",
+      "rotuloFonte": "Mais 110%",
       "nucleoInvestimentos": false
     },
     {
@@ -341,57 +341,57 @@
       "variantes": [
         "cinema partage"
       ],
-      "crescimentoPct": 110,
+      "crescimentoPct": 100,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 110%",
+      "rotuloFonte": "Mais 100%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 10,
-      "termo": "orçamento",
-      "chave": "orcamento",
-      "variantes": [
-        "orçamento"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 11,
-      "termo": "meu patrocínio",
-      "chave": "meu patrocinio",
-      "variantes": [
-        "meu patrocínio"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 12,
       "termo": "letra de crédito imobiliário",
       "chave": "letra de credito imobiliario",
       "variantes": [
         "letra de crédito imobiliário"
       ],
-      "crescimentoPct": 70,
+      "crescimentoPct": 90,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
+      "rotuloFonte": "Mais 90%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 13,
-      "termo": "rita saude",
-      "chave": "rita saude",
+      "posicao": 11,
+      "termo": "dividendo",
+      "chave": "dividendo",
       "variantes": [
-        "rita saude"
+        "dividendo"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 12,
+      "termo": "power bank",
+      "chave": "power bank",
+      "variantes": [
+        "power bank"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
+      "termo": "plenum saude",
+      "chave": "plenum saude",
+      "variantes": [
+        "plenum saude"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
       "nucleoInvestimentos": false
     },
     {
@@ -401,45 +401,21 @@
       "variantes": [
         "emprestimo para negativado"
       ],
-      "crescimentoPct": 60,
+      "crescimentoPct": 40,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
+      "rotuloFonte": "Mais 40%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 15,
-      "termo": "simulador habitacional caixa",
-      "chave": "simulador habitacional caixa",
+      "termo": "meu patrocínio",
+      "chave": "meu patrocinio",
       "variantes": [
-        "simulador habitacional caixa"
+        "meu patrocínio"
       ],
-      "crescimentoPct": 60,
+      "crescimentoPct": 40,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
-      "termo": "agência bancária",
-      "chave": "agencia bancaria",
-      "variantes": [
-        "agência bancária"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 17,
-      "termo": "power bank",
-      "chave": "power bank",
-      "variantes": [
-        "power bank"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
+      "rotuloFonte": "Mais 40%",
       "nucleoInvestimentos": false
     }
   ]
