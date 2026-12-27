@@ -1,7 +1,7 @@
 {
   "uf": "MG",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-26T19:46:11.663Z",
+  "consultadoEm": "2026-12-27T10:12:06.028Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 81,
+      "indice": 79,
       "nucleoInvestimentos": false
     },
     {
@@ -42,7 +42,7 @@
       "variantes": [
         "inss"
       ],
-      "indice": 48,
+      "indice": 45,
       "nucleoInvestimentos": false
     },
     {
@@ -63,7 +63,7 @@
         "empréstimo",
         "emprestimo"
       ],
-      "indice": 35,
+      "indice": 34,
       "nucleoInvestimentos": true
     },
     {
@@ -79,6 +79,16 @@
     },
     {
       "posicao": 8,
+      "termo": "unimed",
+      "chave": "unimed",
+      "variantes": [
+        "unimed"
+      ],
+      "indice": 31,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
       "termo": "fgts",
       "chave": "fgts",
       "variantes": [
@@ -88,23 +98,13 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
+      "posicao": 10,
       "termo": "meu inss",
       "chave": "meu inss",
       "variantes": [
         "meu inss"
       ],
       "indice": 30,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 10,
-      "termo": "unimed",
-      "chave": "unimed",
-      "variantes": [
-        "unimed"
-      ],
-      "indice": 29,
       "nucleoInvestimentos": false
     },
     {
@@ -174,7 +174,7 @@
       "variantes": [
         "nota fiscal"
       ],
-      "indice": 19,
+      "indice": 18,
       "nucleoInvestimentos": false
     },
     {
@@ -214,18 +214,18 @@
       "variantes": [
         "instituto nacional do seguro social"
       ],
-      "indice": 13,
+      "indice": 12,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 22,
-      "termo": "bts",
-      "chave": "bts",
+      "termo": "cartão de crédito",
+      "chave": "cartao de credito",
       "variantes": [
-        "bts"
+        "cartão de crédito"
       ],
       "indice": 11,
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     }
   ],
   "emAlta": [
@@ -248,9 +248,9 @@
       "variantes": [
         "notas de dinheiro"
       ],
-      "crescimentoPct": 1750,
+      "crescimentoPct": 1850,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.750%",
+      "rotuloFonte": "Mais 1.850%",
       "nucleoInvestimentos": false
     },
     {
@@ -260,9 +260,9 @@
       "variantes": [
         "ciclomotor"
       ],
-      "crescimentoPct": 1200,
+      "crescimentoPct": 900,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.200%",
+      "rotuloFonte": "Mais 900%",
       "nucleoInvestimentos": false
     },
     {
@@ -296,25 +296,13 @@
       "variantes": [
         "itaú unibanco"
       ],
-      "crescimentoPct": 250,
+      "crescimentoPct": 300,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
+      "rotuloFonte": "Mais 300%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 7,
-      "termo": "reforma tributaria",
-      "chave": "reforma tributaria",
-      "variantes": [
-        "reforma tributaria"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
       "termo": "caixa econômica federal",
       "chave": "caixa economica federal",
       "variantes": [
@@ -326,7 +314,7 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
+      "posicao": 8,
       "termo": "débito",
       "chave": "debito",
       "variantes": [
@@ -338,31 +326,19 @@
       "nucleoInvestimentos": true
     },
     {
+      "posicao": 9,
+      "termo": "reforma tributaria",
+      "chave": "reforma tributaria",
+      "variantes": [
+        "reforma tributaria"
+      ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": false
+    },
+    {
       "posicao": 10,
-      "termo": "itaú",
-      "chave": "itau",
-      "variantes": [
-        "itaú"
-      ],
-      "crescimentoPct": 80,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 11,
-      "termo": "emprestimo para negativado",
-      "chave": "emprestimo para negativado",
-      "variantes": [
-        "emprestimo para negativado"
-      ],
-      "crescimentoPct": 60,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 60%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 12,
       "termo": "ibex 450",
       "chave": "ibex 450",
       "variantes": [
@@ -374,23 +350,35 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 11,
+      "termo": "itaú",
+      "chave": "itau",
+      "variantes": [
+        "itaú"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 12,
+      "termo": "emprestimo para negativado",
+      "chave": "emprestimo para negativado",
+      "variantes": [
+        "emprestimo para negativado"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": true
+    },
+    {
       "posicao": 13,
       "termo": "patrocínio online",
       "chave": "patrocinio online",
       "variantes": [
         "patrocínio online"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
-      "termo": "usd to brl",
-      "chave": "usd to brl",
-      "variantes": [
-        "usd to brl"
       ],
       "crescimentoPct": 40,
       "aumentoRepentino": false,
