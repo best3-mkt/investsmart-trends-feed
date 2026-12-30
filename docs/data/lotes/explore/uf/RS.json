@@ -1,7 +1,7 @@
 {
   "uf": "RS",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-30T00:30:02.569Z",
+  "consultadoEm": "2026-12-30T15:33:32.362Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,7 +22,7 @@
       "variantes": [
         "banco"
       ],
-      "indice": 89,
+      "indice": 86,
       "nucleoInvestimentos": false
     },
     {
@@ -53,21 +53,11 @@
         "empréstimo",
         "emprestimo"
       ],
-      "indice": 38,
+      "indice": 39,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 6,
-      "termo": "nota fiscal",
-      "chave": "nota fiscal",
-      "variantes": [
-        "nota fiscal"
-      ],
-      "indice": 33,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
       "termo": "serasa",
       "chave": "serasa",
       "variantes": [
@@ -77,13 +67,23 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 8,
+      "posicao": 7,
       "termo": "instituto nacional do seguro social",
       "chave": "instituto nacional do seguro social",
       "variantes": [
         "instituto nacional do seguro social"
       ],
       "indice": 32,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 8,
+      "termo": "nota fiscal",
+      "chave": "nota fiscal",
+      "variantes": [
+        "nota fiscal"
+      ],
+      "indice": 27,
       "nucleoInvestimentos": false
     },
     {
@@ -103,17 +103,17 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 23,
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 11,
-      "termo": "fgts",
-      "chave": "fgts",
+      "termo": "imposto",
+      "chave": "imposto",
       "variantes": [
-        "fgts"
+        "imposto"
       ],
-      "indice": 22,
+      "indice": 21,
       "nucleoInvestimentos": false
     },
     {
@@ -133,27 +133,27 @@
       "variantes": [
         "crédito"
       ],
-      "indice": 21,
+      "indice": 20,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 14,
+      "termo": "fgts",
+      "chave": "fgts",
+      "variantes": [
+        "fgts"
+      ],
+      "indice": 20,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 15,
       "termo": "sicredi",
       "chave": "sicredi",
       "variantes": [
         "sicredi"
       ],
       "indice": 19,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 15,
-      "termo": "imposto",
-      "chave": "imposto",
-      "variantes": [
-        "imposto"
-      ],
-      "indice": 18,
       "nucleoInvestimentos": false
     },
     {
@@ -173,7 +173,7 @@
       "variantes": [
         "itau"
       ],
-      "indice": 15,
+      "indice": 16,
       "nucleoInvestimentos": true
     },
     {
@@ -188,16 +188,6 @@
     },
     {
       "posicao": 19,
-      "termo": "euro",
-      "chave": "euro",
-      "variantes": [
-        "euro"
-      ],
-      "indice": 15,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 20,
       "termo": "bradesco",
       "chave": "bradesco",
       "variantes": [
@@ -205,6 +195,16 @@
       ],
       "indice": 14,
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 20,
+      "termo": "euro",
+      "chave": "euro",
+      "variantes": [
+        "euro"
+      ],
+      "indice": 14,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 21,
@@ -218,6 +218,16 @@
     },
     {
       "posicao": 22,
+      "termo": "tempo",
+      "chave": "tempo",
+      "variantes": [
+        "tempo"
+      ],
+      "indice": 13,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 23,
       "termo": "nubank",
       "chave": "nubank",
       "variantes": [
@@ -225,142 +235,84 @@
       ],
       "indice": 12,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 23,
-      "termo": "bts",
-      "chave": "bts",
-      "variantes": [
-        "bts"
-      ],
-      "indice": 11,
-      "nucleoInvestimentos": false
     }
   ],
   "emAlta": [
     {
       "posicao": 1,
-      "termo": "nota fiscal gaúcha oficial",
-      "chave": "nota fiscal gaucha oficial",
-      "variantes": [
-        "nota fiscal gaúcha oficial"
-      ],
-      "crescimentoPct": 2950,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 2.950%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 2,
       "termo": "edital bacen",
       "chave": "edital bacen",
       "variantes": [
         "edital bacen"
       ],
-      "crescimentoPct": 1350,
+      "crescimentoPct": 1600,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.350%",
+      "rotuloFonte": "Mais 1.600%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 3,
+      "posicao": 2,
       "termo": "notas de dinheiro",
       "chave": "notas de dinheiro",
       "variantes": [
         "notas de dinheiro"
       ],
-      "crescimentoPct": 1100,
+      "crescimentoPct": 1050,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.100%",
+      "rotuloFonte": "Mais 1.050%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 4,
+      "posicao": 3,
       "termo": "agência bancária",
       "chave": "agencia bancaria",
       "variantes": [
         "agência bancária"
       ],
-      "crescimentoPct": 400,
+      "crescimentoPct": 550,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 400%",
+      "rotuloFonte": "Mais 550%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 4,
+      "termo": "abono salarial",
+      "chave": "abono salarial",
+      "variantes": [
+        "abono salarial"
+      ],
+      "crescimentoPct": 130,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 130%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 5,
-      "termo": "natal",
-      "chave": "natal",
-      "variantes": [
-        "natal"
-      ],
-      "crescimentoPct": 180,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 180%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 6,
-      "termo": "quanto rende 1 bilhão na poupança",
-      "chave": "quanto rende 1 bilhao na poupanca",
-      "variantes": [
-        "quanto rende 1 bilhão na poupança"
-      ],
-      "crescimentoPct": 150,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 150%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
       "termo": "empréstimo clt",
       "chave": "emprestimo clt",
       "variantes": [
         "empréstimo clt",
         "emprestimo clt"
       ],
-      "crescimentoPct": 120,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 120%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 8,
-      "termo": "abono salarial",
-      "chave": "abono salarial",
-      "variantes": [
-        "abono salarial"
-      ],
-      "crescimentoPct": 110,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 110%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 9,
-      "termo": "automóvel",
-      "chave": "automovel",
-      "variantes": [
-        "automóvel"
-      ],
       "crescimentoPct": 100,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 100%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
-      "posicao": 10,
+      "posicao": 6,
       "termo": "bacen",
       "chave": "bacen",
       "variantes": [
         "bacen"
       ],
-      "crescimentoPct": 70,
+      "crescimentoPct": 90,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
+      "rotuloFonte": "Mais 90%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 11,
+      "posicao": 7,
       "termo": "instituto nacional do seguro social",
       "chave": "instituto nacional do seguro social",
       "variantes": [
@@ -372,11 +324,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 12,
-      "termo": "caixa econômica federal",
-      "chave": "caixa economica federal",
+      "posicao": 8,
+      "termo": "automóvel",
+      "chave": "automovel",
       "variantes": [
-        "caixa econômica federal"
+        "automóvel"
       ],
       "crescimentoPct": 70,
       "aumentoRepentino": false,
@@ -384,11 +336,23 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 13,
-      "termo": "ouro e prata",
-      "chave": "ouro e prata",
+      "posicao": 9,
+      "termo": "natal",
+      "chave": "natal",
       "variantes": [
-        "ouro e prata"
+        "natal"
+      ],
+      "crescimentoPct": 70,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 70%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 10,
+      "termo": "unisuper",
+      "chave": "unisuper",
+      "variantes": [
+        "unisuper"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -396,71 +360,59 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 14,
-      "termo": "débito",
-      "chave": "debito",
+      "posicao": 11,
+      "termo": "ouro e prata",
+      "chave": "ouro e prata",
       "variantes": [
-        "débito"
+        "ouro e prata"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": true
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 12,
+      "termo": "cartao de todos",
+      "chave": "cartao de todos",
+      "variantes": [
+        "cartao de todos"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 13,
+      "termo": "tkk",
+      "chave": "tkk",
+      "variantes": [
+        "tkk"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 14,
+      "termo": "fxfx",
+      "chave": "fxfx",
+      "variantes": [
+        "fxfx"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 15,
-      "termo": "conversor de moeda",
-      "chave": "conversor de moeda",
+      "termo": "nota fiscal gaucha",
+      "chave": "nota fiscal gaucha",
       "variantes": [
-        "conversor de moeda"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
-      "termo": "unisuper",
-      "chave": "unisuper",
-      "variantes": [
-        "unisuper"
-      ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 17,
-      "termo": "itaú",
-      "chave": "itau",
-      "variantes": [
-        "itaú"
-      ],
-      "crescimentoPct": 40,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 18,
-      "termo": "valor do dólar hoje",
-      "chave": "valor do dolar hoje",
-      "variantes": [
-        "valor do dólar hoje"
-      ],
-      "crescimentoPct": 40,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 19,
-      "termo": "facta financeira",
-      "chave": "facta financeira",
-      "variantes": [
-        "facta financeira"
+        "nota fiscal gaucha"
       ],
       "crescimentoPct": 40,
       "aumentoRepentino": false,
