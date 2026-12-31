@@ -1,7 +1,7 @@
 {
   "uf": "CE",
   "periodo": "now 7-d",
-  "consultadoEm": "2026-12-31T09:25:08.042Z",
+  "consultadoEm": "2026-12-31T22:56:32.025Z",
   "status": "com_dados",
   "top": [
     {
@@ -22,29 +22,28 @@
         "dolar",
         "dólar"
       ],
-      "indice": 67,
+      "indice": 61,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 3,
+      "termo": "imposto",
+      "chave": "imposto",
+      "variantes": [
+        "imposto"
+      ],
+      "indice": 56,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 4,
       "termo": "inss",
       "chave": "inss",
       "variantes": [
         "inss"
       ],
-      "indice": 43,
+      "indice": 42,
       "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 4,
-      "termo": "empréstimo",
-      "chave": "emprestimo",
-      "variantes": [
-        "empréstimo",
-        "emprestimo"
-      ],
-      "indice": 40,
-      "nucleoInvestimentos": true
     },
     {
       "posicao": 5,
@@ -53,31 +52,42 @@
       "variantes": [
         "serasa"
       ],
-      "indice": 39,
+      "indice": 40,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 6,
+      "termo": "empréstimo",
+      "chave": "emprestimo",
+      "variantes": [
+        "empréstimo",
+        "emprestimo"
+      ],
+      "indice": 39,
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 7,
       "termo": "instituto nacional do seguro social",
       "chave": "instituto nacional do seguro social",
       "variantes": [
         "instituto nacional do seguro social"
       ],
-      "indice": 31,
+      "indice": 29,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 7,
+      "posicao": 8,
       "termo": "banco do brasil",
       "chave": "banco do brasil",
       "variantes": [
         "banco do brasil"
       ],
-      "indice": 27,
+      "indice": 28,
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 8,
+      "posicao": 9,
       "termo": "meu inss",
       "chave": "meu inss",
       "variantes": [
@@ -87,27 +97,27 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
+      "posicao": 10,
       "termo": "bradesco",
       "chave": "bradesco",
       "variantes": [
         "bradesco"
       ],
-      "indice": 26,
+      "indice": 25,
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 10,
+      "posicao": 11,
       "termo": "dolar hoje",
       "chave": "dolar hoje",
       "variantes": [
         "dolar hoje"
       ],
-      "indice": 26,
+      "indice": 25,
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 11,
+      "posicao": 12,
       "termo": "euro",
       "chave": "euro",
       "variantes": [
@@ -117,23 +127,13 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 12,
+      "posicao": 13,
       "termo": "hapvida",
       "chave": "hapvida",
       "variantes": [
         "hapvida"
       ],
       "indice": 18,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 13,
-      "termo": "fgts",
-      "chave": "fgts",
-      "variantes": [
-        "fgts"
-      ],
-      "indice": 17,
       "nucleoInvestimentos": false
     },
     {
@@ -148,13 +148,13 @@
     },
     {
       "posicao": 15,
-      "termo": "itau",
-      "chave": "itau",
+      "termo": "fgts",
+      "chave": "fgts",
       "variantes": [
-        "itau"
+        "fgts"
       ],
-      "indice": 16,
-      "nucleoInvestimentos": true
+      "indice": 17,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 16,
@@ -163,18 +163,18 @@
       "variantes": [
         "renda"
       ],
-      "indice": 16,
+      "indice": 17,
       "nucleoInvestimentos": false
     },
     {
       "posicao": 17,
-      "termo": "imposto",
-      "chave": "imposto",
+      "termo": "itau",
+      "chave": "itau",
       "variantes": [
-        "imposto"
+        "itau"
       ],
       "indice": 16,
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 18,
@@ -213,21 +213,11 @@
       "variantes": [
         "banco do nordeste"
       ],
-      "indice": 12,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 22,
-      "termo": "bnb",
-      "chave": "bnb",
-      "variantes": [
-        "bnb"
-      ],
       "indice": 11,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 23,
+      "posicao": 22,
       "termo": "cartão de crédito",
       "chave": "cartao de credito",
       "variantes": [
@@ -235,6 +225,16 @@
       ],
       "indice": 11,
       "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 23,
+      "termo": "bnb",
+      "chave": "bnb",
+      "variantes": [
+        "bnb"
+      ],
+      "indice": 11,
+      "nucleoInvestimentos": false
     }
   ],
   "emAlta": [
@@ -257,9 +257,9 @@
       "variantes": [
         "conta-corrente"
       ],
-      "crescimentoPct": 4700,
+      "crescimentoPct": 4200,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 4.700%",
+      "rotuloFonte": "Mais 4.200%",
       "nucleoInvestimentos": false
     },
     {
@@ -269,29 +269,17 @@
       "variantes": [
         "edital bacen"
       ],
-      "crescimentoPct": 1550,
+      "crescimentoPct": 1300,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 1.550%",
+      "rotuloFonte": "Mais 1.300%",
       "nucleoInvestimentos": true
     },
     {
       "posicao": 4,
-      "termo": "notas de dinheiro",
-      "chave": "notas de dinheiro",
+      "termo": "agência bancária",
+      "chave": "agencia bancaria",
       "variantes": [
-        "notas de dinheiro"
-      ],
-      "crescimentoPct": 950,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 950%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 5,
-      "termo": "banca idib",
-      "chave": "banca idib",
-      "variantes": [
-        "banca idib"
+        "agência bancária"
       ],
       "crescimentoPct": 600,
       "aumentoRepentino": false,
@@ -299,31 +287,19 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 5,
+      "termo": "imposto",
+      "chave": "imposto",
+      "variantes": [
+        "imposto"
+      ],
+      "crescimentoPct": 250,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 250%",
+      "nucleoInvestimentos": false
+    },
+    {
       "posicao": 6,
-      "termo": "agência bancária",
-      "chave": "agencia bancaria",
-      "variantes": [
-        "agência bancária"
-      ],
-      "crescimentoPct": 500,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 500%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "concurso banco do nordeste",
-      "chave": "concurso banco do nordeste",
-      "variantes": [
-        "concurso banco do nordeste"
-      ],
-      "crescimentoPct": 300,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 300%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 8,
       "termo": "bacen",
       "chave": "bacen",
       "variantes": [
@@ -335,35 +311,71 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 9,
+      "posicao": 7,
       "termo": "fgv",
       "chave": "fgv",
       "variantes": [
         "fgv"
       ],
-      "crescimentoPct": 200,
+      "crescimentoPct": 180,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 200%",
+      "rotuloFonte": "Mais 180%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 10,
-      "termo": "instituto nacional do seguro social",
-      "chave": "instituto nacional do seguro social",
-      "variantes": [
-        "instituto nacional do seguro social"
-      ],
-      "crescimentoPct": 130,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 130%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 11,
+      "posicao": 8,
       "termo": "quanto rende 1 bilhão na poupança",
       "chave": "quanto rende 1 bilhao na poupanca",
       "variantes": [
         "quanto rende 1 bilhão na poupança"
+      ],
+      "crescimentoPct": 180,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 180%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 9,
+      "termo": "contribuinte",
+      "chave": "contribuinte",
+      "variantes": [
+        "contribuinte"
+      ],
+      "crescimentoPct": 160,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 160%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 10,
+      "termo": "concurso banco do nordeste",
+      "chave": "concurso banco do nordeste",
+      "variantes": [
+        "concurso banco do nordeste"
+      ],
+      "crescimentoPct": 160,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 160%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 11,
+      "termo": "pgmei",
+      "chave": "pgmei",
+      "variantes": [
+        "pgmei"
+      ],
+      "crescimentoPct": 150,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 150%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 12,
+      "termo": "instituto nacional do seguro social",
+      "chave": "instituto nacional do seguro social",
+      "variantes": [
+        "instituto nacional do seguro social"
       ],
       "crescimentoPct": 120,
       "aumentoRepentino": false,
@@ -371,108 +383,59 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 12,
-      "termo": "contribuinte",
-      "chave": "contribuinte",
-      "variantes": [
-        "contribuinte"
-      ],
-      "crescimentoPct": 110,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 110%",
-      "nucleoInvestimentos": false
-    },
-    {
       "posicao": 13,
-      "termo": "banco do nordeste",
-      "chave": "banco do nordeste",
-      "variantes": [
-        "banco do nordeste"
-      ],
-      "crescimentoPct": 100,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
-      "termo": "empréstimo pessoal para negativado",
-      "chave": "emprestimo pessoal para negativado",
-      "variantes": [
-        "empréstimo pessoal para negativado"
-      ],
-      "crescimentoPct": 100,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 15,
-      "termo": "pgmei",
-      "chave": "pgmei",
-      "variantes": [
-        "pgmei"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
-      "termo": "abono salarial",
-      "chave": "abono salarial",
-      "variantes": [
-        "abono salarial"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 17,
-      "termo": "bitcoin em dolar",
-      "chave": "bitcoin em dolar",
-      "variantes": [
-        "bitcoin em dolar"
-      ],
-      "crescimentoPct": 80,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 80%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 18,
       "termo": "air bnb",
       "chave": "air bnb",
       "variantes": [
         "air bnb"
       ],
-      "crescimentoPct": 70,
+      "crescimentoPct": 90,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
+      "rotuloFonte": "Mais 90%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 19,
-      "termo": "bnb",
-      "chave": "bnb",
+      "posicao": 14,
+      "termo": "abono salarial",
+      "chave": "abono salarial",
       "variantes": [
-        "bnb"
+        "abono salarial"
+      ],
+      "crescimentoPct": 80,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 80%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 15,
+      "termo": "empréstimo pessoal para negativado",
+      "chave": "emprestimo pessoal para negativado",
+      "variantes": [
+        "empréstimo pessoal para negativado"
       ],
       "crescimentoPct": 70,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
-      "posicao": 20,
-      "termo": "cartão de todos",
-      "chave": "cartao de todos",
+      "posicao": 16,
+      "termo": "bitcoin em dolar",
+      "chave": "bitcoin em dolar",
       "variantes": [
-        "cartão de todos",
-        "cartao de todos"
+        "bitcoin em dolar"
+      ],
+      "crescimentoPct": 60,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 60%",
+      "nucleoInvestimentos": true
+    },
+    {
+      "posicao": 17,
+      "termo": "regularize",
+      "chave": "regularize",
+      "variantes": [
+        "regularize"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -480,11 +443,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 21,
-      "termo": "regularize",
-      "chave": "regularize",
+      "posicao": 18,
+      "termo": "banco do nordeste",
+      "chave": "banco do nordeste",
       "variantes": [
-        "regularize"
+        "banco do nordeste"
       ],
       "crescimentoPct": 50,
       "aumentoRepentino": false,
@@ -492,35 +455,35 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 22,
+      "posicao": 19,
+      "termo": "refis 2026",
+      "chave": "refis 2026",
+      "variantes": [
+        "refis 2026"
+      ],
+      "crescimentoPct": 50,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 50%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 20,
       "termo": "banco do brasil",
       "chave": "banco do brasil",
       "variantes": [
         "banco do brasil"
       ],
-      "crescimentoPct": 50,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 50%",
-      "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 23,
-      "termo": "banco",
-      "chave": "banco",
-      "variantes": [
-        "banco"
-      ],
       "crescimentoPct": 40,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 40%",
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
-      "posicao": 24,
-      "termo": "refis 2026",
-      "chave": "refis 2026",
+      "posicao": 21,
+      "termo": "cartão de todos",
+      "chave": "cartao de todos",
       "variantes": [
-        "refis 2026"
+        "cartão de todos"
       ],
       "crescimentoPct": 40,
       "aumentoRepentino": false,
