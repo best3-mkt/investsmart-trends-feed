@@ -1,7 +1,7 @@
 {
   "uf": "SC",
   "periodo": "now 7-d",
-  "consultadoEm": "2027-01-01T03:46:08.894Z",
+  "consultadoEm": "2027-01-01T20:51:12.538Z",
   "status": "com_dados",
   "top": [
     {
@@ -17,22 +17,22 @@
     },
     {
       "posicao": 2,
-      "termo": "banco",
-      "chave": "banco",
-      "variantes": [
-        "banco"
-      ],
-      "indice": 65,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 3,
       "termo": "imposto",
       "chave": "imposto",
       "variantes": [
         "imposto"
       ],
-      "indice": 54,
+      "indice": 72,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 3,
+      "termo": "banco",
+      "chave": "banco",
+      "variantes": [
+        "banco"
+      ],
+      "indice": 63,
       "nucleoInvestimentos": false
     },
     {
@@ -57,16 +57,6 @@
     },
     {
       "posicao": 6,
-      "termo": "serasa",
-      "chave": "serasa",
-      "variantes": [
-        "serasa"
-      ],
-      "indice": 23,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
       "termo": "emprestimo",
       "chave": "emprestimo",
       "variantes": [
@@ -77,17 +67,17 @@
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 8,
-      "termo": "euro",
-      "chave": "euro",
+      "posicao": 7,
+      "termo": "serasa",
+      "chave": "serasa",
       "variantes": [
-        "euro"
+        "serasa"
       ],
-      "indice": 20,
+      "indice": 22,
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 9,
+      "posicao": 8,
       "termo": "inss",
       "chave": "inss",
       "variantes": [
@@ -97,13 +87,23 @@
       "nucleoInvestimentos": false
     },
     {
+      "posicao": 9,
+      "termo": "euro",
+      "chave": "euro",
+      "variantes": [
+        "euro"
+      ],
+      "indice": 19,
+      "nucleoInvestimentos": false
+    },
+    {
       "posicao": 10,
       "termo": "unimed",
       "chave": "unimed",
       "variantes": [
         "unimed"
       ],
-      "indice": 18,
+      "indice": 19,
       "nucleoInvestimentos": false
     },
     {
@@ -113,18 +113,18 @@
       "variantes": [
         "banco do brasil"
       ],
-      "indice": 17,
+      "indice": 18,
       "nucleoInvestimentos": true
     },
     {
       "posicao": 12,
-      "termo": "bitcoin",
-      "chave": "bitcoin",
+      "termo": "fgts",
+      "chave": "fgts",
       "variantes": [
-        "bitcoin"
+        "fgts"
       ],
-      "indice": 15,
-      "nucleoInvestimentos": true
+      "indice": 14,
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 13,
@@ -148,26 +148,16 @@
     },
     {
       "posicao": 15,
-      "termo": "fgts",
-      "chave": "fgts",
+      "termo": "bitcoin",
+      "chave": "bitcoin",
       "variantes": [
-        "fgts"
+        "bitcoin"
       ],
       "indice": 13,
-      "nucleoInvestimentos": false
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 16,
-      "termo": "sicoob",
-      "chave": "sicoob",
-      "variantes": [
-        "sicoob"
-      ],
-      "indice": 13,
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 17,
       "termo": "itau",
       "chave": "itau",
       "variantes": [
@@ -177,13 +167,23 @@
       "nucleoInvestimentos": true
     },
     {
+      "posicao": 17,
+      "termo": "sicoob",
+      "chave": "sicoob",
+      "variantes": [
+        "sicoob"
+      ],
+      "indice": 13,
+      "nucleoInvestimentos": false
+    },
+    {
       "posicao": 18,
       "termo": "instituto nacional do seguro social",
       "chave": "instituto nacional do seguro social",
       "variantes": [
         "instituto nacional do seguro social"
       ],
-      "indice": 13,
+      "indice": 12,
       "nucleoInvestimentos": false
     },
     {
@@ -203,7 +203,7 @@
       "variantes": [
         "meu inss"
       ],
-      "indice": 10,
+      "indice": 11,
       "nucleoInvestimentos": false
     },
     {
@@ -218,6 +218,16 @@
     },
     {
       "posicao": 22,
+      "termo": "imposto de renda",
+      "chave": "imposto de renda",
+      "variantes": [
+        "imposto de renda"
+      ],
+      "indice": 10,
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 23,
       "termo": "dolar real",
       "chave": "dolar real",
       "variantes": [
@@ -225,49 +235,27 @@
       ],
       "indice": 9,
       "nucleoInvestimentos": true
-    },
-    {
-      "posicao": 23,
-      "termo": "bts",
-      "chave": "bts",
-      "variantes": [
-        "bts"
-      ],
-      "indice": 9,
-      "nucleoInvestimentos": false
     }
   ],
   "emAlta": [
     {
       "posicao": 1,
-      "termo": "hike brava",
-      "chave": "hike brava",
+      "termo": "crédito consignado",
+      "chave": "credito consignado",
       "variantes": [
-        "hike brava"
+        "crédito consignado"
       ],
-      "crescimentoPct": 800,
+      "crescimentoPct": 1900,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 800%",
-      "nucleoInvestimentos": false
+      "rotuloFonte": "Mais 1.900%",
+      "nucleoInvestimentos": true
     },
     {
       "posicao": 2,
-      "termo": "payday 3",
-      "chave": "payday 3",
+      "termo": "mega da virada",
+      "chave": "mega da virada",
       "variantes": [
-        "payday 3"
-      ],
-      "crescimentoPct": 700,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 700%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 3,
-      "termo": "agência bancária",
-      "chave": "agencia bancaria",
-      "variantes": [
-        "agência bancária"
+        "mega da virada"
       ],
       "crescimentoPct": 650,
       "aumentoRepentino": false,
@@ -275,16 +263,28 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 4,
-      "termo": "crédito consignado",
-      "chave": "credito consignado",
+      "posicao": 3,
+      "termo": "hike brava",
+      "chave": "hike brava",
       "variantes": [
-        "crédito consignado"
+        "hike brava"
       ],
       "crescimentoPct": 450,
       "aumentoRepentino": false,
       "rotuloFonte": "Mais 450%",
-      "nucleoInvestimentos": true
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 4,
+      "termo": "ministério da previdência social",
+      "chave": "ministerio da previdencia social",
+      "variantes": [
+        "ministério da previdência social"
+      ],
+      "crescimentoPct": 400,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 400%",
+      "nucleoInvestimentos": false
     },
     {
       "posicao": 5,
@@ -293,33 +293,33 @@
       "variantes": [
         "pgmei"
       ],
-      "crescimentoPct": 300,
+      "crescimentoPct": 400,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 300%",
+      "rotuloFonte": "Mais 400%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 6,
+      "termo": "agência bancária",
+      "chave": "agencia bancaria",
+      "variantes": [
+        "agência bancária"
+      ],
+      "crescimentoPct": 400,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 400%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 7,
       "termo": "imposto",
       "chave": "imposto",
       "variantes": [
         "imposto"
       ],
-      "crescimentoPct": 250,
+      "crescimentoPct": 400,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 7,
-      "termo": "quanto rende 1 bilhão na poupança",
-      "chave": "quanto rende 1 bilhao na poupanca",
-      "variantes": [
-        "quanto rende 1 bilhão na poupança"
-      ],
-      "crescimentoPct": 250,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 250%",
+      "rotuloFonte": "Mais 400%",
       "nucleoInvestimentos": false
     },
     {
@@ -329,17 +329,17 @@
       "variantes": [
         "gente brf"
       ],
-      "crescimentoPct": 190,
+      "crescimentoPct": 160,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 190%",
+      "rotuloFonte": "Mais 160%",
       "nucleoInvestimentos": false
     },
     {
       "posicao": 9,
-      "termo": "portal brf",
-      "chave": "portal brf",
+      "termo": "quanto rende 1 bilhão na poupança",
+      "chave": "quanto rende 1 bilhao na poupanca",
       "variantes": [
-        "portal brf"
+        "quanto rende 1 bilhão na poupança"
       ],
       "crescimentoPct": 160,
       "aumentoRepentino": false,
@@ -348,30 +348,42 @@
     },
     {
       "posicao": 10,
+      "termo": "portal brf",
+      "chave": "portal brf",
+      "variantes": [
+        "portal brf"
+      ],
+      "crescimentoPct": 150,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 150%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 11,
+      "termo": "contribuinte",
+      "chave": "contribuinte",
+      "variantes": [
+        "contribuinte"
+      ],
+      "crescimentoPct": 80,
+      "aumentoRepentino": false,
+      "rotuloFonte": "Mais 80%",
+      "nucleoInvestimentos": false
+    },
+    {
+      "posicao": 12,
       "termo": "bacen",
       "chave": "bacen",
       "variantes": [
         "bacen"
       ],
-      "crescimentoPct": 100,
+      "crescimentoPct": 80,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 100%",
+      "rotuloFonte": "Mais 80%",
       "nucleoInvestimentos": true
     },
     {
-      "posicao": 11,
-      "termo": "ministério da previdência social",
-      "chave": "ministerio da previdencia social",
-      "variantes": [
-        "ministério da previdência social"
-      ],
-      "crescimentoPct": 90,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 90%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 12,
+      "posicao": 13,
       "termo": "instituto nacional do seguro social",
       "chave": "instituto nacional do seguro social",
       "variantes": [
@@ -383,47 +395,11 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 13,
+      "posicao": 14,
       "termo": "leilao caixa",
       "chave": "leilao caixa",
       "variantes": [
         "leilao caixa"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 14,
-      "termo": "tempo concordia",
-      "chave": "tempo concordia",
-      "variantes": [
-        "tempo concordia"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 15,
-      "termo": "real a peso chileno",
-      "chave": "real a peso chileno",
-      "variantes": [
-        "real a peso chileno"
-      ],
-      "crescimentoPct": 70,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 70%",
-      "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 16,
-      "termo": "contribuinte",
-      "chave": "contribuinte",
-      "variantes": [
-        "contribuinte"
       ],
       "crescimentoPct": 60,
       "aumentoRepentino": false,
@@ -431,40 +407,28 @@
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 17,
-      "termo": "reales a pesos",
-      "chave": "reales a pesos",
+      "posicao": 15,
+      "termo": "regularize",
+      "chave": "regularize",
       "variantes": [
-        "reales a pesos"
+        "regularize"
       ],
-      "crescimentoPct": 40,
+      "crescimentoPct": 50,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
+      "rotuloFonte": "Mais 50%",
       "nucleoInvestimentos": false
     },
     {
-      "posicao": 18,
-      "termo": "conversor de moeda",
-      "chave": "conversor de moeda",
+      "posicao": 16,
+      "termo": "tempo concordia",
+      "chave": "tempo concordia",
       "variantes": [
-        "conversor de moeda"
+        "tempo concordia"
       ],
-      "crescimentoPct": 40,
+      "crescimentoPct": 50,
       "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
+      "rotuloFonte": "Mais 50%",
       "nucleoInvestimentos": false
-    },
-    {
-      "posicao": 19,
-      "termo": "empréstimo clt",
-      "chave": "emprestimo clt",
-      "variantes": [
-        "empréstimo clt"
-      ],
-      "crescimentoPct": 40,
-      "aumentoRepentino": false,
-      "rotuloFonte": "Mais 40%",
-      "nucleoInvestimentos": true
     }
   ]
 }
